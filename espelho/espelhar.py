@@ -14,7 +14,7 @@ ACERVO = RAIZ / "acervo"
 ESTADO = RAIZ / "espelho" / "estado.json"
 RELATORIO = RAIZ / "espelho" / "relatorio.json"
 AGENTE = "EspelhoTeiasOrg/1.0 (+https://tal.teias.org/; fale@teias.org)"
-GUARDA = re.compile(r"\.(html|muse|epub|css|png|jpe?g|gif|svg|webp)$", re.I)  # os PDFs ficam na origem
+GUARDA = re.compile(r"\.(html|muse|epub|css|png|jpe?g|gif|svg|webp|(?<!\.a4\.)pdf)$", re.I)  # os cadernos para imprimir (.a4.pdf) ficam na origem
 LIMITE_ARQUIVO = 60 * 1024 * 1024
 MINIMO = 0.8  # lista com menos de 80% do que já temos é sinal de problema
 JUNTOS = 3
@@ -101,23 +101,13 @@ def main():
     for f in ACERVO.rglob("*"):
         if f.is_file():
             tam[f.suffix.lstrip(".")] += f.stat().st_size
-    anterior = json.loads(RELATORIO.read_text()) if RELATORIO.exists() else {}
-    pdf = anterior.get("pdf_na_origem")
-    if not pdf:  # uma vez só: quanto pesariam os PDFs, para decidir se cabem
-        lista = [u for p, u in urls.items() if re.search(r"(?<!\.a4)(?<!\.lt)(?<!\.c\d)\.pdf$", p)]
-        def peso(u):
-            time.sleep(PAUSA)
-            return int(pede(u, metodo="HEAD")[1].get("Content-Length") or 0)
-        with cf.ThreadPoolExecutor(JUNTOS) as ex:
-            pesos = list(ex.map(peso, lista))
-        pdf = {"arquivos": len(lista), "bytes": sum(pesos), "sem_tamanho": pesos.count(0)}
     ESTADO.write_text(json.dumps(dict(sorted(estado.items())), indent=0, ensure_ascii=False) + "\n")
     RELATORIO.write_text(json.dumps({
         "conferido_em": agora, "origem": ORIGEM,
         "textos": sum(1 for p in quero if p.endswith(".muse")),
         "arquivos_na_lista_oficial": len(urls), "arquivos_guardados": len(estado),
         "rodada": dict(conta), "erros": erros[:50],
-        "bytes_por_tipo": dict(tam), "bytes_total": sum(tam.values()), "pdf_na_origem": pdf,
+        "bytes_por_tipo": dict(tam), "bytes_total": sum(tam.values()),
     }, indent=1, ensure_ascii=False) + "\n")
     print(RELATORIO.read_text())
     return 0
