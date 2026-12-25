@@ -1,0 +1,495 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="pt" lang="pt" dir="ltr">
+<head>
+  <meta http-equiv="Content-type" content="application/xhtml+xml; charset=UTF-8" />
+  <title>Colonização</title>
+  <style type="text/css">
+ <!--/*--><![CDATA[/*><!--*/
+
+
+
+
+html,body {
+	margin:0;
+	padding:0;
+	border: none;
+ 	background: transparent;
+	font-family: "CMU Serif", serif;
+    word-wrap: break-word;
+}
+
+div#thework {
+    margin-top: 3em;
+}
+
+div#thework > p {
+   margin: 0;
+   text-indent: 1em;
+   text-align: justify;
+}
+
+p.tableofcontentline {
+   margin: 0;
+}
+
+blockquote > p, li > p {
+   margin-top: 0.5em;
+   text-indent: 0em;
+   text-align: justify;
+}
+
+a {
+   color:#000000;
+   text-decoration: underline;
+}
+
+.table-of-contents a {
+   text-decoration: none;
+}
+
+
+
+
+div#page {
+   margin:20px;
+   padding:20px;
+}
+
+
+.muse-sc {
+   font-variant: small-caps;
+}
+
+.muse-sf {
+   font-family: "CMU Sans Serif",Helvetica,Arial, sans-serif;
+}
+
+pre, code {
+    font-family: "CMU Typewriter Text",Consolas, courier, monospace;
+}
+
+pre {
+    overflow: auto;
+}
+
+/* invisibles */
+span.hiddenindex, span.commentmarker, .comment, span.tocprefix, #hitme {
+    display: none
+}
+
+h1 {
+    font-size: 200%;
+    margin: .67em 0;
+    clear: both;
+}
+h2 {
+    font-size: 180%;
+    margin: .75em 0;
+    clear: both;
+}
+h3 {
+    font-size: 150%;
+    margin: .83em 0;
+    clear: both;
+}
+h4 {
+    font-size: 130%;
+    margin: 1.12em 0;
+    clear: both;
+}
+h5 {
+    font-size: 115%;
+    margin: 1.5em 0;
+    clear: both;
+}
+h6 {
+    font-size: 100%;
+    margin: 0;
+    clear: both;
+}
+
+
+
+
+
+sup, sub {
+    font-size: 80%;
+    line-height: 0;
+}
+
+/* invisibles */
+span.hiddenindex, span.commentmarker, .comment, span.tocprefix, #hitme {
+    display: none
+}
+
+.comment {
+    background: rgb(255,255,158);
+}
+
+.verse {
+    margin: 24px 48px;
+    overflow: auto;
+}
+
+table, th, td {
+    border: solid 1px black;
+    border-collapse: collapse;
+}
+
+td, th {
+    padding: 2px 5px;
+}
+
+table {
+    margin: 24px auto;
+}
+
+td, th { vertical-align: top; }
+
+caption {
+    caption-side:bottom;
+}
+
+table.markdown-style-table,
+table.markdown-style-table th,
+table.markdown-style-table td {
+    border: none;
+}
+
+table.markdown-style-table > thead > tr > th,
+table.markdown-style-table > thead > tr > td {
+    border-bottom: solid 1px black;
+}
+
+table.markdown-style-table > tfoot > tr > th,
+table.markdown-style-table > tfoot > tr > td {
+    border-top: solid 1px black;
+}
+
+table.markdown-style-table > thead > tr > td {
+    border-bottom: solid 1px black;
+}
+
+hr {
+    margin: 24px 0;
+    color: #000;
+    height: 1px;
+    background-color: #000;
+}
+
+img.embedimg {
+    max-width:90%;
+}
+div.image, div.float_image_f {
+    margin: 1em;
+    text-align: center;
+    padding: 3px;
+    background-color: white;
+}
+
+div.float_image_r {
+    float: right;
+    text-align: center;
+    margin: 1em 0 1em 1em;
+}
+
+div.float_image_l {
+    float: left;
+    text-align: center;
+    margin: 1em 1em 1em 0;
+}
+
+div.float_image_f {
+    margin-top: 3em;
+    margin-bottom: 3em;
+    clear: both;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.biblio p, .play p {
+  margin-left: 1em;
+  text-indent: -1em;
+}
+
+div.biblio, div.play {
+  padding: 24px 0;
+}
+
+div.caption {
+    padding-top: 1em;
+    text-align: center;
+}
+
+div.center {
+    text-align: center;
+    margin: 1em 0 1em 0;
+}
+
+div.right {
+    text-align: right;
+    margin: 1em 0 1em 0;
+}
+
+div.right > p {
+    margin: 0;
+}
+
+div.center > p {
+    margin: 0;
+}
+
+.toclevel1 {
+	font-weight: bold;
+	font-size:110%;
+}	
+
+.toclevel2 {
+	font-weight: bold;
+	font-size: 100%;
+    padding-left: 1em;
+}
+
+.toclevel3 {
+	font-weight: normal;
+	font-size: 90%;
+    padding-left: 2em;
+}
+
+.toclevel4 {
+	font-weight: normal;
+	font-size: 80%;
+    padding-left: 3em;
+}
+
+/* definition lists */
+
+dt {
+	font-weight: bold;
+}
+dd {
+    margin: 0;
+    padding-left: 2em;
+}
+
+/* footnotes */
+
+a.footnote, a.footnotebody {
+    font-size: 80%;
+    line-height: 0;
+    vertical-align: super;
+    text-decoration: none;
+}
+
+* + p.fnline, * + p.secondary-fnline {
+    border-top: 1px solid black;
+    padding-top: 0.5em;
+}
+
+p.fnline + p.fnline,  p.secondary-fnline + p.secondary-fnline {
+    border-top: none;
+    padding-top: 0;
+}
+
+p.fnline, p.secondary-fnline {
+    font-size: 80%;
+}
+
+/* end footnotes */
+
+div.amw-impressum {
+    margin-top: 1em;
+}
+
+div.amw-impressum-container {
+    margin-top: 10em;
+}
+
+
+@media only screen {
+  body {
+    margin: 40px auto;
+    max-width: 720px;
+    line-height: 1.6;
+    font-size: 18px;
+    color: rgb(0, 0, 0);
+    padding: 0 20px;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    line-height: 1.2;
+  }
+}
+  /*]]>*/-->
+    </style>
+</head>
+<body>
+ <div id="page">
+  
+  
+  <h2 class="amw-text-author">Jean Grave</h2>
+  
+  <h1 class="amw-text-title">Colonização</h1>
+  
+  
+  <h3 class="amw-text-date">1912</h3>
+  
+  
+  
+ <div id="thework">
+
+<p>
+A Colonização está se expandindo demais, na época presente, para que anarquistas não tenham uma posição sobre essa questão. Em um tempo em que as então chamadas nações civilizadas estão disputando áreas de influência na África – em Tripolitania, no Congo, no Marrocos – dividindo as pessoas como gado, tudo isso ocultando os mais sombrios esquemas financeiros, com os pastores de pessoas sendo ninguém menos que os gerentes financeiros dos tubarões financistas, interventores de negócios desonestos, nós devemos nos erguer contra este produto híbrido de patriotismo e mercantilismo combinados – banditismo e roubo para o benefício das classes dominantes.
+</p>
+
+<p>
+Um indivíduo particular entra na casa de um vizinho, quebra tudo o que coloca as mãos, desfruta de tudo o que encontra de conveniente para seu próprio proveito: ele é um criminoso; a “Sociedade” o condena. Mas se um governo se encontra preso num imobilismo por uma situação interna na qual necessita de um <em>desvio</em> externo, se se encontra sobrecarregado em casa com mãos desempregadas das quais não sabe como se livrar, de produtos que não podem ser distribuídos; deixe esse governo declarar guerra contra povos remotos, os quais se sabe que são fracos demais para resistir, deixe-o tomar posse do país deles, submeta-os a todo um sistema de exploração, force os seus produtos sobre eles, massacre-os se eles tentarem escapar dessa exploração que os afunda, ah e depois, isso é moral! A partir do momento em que você opera em grande escala isso qualifica a identificação como homens honestos. Não é mais chamado de roubo ou assassinato; há uma palavra honrada para acobertar os atos desonrosos que o governo comete: ela é chamada de “civilização” dos povos subdesenvolvidos.
+</p>
+
+<div class="center">
+
+<p>
+* * *
+</p>
+
+</div>
+
+<p>
+E que ninguém julgue isto como exagero. Nenhuma nação é reconhecida como colonizadora exceto quando é bem sucedida em retirar de um país o máximo de produtos que ele seja capaz de produzir. Assim, a Inglaterra é um país colonizador porque ela sabe como “recompensar” suas colônias com a prosperidade do povo que ela envia para governá-las, assim como trazer de volta para seus cofres os impostos com os quais ela os onera. Nas Índias, por exemplo, aqueles que ela envia fazem fortunas colossais. O país, certamente, é completamente devastado de tempos em tempos por uma fome terrível que dizima centenas de milhares de pessoas. Mas de que importam os detalhes, desde que John Bull possa comercializar seus produtos manufaturados e assim conseguir obter, para seu próprio benefício, o que o solo da Grande Bretanha não pode produzir? Tais são os benefícios da colonização!
+</p>
+
+<p>
+Hoje, é verdade, é preciso estar desiludido. A Índia compete com os produtos da “Pátria Mãe”. A despeito disso, os capitalistas transportarão seu capital e fábricas para lá e desde que os Hindus se alimentem de um punhado de arroz, fortunas ainda poderão ser construídas; pouco importa se os trabalhadores ingleses paguem a diferença. Para acalmá-los, eles prometerão o império do mundo e os jogarão contra os Bôers ou os Alemães.
+</p>
+
+<p>
+Na França é diferente; nós não somos colonizadores. Oh fique tranquilo; isso não quer dizer que nós somos menos criminosos e que os povos conquistados por nós são menos explorados. Não; nós somos apenas menos “práticos”. Em vez de estudar os povos que nós conquistamos nós os entregamos diretamente aos caprichos da espada; nós os subjugamos ao regime da “pátria mãe”; se esses povos não podem se curvar a ele, pior para eles! Eles desaparecerão aos poucos sob a degenerada influência da administração a qual não estão acostumados. E daí? Se eles se revoltarem nós os caçamos como animais selvagens, os rastreamos como cervos e os saqueamos, nesse caso, esta não só é tolerada, como encorajada; ela é chamada de “incursão”.
+</p>
+
+<p>
+A besta feroz que nós treinamos e mantemos sob o nome de “soldado”, é solto sobre povos inofensivos. Estes últimos se veem entregues a todo e qualquer excesso que esses brutos soltos podem conceber: mulheres são estupradas, as gargantas de crianças são cortadas, vilarejos inteiros ardem em chamas, populações inteiras são levadas até as planícies onde estão destinadas a perecer miseravelmente. Isso é tudo? Deixe passar; isto é uma nação civilizada levando a civilização aos selvagens!
+</p>
+
+<div class="center">
+
+<p>
+* * *
+</p>
+
+</div>
+
+<p>
+Certamente, sob um exame completo do que se passa ao nosso redor não há nada de ilógico ou anormal em tudo isso; este é, na realidade, o resultado da nossa atual organização. Não é nada surpreendente que todos esses “grandes feitos” de armas obtenham a aprovação e aplauso da burguesia mundial. A burguesia está interessada nesses golpes de banditismo; eles servem como pretexto para a manutenção de exércitos permanentes; eles ocupam os pretorianos que, durante esses massacres, usam suas mãos para um “trabalho” mais sério; esses exércitos, por si só, servem para descarregar todo um conjunto de idiotas completos e de pessoas imprestáveis dos quais a burguesia ficaria bastante constrangida e que, em virtude de algumas listras douradas, se tornam seus mais furiosos defensores. Essas conquistas facilitam toda uma série de tramoias financeiras por meio dos quais eles podem raspar as poupanças dos especuladores em busca de negócios duvidosos. Eles monopolizarão as terras roubadas ou conquistadas. Essas guerras causam massacres de trabalhadores cujos números excessivos os causam embaraço; os países conquistados, “necessitando” de uma administração, tornam-se um novo mercado para todo um exército de candidatos à burocrata e pessoas ambiciosas a quem aqueles atrelam a sua carruagem, ao passo que, se estes últimos tivessem ficado desempregados suas trajetórias poderiam ter sido prejudicadas.
+</p>
+
+<p>
+Melhor ainda que haja pessoas para explorar, para serem submetidas a seu serviço, sobre os quais os produtos deles podem ser empurrados, os quais podem dizimar sem que sejam responsáveis por nada. Em vista dessas vantagens, a burguesia sequer hesita; e a burguesia francesa entendeu isso tão bem que se lançou precipitadamente na empreitada colonial. Mas o que nos surpreende e desanima é que existam trabalhadores que apoiem estas infâmias; que não sentem qualquer remorso em apoiar essas canalhices, e não entendem a injustiça flagrante de massacrar pessoas em suas próprias casas com a finalidade de moldá-las em um modo de vida não natural para elas.
+</p>
+
+<p>
+Oh, nós conhecemos as respostas prontas que costumam ser direcionadas àqueles que se indignam diante de injustiças tão flagrantes. “Eles se revoltaram, eles mataram gente nossa; nós não podemos aceitar isso… Eles são selvagens, eles tem que ser civilizados… As necessidades do comércio exigem isso… Sim, talvez tenha sido errado ir para o meio deles em primeiro lugar, mas as colônias nos custaram homens demais, dinheiro demais, para abandoná-las agora”, etc.
+</p>
+
+<p>
+Eles se revoltaram; eles mataram nossos homens!”. Bem, o que mais? O que nós estávamos fazendo no país deles? Por que nós não os deixamos em paz? Alguma vez eles vieram e nos pediram algo? Nós tentamos impor leis sobre as quais eles não queriam aceitar. Eles se revoltaram? Pois fizeram muito bem. Muito pior para aqueles de nós que morremos na batalha; deveriam ter se recusado a participar nessas infâmias.
+</p>
+
+<p>
+“Eles são selvagens; eles devem ser civilizados”. Deixe qualquer um tomar a história das conquistas e depois nos dizer quem foi o mais selvagem, aqueles que foram assim chamados ou os “civilizadores”. Qual tinha maior necessidade de ser civilizado, os conquistadores ou os povos inofensivos que, geralmente, deram boas-vindas aos seus invasores com braços abertos e como recompensa por sus postura avançada foram torturados e dizimados? Tome a história das conquistas na América pela Espanha, da Índia pela Inglaterra, da África, Cochinchina e Tonquim pela França e depois se gabe sobre “civilização”. Lembre-se também que nessas histórias você só encontrará os “grandes eventos”, cuja importância deixaram rastros; mas se você for imaginar todos os “pequenos eventos” do quais ela é composta e que passaram de forma imperceptível; se você fosse trazer à lume todas as torpezas que são absorvidos pela imponente massa dos fatos principais, então o que aconteceria? Você recuaria assustado diante de tais horrores!
+</p>
+
+<p>
+Tendo passado algum tempo no serviço naval, nós escutamos a descrição de inúmeras cenas que provam que quando um soldado chega em um país conquistado, ele se considera, por esse simples fato, mestre absoluto de lá; para ele, os nativos são burros de carga, que ele pode mandar a vontade; ele tem o direito de se aproveitar de qualquer objeto que lhe convenha; ai do nativo que queira se opor a ele! Ele não tardará em ensinar que a lei da espada é a única lei; a instituição que protege a propriedade na Europa não a reconhece em outra latitude. E com tudo isso, o soldado é encorajado pelos oficiais que pregam pelo exemplo, pela administração que coloca o porrete na mão dele para que possa supervisionar os nativos que emprega em suas obras.
+</p>
+
+<p>
+Quantas ações repugnantes são ingenuamente repassadas a vocês como ocorrências completamente naturais! Se você disser que alguns nativos que se revoltaram e mataram seus opressores fizeram bem, você verá os lamentos de estupefação que se seguirão ao seu comentário! “O que! Como somos os mestres deles, como nós comandamos eles, eles devem nos obedecer; se nós os deixarmos em paz todos eles se revoltarão, eles nos expulsarão! Depois de gastar tanto dinheiro e tantos homens, a França perderia o país! Ela não teria mais colônias!”. Observe que efeito uma disciplina militar e um embrutecimento tem sobre as mentes dos trabalhadores. Eles enfrentam as mesmas injustiças, as mesmas torpezas, as quais eles estão ajudando a infligir sobre outros; e eles não sentem mais a ignominia de sua conduta; eles vieram a servir, inconscientemente, como instrumentos do despotismo e a se vangloriar deste papel, sem perceber sua baixeza e infâmia.
+</p>
+
+<p>
+Os civilizadores europeus, italianos, franceses ou outros, fariam muito melhor em se aproveitar da terra improdutiva em casa antes de ir roubar a dos outros. Quanto às “necessidades do comércio”, aqui, de fato, nós temos o motivo genuíno. Senhores burgueses sendo constrangidos por produtos que eles não podem se desfazer, não encontram nada melhor a fazer além de declarar guerra contra pobres diabos incapazes de defender a si mesmos, com a finalidade de impor esses produtos à eles.
+</p>
+
+<p>
+Para assegurar que seja fácil o suficiente entrar em acordo com eles, é possível realizar trocas por meio de escambo, sem ser escrupuloso demais, até mesmo acerca do valor dos objetos trocados; sendo estes objetos sem valor para eles, salvo, quando atraentes aos olhos, seria fácil o bastante retirar o melhor deles e, assim, produzir bons lucros. Não era assim antes do continente desconhecido ser penetrado? Nós não estávamos, através da intermediação de tribos da costa, em contato com as tribos do interior? Nós não obtivemos os mesmos produtos antes como obtemos agora?
+</p>
+
+<p>
+“Sim, é possível que fosse assim, mas o diabo disso é que operar de tal forma requer tempo e paciência, é impossível avançar em uma grande escala”; alguém poderia pensar em competição; “o comércio deve ser protegido”. Nós sabemos o que isso significa: dois ou três encouraçados rápidos, uma ordem rápida, meia dúzia de canhoneiras, um corpo de tropas para desembarcar – pronto! A civilização está indo fazer o seu trabalho! Nós pegamos um povo robusto e sadio; em quarenta ou cinquenta anos nós o encontraremos transformado em uma horda de desnutridos, brutalizados, miseráveis, dizimados, corrompidos, que rapidamente desaparecerão da face da terra. Então o trabalho da civilização estará feito!
+</p>
+
+<p>
+Se qualquer um duvidar do que aqui afirmamos deixe-os conhecer os relatos dos viajantes, deixe-os ler as descrições daqueles países nos quais os europeus se instalaram pelo direito da conquista: em toda parte as populações nativas decresceram e desapareceram; por toda parte alcoolismo, sífilis e outras exportações europeias os levaram para a cova. Atrofia e desnutrição para os que sobreviverem. E poderia ser de outra maneira? Não, não quando esses meios são empregados! Aqui estão pessoas que possuem um modo de viver diferente do nosso, outras aptidões, outras necessidades; em vez de estudar essas necessidades e aptidões, buscando adaptá-los à nossa civilização gradualmente, pouco à pouco, sem exigir que eles tomem mais dela do que podem assimilar, nós tentamos submetê-los a ela de uma vez só, nós quebramos tudo em pedaços; e não só fazemos com que se tornem refratários, como tornamos a experiência fatal para eles.
+</p>
+
+<p>
+Quão glorioso o papel do então chamado homem civilizado poderia ter sido, se tivesse simplesmente entendido isto e se ele mesmo não tivesse sido afligido por essas duas pestes, governo e mercantilismo – duas pragas assustadoras, das quais ele faria muito bem em aprender como se auto governar antes de buscar civilizar os outros. A educação de tribos não desenvolvidas poderia ocorrer pacificamente e trazer para a civilização novos elementos, capazes, no curso da adaptação deles, de infundir vida nova nela. Que ninguém nos fale da duplicidade e ferocidade dos bárbaros. Nós temos mais é que ler os relatos daqueles verdadeiros homens corajosos que foram para o meio de tribos desconhecidas, imbuídos unicamente pelo ideal científico e o desejo pelo conhecimento. Tais pessoas foram bem sucedidas em fazer amizade com esses povos, foram para o meio deles, sem nada a temer; duplicidade e ferocidade vieram somente com esses traficantes miseráveis que falsamente se adornaram com o nome de viajantes, não vendo nada em suas viagens além de um bom acordo comercial ou político. Eles estimularam a animosidade desses povos contra os brancos ao traí-los em suas trocas, ao descumprir seus acordos, ao massacrá-los se preciso fosse, quando eles puderam fazê-lo impunemente.
+</p>
+
+<p>
+Nós devemos mostrar os fatos? Vamos ler os livros de Octon Vigné, e <em>Chez les Hova</em> de Jean Carol. As atrocidades dos Channoines e dos Voulets não estão muito distantes de nós na medida que nós persistimos em não nos lembrar delas. Quanto às explorações dos civilizadores italianos em Tripolitania, elas são dos dias atuais.
+</p>
+
+<p>
+Avante, avante, filantropos do comércio, civilizadores pela espada! Suporte suas ações em benefício da civilização! Aquilo que você chama, aquilo que você disfarça sob o nome de colonização, tem um nome bem definido no seu código, quando é a ação de alguns obscuros indivíduos: se chama “pilhagem e assassinato por grupos armados”. Mas a civilização não tem nada em comum com suas práticas de roubos de estrada!
+</p>
+
+<div class="center">
+
+<p>
+* * *
+</p>
+
+</div>
+
+<p>
+O que as classes dominantes precisam são novos mercados para seus produtos e novos povos para explorar; para isso eles enviam seus Solcillets, seus de Brazzas, seus Crampels, Triviers, etc., em busca de territórios desconhecidos, para lá abrirem empresas que devem entregar esses países para sua exploração ilimitada. Eles começam explorando comercialmente e terminam explorando de todas as formas, quando estas tribos são trazidas sob seu protetorado. O que eles necessitam são de imensas extensões de terra que eles podem anexar gradualmente depois de despovoá-las; eles não precisam de bastante espaço no qual eles possam deslocar a população excedente que os incomode e comprar os parlamentares que se tornem seus cúmplices na Casa [dos Representantes]?
+</p>
+
+<p>
+Vocês, governantes, são civilizadores? Por favor! O que vocês fizeram com essas tribos que habitaram na América e que desaparecem a cada dia, dizimadas pelas traições, aquelas tribos das quais, desafiando a fé professada, vocês arrancaram, pouco a pouco, as terras de caça que vocês reconheceram como deles? O que vocês fizeram com as tribos da Polinésia, que todos os viajantes concordaram em retratar como povos fortes e vigorosos e que agora estão desaparecendo sob seu domínio?
+</p>
+
+<p>
+Vocês, civilizadores? Mas do jeito que sua civilização caminha, se os trabalhadores estão prestes a sucumbir na luta a qual vocês os levaram, vocês, por outro lado, não tardarão em sucumbir da mesma forma por meio de sua indolência e preguiça, assim como a queda das civilizações grega e romana, que, tendo alcançado o ápice da luxúria e da exploração, tendo perdido todas as capacidades de luta, preservando a capacidade do prazer, sucumbiram muito mais sob a pressão de seus próprios excessos, mais do que sob os sopros dos bárbaros que, entrando na batalha com o máximo de sua força, não tiveram grandes problemas em derrubar essa civilização em rápido declínio.
+</p>
+
+<p>
+Como vocês se comprometeram em destruir estas raças, não inferiores, mas apenas retardatárias, vocês tendem, da mesma maneira, a destruir a classe trabalhadora, que vocês também qualificam como inferiores. Dia após dia vocês buscam eliminar o trabalhador da oficina, substituindo-o por máquinas. Seu triunfo seria o fim da humanidade; por perder, pouco a pouco, a capacidade adquirida pela necessidade da luta, vocês poderiam retornar as formas ancestrais mais rudimentares da sociedade e a humanidade logo não teria nenhum outro ideal além daquele de uma associação de sacos digestivos comandando uma nação de máquinas, servida por autômatos, sem que restasse nada de humano além do nome.
+</p>
+
+ </div>
+  <hr />
+  
+  <div id="impressum">
+
+    
+
+    
+    <div class="amw-impressum amw-text-source" id="source">
+    <a class="text-amuse-link text-amuse-is-single-link" href="https://ithanarquista.wordpress.com/classicos-anarquistas/jean-grave/grave-jean-colonizacao/">https://ithanarquista.wordpress.com/classicos-anarquistas/jean-grave/grave-jean-colonizacao/</a>
+    </div>
+    
+    
+    <div class="amw-impressum amw-text-notes" id="notes">
+    Tradução do Inglês ao Português: Ivan Thomaz de Oliveira. Revisão: Instituto de Teoria e História Anarquista.
+    </div>
+    
+
+    
+
+    
+
+    
+
+    
+
+
+  </div>
+  
+</div>
+</body>
+</html>
+
+

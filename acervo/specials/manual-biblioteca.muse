@@ -1,0 +1,155 @@
+#title Manual para inclusão de textos
+#lang pt
+#pubdate 2025-01-31T03:49:43
+
+Para enviar um novo texto, clique no botão "Adicionar novo texto" localizado na barra superior do site.
+
+Preencha os campos obrigatórios, como título, autor e conteúdo do texto. Certifique-se de que o texto esteja formatado corretamente, seguindo as diretrizes de formatação da biblioteca. A Biblioteca utiliza a marcação Text::Amuse para formatar os textos.
+
+Após o envio, seu texto passará por uma moderação para garantir a conformidade com as diretrizes da biblioteca. Você será notificado por e-mail sobre a aprovação ou necessidade de ajustes no seu texto.
+
+Uma vez aprovado, seu texto estará disponível na Biblioteca Anarquista Lusófona para leitura e download em diversos formatos, como PDF, EPUB e HTML.
+
+Não é possível a inclusão direta de PDF. As inclusões precisam ser em texto.
+
+Para mais informações sobre o projeto e diretrizes de publicação, visite a seção "Sobre este projeto" no site da biblioteca.
+
+Dicas de formatação:
+
+1. Títulos de seção: Use asteriscos no início da linha para indicar o nível do título.
+
+Exemplo:
+
+<example>
+
+ * Capítulo 1
+
+ ** Seção 1.1
+
+ *** Subseção 1.1.1
+
+</example>
+
+Observação: Certifique-se de adicionar um espaço entre os asteriscos e o título. O título será automaticamente destacado em negrito e aparecerá no sumário em forma de link.
+
+2. Notas de rodapé:
+
+Para adicionar uma nota de rodapé, insira o texto da nota entre colchetes no ponto desejado do texto.
+
+Exemplo:
+
+<example>
+
+Este é um exemplo de texto com uma nota de rodapé[1].
+
+</example>
+
+Nesse exemplo, o conteúdo da nota deve ser adicionado em outra linha, que começa com <verbatim>[x]</verbatim>. Por exemplo:
+
+<example>
+
+[1] Esta é uma nota de rodapé.
+
+</example>
+
+Observação: Certifique-se de adicionar um espaço antes do início do texto da nota de rodapé, como no exemplo. As notas aparecerão no final do texto.
+
+3. Evite quebras de linha excessivas:
+
+Quebras de linha simples (quando está digitando e aperta Enter) não são lidas pelo Amuse. Use uma linha em branco para separar parágrafos (apertando Enter duas vezes). Evite inserir quebras de linha manuais (<verbatim><br><verbatim>) para melhorar a compatibilidade do texto com outros formatos.
+
+Se precisar definir uma quebra de página, use cinco asteriscos com espaços entre eles:
+
+Exemplo:
+
+<example>
+
+ * * * * *
+
+</example>
+
+4. Citações:
+
+Para incluir uma citação preservando os espaços de linha e quebras de linha simples, inicie a linha com um sinal de “maior que” (>).
+
+Exemplo:
+
+<example>
+
+> Esta é uma citação em bloco.
+
+</example>
+
+Ou utilize <verbatim><verse>Seu texto</verse></verbatim>
+
+Para formatar automaticamente a seção de referências bibliográficas, siga o exemplo:
+
+<example>
+
+<bilbio>
+
+Suas referências bibliográficas
+
+</bilbio>
+
+</example>
+
+Você também pode centralizar o texto com <verbatim><center>texto centralizado</center></verbatim>.
+
+5. Incluindo tabelas
+
+<example>
+
+Barras triplas ||| Separam os campos do rodapé
+
+Barras duplas || Separam os campos do cabeçalho
+
+Barras simples | Separam os campos do corpo do texto
+
+|+ Esta é a legenda da tabela +|
+
+</example>
+
+6. Links e imagens:
+
+Clique na caixa de seleção “Tornar todos os links ativos”, na seção “Filtros”, para transformar toda URL do seu texto num link clicável. Ou adicione o link entre colchetes duplos:
+
+<example>
+
+[[link][descrição]]
+
+</example>
+
+Images são um tipo de link:
+
+<example>
+
+[[exemplo de imagem.png]]
+
+</example>
+
+É preciso carregar a imagem no editor para usá-la no texto. Clique na caixa de seleção “Insira o arquivo no corpo na posição do cursor” e depois clique no botão em “Escolher arquivo” para criar um link para a imagem automaticamente.
+
+Para adicionar uma legenda na imagem, faça como no exemplo da descrição de link:
+
+<example>
+
+[[imagem][legenda]]
+
+</example>
+
+Observação: Não são permitidos URLs remotos. Além disso, a verificação de caminho é bastante rigorosa, portanto, use apenas nomes de arquivos alfanuméricos para suas imagens.
+
+Para incluir uma linha horizontal, digite quatro traços. Não se esqueça de colocar linhas em branco antes e depois dos traços, ou serão considerados parte de um parágrafo.
+
+Exemplo:
+
+<example>
+
+----
+
+</example>
+
+Aconselhamos abrir a página de edição de um texto já publicado para ver um exemplo de formatação aceitável.
+
+Para mais informações, consulte o manual completo do Amuse, em inglês: [[https://amusewiki.org/library/manual]]

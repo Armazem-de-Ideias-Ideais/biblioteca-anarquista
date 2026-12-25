@@ -1,0 +1,393 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="pt" lang="pt" dir="ltr">
+<head>
+  <meta http-equiv="Content-type" content="application/xhtml+xml; charset=UTF-8" />
+  <title>Geração Diáspora</title>
+  <style type="text/css">
+ <!--/*--><![CDATA[/*><!--*/
+
+
+
+
+html,body {
+	margin:0;
+	padding:0;
+	border: none;
+ 	background: transparent;
+	font-family: "CMU Serif", serif;
+    word-wrap: break-word;
+}
+
+div#thework {
+    margin-top: 3em;
+}
+
+div#thework > p {
+   margin: 0;
+   text-indent: 1em;
+   text-align: justify;
+}
+
+p.tableofcontentline {
+   margin: 0;
+}
+
+blockquote > p, li > p {
+   margin-top: 0.5em;
+   text-indent: 0em;
+   text-align: justify;
+}
+
+a {
+   color:#000000;
+   text-decoration: underline;
+}
+
+.table-of-contents a {
+   text-decoration: none;
+}
+
+
+
+
+div#page {
+   margin:20px;
+   padding:20px;
+}
+
+
+.muse-sc {
+   font-variant: small-caps;
+}
+
+.muse-sf {
+   font-family: "CMU Sans Serif",Helvetica,Arial, sans-serif;
+}
+
+pre, code {
+    font-family: "CMU Typewriter Text",Consolas, courier, monospace;
+}
+
+pre {
+    overflow: auto;
+}
+
+/* invisibles */
+span.hiddenindex, span.commentmarker, .comment, span.tocprefix, #hitme {
+    display: none
+}
+
+h1 {
+    font-size: 200%;
+    margin: .67em 0;
+    clear: both;
+}
+h2 {
+    font-size: 180%;
+    margin: .75em 0;
+    clear: both;
+}
+h3 {
+    font-size: 150%;
+    margin: .83em 0;
+    clear: both;
+}
+h4 {
+    font-size: 130%;
+    margin: 1.12em 0;
+    clear: both;
+}
+h5 {
+    font-size: 115%;
+    margin: 1.5em 0;
+    clear: both;
+}
+h6 {
+    font-size: 100%;
+    margin: 0;
+    clear: both;
+}
+
+
+
+
+
+sup, sub {
+    font-size: 80%;
+    line-height: 0;
+}
+
+/* invisibles */
+span.hiddenindex, span.commentmarker, .comment, span.tocprefix, #hitme {
+    display: none
+}
+
+.comment {
+    background: rgb(255,255,158);
+}
+
+.verse {
+    margin: 24px 48px;
+    overflow: auto;
+}
+
+table, th, td {
+    border: solid 1px black;
+    border-collapse: collapse;
+}
+
+td, th {
+    padding: 2px 5px;
+}
+
+table {
+    margin: 24px auto;
+}
+
+td, th { vertical-align: top; }
+
+caption {
+    caption-side:bottom;
+}
+
+table.markdown-style-table,
+table.markdown-style-table th,
+table.markdown-style-table td {
+    border: none;
+}
+
+table.markdown-style-table > thead > tr > th,
+table.markdown-style-table > thead > tr > td {
+    border-bottom: solid 1px black;
+}
+
+table.markdown-style-table > tfoot > tr > th,
+table.markdown-style-table > tfoot > tr > td {
+    border-top: solid 1px black;
+}
+
+table.markdown-style-table > thead > tr > td {
+    border-bottom: solid 1px black;
+}
+
+hr {
+    margin: 24px 0;
+    color: #000;
+    height: 1px;
+    background-color: #000;
+}
+
+img.embedimg {
+    max-width:90%;
+}
+div.image, div.float_image_f {
+    margin: 1em;
+    text-align: center;
+    padding: 3px;
+    background-color: white;
+}
+
+div.float_image_r {
+    float: right;
+    text-align: center;
+    margin: 1em 0 1em 1em;
+}
+
+div.float_image_l {
+    float: left;
+    text-align: center;
+    margin: 1em 1em 1em 0;
+}
+
+div.float_image_f {
+    margin-top: 3em;
+    margin-bottom: 3em;
+    clear: both;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.biblio p, .play p {
+  margin-left: 1em;
+  text-indent: -1em;
+}
+
+div.biblio, div.play {
+  padding: 24px 0;
+}
+
+div.caption {
+    padding-top: 1em;
+    text-align: center;
+}
+
+div.center {
+    text-align: center;
+    margin: 1em 0 1em 0;
+}
+
+div.right {
+    text-align: right;
+    margin: 1em 0 1em 0;
+}
+
+div.right > p {
+    margin: 0;
+}
+
+div.center > p {
+    margin: 0;
+}
+
+.toclevel1 {
+	font-weight: bold;
+	font-size:110%;
+}	
+
+.toclevel2 {
+	font-weight: bold;
+	font-size: 100%;
+    padding-left: 1em;
+}
+
+.toclevel3 {
+	font-weight: normal;
+	font-size: 90%;
+    padding-left: 2em;
+}
+
+.toclevel4 {
+	font-weight: normal;
+	font-size: 80%;
+    padding-left: 3em;
+}
+
+/* definition lists */
+
+dt {
+	font-weight: bold;
+}
+dd {
+    margin: 0;
+    padding-left: 2em;
+}
+
+/* footnotes */
+
+a.footnote, a.footnotebody {
+    font-size: 80%;
+    line-height: 0;
+    vertical-align: super;
+    text-decoration: none;
+}
+
+* + p.fnline, * + p.secondary-fnline {
+    border-top: 1px solid black;
+    padding-top: 0.5em;
+}
+
+p.fnline + p.fnline,  p.secondary-fnline + p.secondary-fnline {
+    border-top: none;
+    padding-top: 0;
+}
+
+p.fnline, p.secondary-fnline {
+    font-size: 80%;
+}
+
+/* end footnotes */
+
+div.amw-impressum {
+    margin-top: 1em;
+}
+
+div.amw-impressum-container {
+    margin-top: 10em;
+}
+
+
+@media only screen {
+  body {
+    margin: 40px auto;
+    max-width: 720px;
+    line-height: 1.6;
+    font-size: 18px;
+    color: rgb(0, 0, 0);
+    padding: 0 20px;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    line-height: 1.2;
+  }
+}
+  /*]]>*/-->
+    </style>
+</head>
+<body>
+ <div id="page">
+  
+  
+  <h2 class="amw-text-author">gverc</h2>
+  
+  <h1 class="amw-text-title">Geração Diáspora</h1>
+  
+  <h2>Produzindo territórios a partir do desterro</h2>
+  
+  
+  <h3 class="amw-text-date">08/09/2023</h3>
+  
+  
+  
+ <div id="thework">
+
+<p>
+Como bom filho de caçador, tenho uma tendência ao movimento. Saí tarde de casa, mas decidi vir para longe de minha casa e da família, em partes na tentativa de romper com velhas práticas adoecedoras que recebemos como herança e tentar produzir outras formas de viver. Nesse movimento, sem saber, abracei a diáspora que sou. Minha família, fundada no desterro dos povos do interior de Pernambuco e dos povos-territórios transatlânticos chegados de África, se compôs como tantas outras, tentando manter suas formas de vida e se defender do habitar colonial, que entre gerações se forçou em nossos hábitos e a cada vida, se fez mais presente. Romper com essa tradição ao mesmo tempo que busco retomar a história e os laços que foram sendo deixados para o passado é o grande esforço que me cabe atualmente.
+</p>
+
+<p>
+Porém é interessante pensar que esse não é um caminho unicamente meu. De forma tão consoladora quanto assustadora, vejo várias pessoas que como eu, orbitando os 30, buscam entender novamente suas histórias, se reconectarem com a ancestralidade e em muitos momentos, apesar da violência neoliberal de nosso tempo, encontrar outras formas de viver. Apesar da forma ainda adoecida que isso possa acontecer, cooptada por conglomerados tecnológicos que capturam e deturpam as mudanças que tentam se apresentar, buscamos repensar a forma como nos ensinaram a viver, contestando a monogamia, as dinâmicas familiares, o adoecimento psíquico que carregamos pela falta de movimentos de cura de quem nos precedeu. A pouca esperança que isso promove reside mais no peso da mão do Estado em tentar nos manter desencantados que no desejo coletivo por mudança, esse latente nas mentes velhas e jovens por toda a parte.
+</p>
+
+<p>
+De nós que somos resultado da diáspora, folhas ao vento das tantas árvores que derrubaram aqui e lá ao longo dos séculos, recai então uma missão tão bela quanto ingrata. Enquanto os povos que permaneceram nos territórios seguem lutando para mantê-los vivos e receber quem tem a oportunidade de regressar, nós que vagamos ao vento tentamos recriar mundos pelo caminho. A estrada acaba por se tornar nosso território, sendo as vidas marcadas pelas famílias e comunidades que tentamos produzir (por vezes inconscientemente) ao longo do processo. É duro o processo de entender de que não há mais o mundo pré-colonial. Não há retorno para Matamba e tampouco uma terra sem brancos e sem aos hábitos coloniais de produção de morte. Nascemos num momento da história que até existir fora dos mapas é algo quase inviável, dado o povoamento do céu por satélites e seu esvaziamento de significados. Cercados de tecnologias da máquina que nos desterrou e vítimas do apagamento das nossas tecnologias de vida e encantamento, ficamos responsáveis por criar os mundos pós-coloniais.
+</p>
+
+<p>
+É importante frisar que isso não é e nem será feito hasteando grandes bandeiras, como os colonizadores decoloniais têm insistido em fazer. O fazemos através de nossos corpos. A partir de nossos amores. Buscamos praticar aquilo que pensamos que precisa ser diferente. Erramos diferente. Pagamos o preço diário da desorientação, sabendo o que não queremos reproduzir e tentando por tentativa e erro dar forma a algo que possamos ficar contentes em chamar de vida. Assim, vamos talhando com nossos amores, frustrações, incertezas e porque não, com nosso gozo, os territórios que estarão aí à beira da estrada para quem vier depois de nós.
+</p>
+
+<p>
+Todo mundo é ancestral de alguém. Hoje estamos onde a correnteza de tantas outras vidas nos trouxe. Daqui, tentamos produzir os mundos onde tantos outros mundos se formarão e seguirão. Da destruição e desolação deixada pra nós (e de nós) refazemos o movimento feito por nossas/os ancestrais. É fácil esquecer, mas todo território um dia foi fundado. Em algum momento as pessoas decidiram parar num determinado local, assumiram o compromisso de estabelecer um convívio e passaram a trabalhar, ao longo de séculos, para fundamentar tudo o que vemos hoje como tradição. Seja pela guerra, pelo diálogo, pelos consensos e dissensos, o que vemos hoje como territórios ancestrais são o produto da decisão tomada há tempos e repassada vida após vida de manter o encantamento, de manter o mundo. No meio disso chegaram as diversas apresentações do maquinário colonial que esquartejaram e desenvolveram esses espaços. Do sangue espalhado desse massacre brotamos nós.
+</p>
+
+<p>
+Dessa maneira, nos resta dar continuidade a esse jogo entra a radicalidade e a sobrevivência material. A ruptura com o que nos foi posto na tentativa de curar nós mesmos e por consequência, produzir mundos saudáveis. Acredito que seja revigorante pensar nisso ao nos colocarmos para novas relações e amores, visto que a solidão persegue quem por tantas vezes se vê sem lugar. Cada vínculo estabelecido, cada afeto cultivado é um pedaço possível do mundo que estamos a criar. Fazer esses movimentos de maneira consciente e intencional nos move então em direção à mudança. Se as grandes revoluções anunciadas a plenos pulmões por políticos de tantas frentes seguem sem se mexer, a nós, descendentes dos povos que não precisaram de revoluções pois se mantinham conscientemente em mudança, talvez caiba viver micro-revolucionando nossos dias. Cultivando esses territórios de trânsito, construindo as comunidades que estão por vir e intencionalmente, tecendo os amanhãs que serão vistos no horizonte dessa estrada. A soma desses esforços podem permitir que alguns dos nossos um dia consigam produzir assentamentos e geracionar territórios por aí. Enquanto isso, a diáspora segue com seu vento deixando de ser o sinônimo de nossa catástrofe para se tornar o anúncio da vida se espalhando e tomando de conta.
+</p>
+
+ </div>
+  <hr />
+  
+  <div id="impressum">
+
+    
+
+    
+    
+
+    
+
+    
+
+    
+
+    
+
+
+  </div>
+  
+</div>
+</body>
+</html>
+
+

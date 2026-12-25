@@ -1,0 +1,578 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="pt" lang="pt" dir="ltr">
+<head>
+  <meta http-equiv="Content-type" content="application/xhtml+xml; charset=UTF-8" />
+  <title>Rumo à mais queer das insurreições</title>
+  <style type="text/css">
+ <!--/*--><![CDATA[/*><!--*/
+
+
+
+
+html,body {
+	margin:0;
+	padding:0;
+	border: none;
+ 	background: transparent;
+	font-family: "CMU Serif", serif;
+    word-wrap: break-word;
+}
+
+div#thework {
+    margin-top: 3em;
+}
+
+div#thework > p {
+   margin: 0;
+   text-indent: 1em;
+   text-align: justify;
+}
+
+p.tableofcontentline {
+   margin: 0;
+}
+
+blockquote > p, li > p {
+   margin-top: 0.5em;
+   text-indent: 0em;
+   text-align: justify;
+}
+
+a {
+   color:#000000;
+   text-decoration: underline;
+}
+
+.table-of-contents a {
+   text-decoration: none;
+}
+
+
+
+
+div#page {
+   margin:20px;
+   padding:20px;
+}
+
+
+.muse-sc {
+   font-variant: small-caps;
+}
+
+.muse-sf {
+   font-family: "CMU Sans Serif",Helvetica,Arial, sans-serif;
+}
+
+pre, code {
+    font-family: "CMU Typewriter Text",Consolas, courier, monospace;
+}
+
+pre {
+    overflow: auto;
+}
+
+/* invisibles */
+span.hiddenindex, span.commentmarker, .comment, span.tocprefix, #hitme {
+    display: none
+}
+
+h1 {
+    font-size: 200%;
+    margin: .67em 0;
+    clear: both;
+}
+h2 {
+    font-size: 180%;
+    margin: .75em 0;
+    clear: both;
+}
+h3 {
+    font-size: 150%;
+    margin: .83em 0;
+    clear: both;
+}
+h4 {
+    font-size: 130%;
+    margin: 1.12em 0;
+    clear: both;
+}
+h5 {
+    font-size: 115%;
+    margin: 1.5em 0;
+    clear: both;
+}
+h6 {
+    font-size: 100%;
+    margin: 0;
+    clear: both;
+}
+
+
+
+
+
+sup, sub {
+    font-size: 80%;
+    line-height: 0;
+}
+
+/* invisibles */
+span.hiddenindex, span.commentmarker, .comment, span.tocprefix, #hitme {
+    display: none
+}
+
+.comment {
+    background: rgb(255,255,158);
+}
+
+.verse {
+    margin: 24px 48px;
+    overflow: auto;
+}
+
+table, th, td {
+    border: solid 1px black;
+    border-collapse: collapse;
+}
+
+td, th {
+    padding: 2px 5px;
+}
+
+table {
+    margin: 24px auto;
+}
+
+td, th { vertical-align: top; }
+
+caption {
+    caption-side:bottom;
+}
+
+table.markdown-style-table,
+table.markdown-style-table th,
+table.markdown-style-table td {
+    border: none;
+}
+
+table.markdown-style-table > thead > tr > th,
+table.markdown-style-table > thead > tr > td {
+    border-bottom: solid 1px black;
+}
+
+table.markdown-style-table > tfoot > tr > th,
+table.markdown-style-table > tfoot > tr > td {
+    border-top: solid 1px black;
+}
+
+table.markdown-style-table > thead > tr > td {
+    border-bottom: solid 1px black;
+}
+
+hr {
+    margin: 24px 0;
+    color: #000;
+    height: 1px;
+    background-color: #000;
+}
+
+img.embedimg {
+    max-width:90%;
+}
+div.image, div.float_image_f {
+    margin: 1em;
+    text-align: center;
+    padding: 3px;
+    background-color: white;
+}
+
+div.float_image_r {
+    float: right;
+    text-align: center;
+    margin: 1em 0 1em 1em;
+}
+
+div.float_image_l {
+    float: left;
+    text-align: center;
+    margin: 1em 1em 1em 0;
+}
+
+div.float_image_f {
+    margin-top: 3em;
+    margin-bottom: 3em;
+    clear: both;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.biblio p, .play p {
+  margin-left: 1em;
+  text-indent: -1em;
+}
+
+div.biblio, div.play {
+  padding: 24px 0;
+}
+
+div.caption {
+    padding-top: 1em;
+    text-align: center;
+}
+
+div.center {
+    text-align: center;
+    margin: 1em 0 1em 0;
+}
+
+div.right {
+    text-align: right;
+    margin: 1em 0 1em 0;
+}
+
+div.right > p {
+    margin: 0;
+}
+
+div.center > p {
+    margin: 0;
+}
+
+.toclevel1 {
+	font-weight: bold;
+	font-size:110%;
+}	
+
+.toclevel2 {
+	font-weight: bold;
+	font-size: 100%;
+    padding-left: 1em;
+}
+
+.toclevel3 {
+	font-weight: normal;
+	font-size: 90%;
+    padding-left: 2em;
+}
+
+.toclevel4 {
+	font-weight: normal;
+	font-size: 80%;
+    padding-left: 3em;
+}
+
+/* definition lists */
+
+dt {
+	font-weight: bold;
+}
+dd {
+    margin: 0;
+    padding-left: 2em;
+}
+
+/* footnotes */
+
+a.footnote, a.footnotebody {
+    font-size: 80%;
+    line-height: 0;
+    vertical-align: super;
+    text-decoration: none;
+}
+
+* + p.fnline, * + p.secondary-fnline {
+    border-top: 1px solid black;
+    padding-top: 0.5em;
+}
+
+p.fnline + p.fnline,  p.secondary-fnline + p.secondary-fnline {
+    border-top: none;
+    padding-top: 0;
+}
+
+p.fnline, p.secondary-fnline {
+    font-size: 80%;
+}
+
+/* end footnotes */
+
+div.amw-impressum {
+    margin-top: 1em;
+}
+
+div.amw-impressum-container {
+    margin-top: 10em;
+}
+
+
+@media only screen {
+  body {
+    margin: 40px auto;
+    max-width: 720px;
+    line-height: 1.6;
+    font-size: 18px;
+    color: rgb(0, 0, 0);
+    padding: 0 20px;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    line-height: 1.2;
+  }
+}
+  /*]]>*/-->
+    </style>
+</head>
+<body>
+ <div id="page">
+  
+  
+  <h2 class="amw-text-author">Mary Nardini Gang</h2>
+  
+  <h1 class="amw-text-title">Rumo à mais queer das insurreições</h1>
+  
+  
+  <h3 class="amw-text-date">2014</h3>
+  
+  
+  
+  <div class="table-of-contents">
+  <p class="tableofcontentline toclevel2"><span class="tocprefix">&#160;&#160;&#160;&#160;</span><a href="#toc1">I</a></p>
+<p class="tableofcontentline toclevel2"><span class="tocprefix">&#160;&#160;&#160;&#160;</span><a href="#toc2">II</a></p>
+<p class="tableofcontentline toclevel2"><span class="tocprefix">&#160;&#160;&#160;&#160;</span><a href="#toc3">III</a></p>
+<p class="tableofcontentline toclevel2"><span class="tocprefix">&#160;&#160;&#160;&#160;</span><a href="#toc4">IV</a></p>
+<p class="tableofcontentline toclevel2"><span class="tocprefix">&#160;&#160;&#160;&#160;</span><a href="#toc5">V</a></p>
+<p class="tableofcontentline toclevel2"><span class="tocprefix">&#160;&#160;&#160;&#160;</span><a href="#toc6">VI</a></p>
+<p class="tableofcontentline toclevel2"><span class="tocprefix">&#160;&#160;&#160;&#160;</span><a href="#toc7">VII</a></p>
+<p class="tableofcontentline toclevel2"><span class="tocprefix">&#160;&#160;&#160;&#160;</span><a href="#toc8">VIII</a></p>
+<p class="tableofcontentline toclevel2"><span class="tocprefix">&#160;&#160;&#160;&#160;</span><a href="#toc9">IX</a></p>
+<p class="tableofcontentline toclevel2"><span class="tocprefix">&#160;&#160;&#160;&#160;</span><a href="#toc10">X</a></p>
+<p class="tableofcontentline toclevel2"><span class="tocprefix">&#160;&#160;&#160;&#160;</span><a href="#toc11">Apêndice: Mitologia Queer Relevante</a></p>
+
+  </div>
+  
+ <div id="thework">
+<h3 id="toc1">I</h3>
+
+
+<p>
+Alguns lerão “queer” como sinônimo de “gay e lésbica” ou “LGBT”. Essa leitura fica aquém. Enquanto aqueles que se encaixam nas construções de “L”, “G”, “B” ou “T” podem cair nos limites discursivos do queer, o queer não é uma área estável para se habitar. Queer não é apenas outra identidade que pode ser incluída em uma lista de categorias sociais organizadas, nem a soma quantitativa de nossas identidades. Em vez disso, é a posição qualitativa de oposição a apresentações de estabilidade – uma identidade que problematiza os limites administráveis da identidade. Queer é um território de tensão, definido contra a narrativa dominante do patriarcado branco hetero monogâmico, mas também por uma afinidade com todos os que são marginalizados, alterizados e oprimidos. Queer é o anormal, o estranho, o perigoso. Queer envolve nossa sexualidade e nosso gênero, mas muito mais. É o nosso desejo e fantasias e mais ainda. Queer é a coesão de tudo que está em conflito com o mundo capitalista heterossexual. Queer é uma rejeição total ao regime do Normal.
+</p>
+<h3 id="toc2">II</h3>
+
+
+<p>
+Como queers, entendemos a Normalidade. Normal é a tirania de nossa condição; reproduzida em todos os nossos relacionamentos. A normalidade é violentamente reiterada a cada minuto de cada dia. Entendemos esta Normalidade como a Totalidade. A Totalidade sendo a interconexão e sobreposição de toda opressão e miséria. A Totalidade é o estado. É o capitalismo. É civilização e império. A totalidade é a crucificação numa cerca. É estupro e assassinato nas mãos da polícia. É “Str8 Acting”<a href="#fn4" class="footnote" id="fn_back4">[4]</a> e “No Fatties or Femmes”. É Queer Eye For The Straight Guy<a href="#fn5" class="footnote" id="fn_back5">[5]</a>. São as lições brutais ensinadas àqueles que não conseguem alcançar o Normal. É todas as maneiras que nos limitamos ou aprendemos a odiar nossos corpos. Nós entendemos a Normalidade muito bem.
+</p>
+<h3 id="toc3">III</h3>
+
+
+<p>
+Quando falamos de guerra social, o fazemos porque a análise purista de classes não nos basta. O que uma visão de mundo econômica marxista significa para uma sobrevivente de um espancamento? Para uma profissional do sexo? Para um adolescente fugitivo e sem-teto? Como pode a análise de classes, sozinha como paradigma para uma revolução, prometer libertação para aqueles de nós que viajam além de nossos gêneros e sexualidades atribuídas? O Proletariado como sujeito revolucionário marginaliza todos cujas vidas não se enquadram no modelo de trabalhador heterossexual. Lênin e Marx nunca foderam como nós. Precisamos de algo um pouco mais completo, algo equipado para ir com ranger de dentes a todas as complexidades de nossa miséria. Simplificando, queremos fazer ruínas da dominação em todas as suas formas variadas e entrelaçadas. Essa luta que habita todas as relações sociais é o que conhecemos como guerra social. É ao mesmo tempo o processo e a condição de um conflito com essa totalidade.
+</p>
+<h3 id="toc4">IV</h3>
+
+
+<p>
+No discurso do queer, estamos falando de um espaço de luta contra essa totalidade – contra a normalidade. Por “queer” queremos dizer “guerra social”. E quando falamos de queer como um conflito com toda dominação, queremos dizer isso
+</p>
+<h3 id="toc5">V</h3>
+
+
+<p>
+Veja, sempre fomos o outro, o estrangeiro, o criminoso. A história das queers nesta civilização sempre foi a narrativa do desviante sexual, do psicopata constitucional inferior, do traidor, do maluco, do imbecil moral. Fomos excluídas na fronteira, no trabalho, nos laços familiares. Fomos forçadas a campos de concentração, à escravidão sexual, a prisões. O normal, o hétero, a família americana sempre se construiu em oposição ao queer.
+</p>
+
+<p>
+Hétero não é queer. O branco não é de cor. Saudável não tem HIV. Homem não é mulher. Os discursos da heterossexualidade, da branquitude e do capitalismo se reproduzem em um modelo de poder. Para o resto de nós, existe a morte. Em sua obra, Jean Genet <a href="#fn1" class="footnote" id="fn_back1">[1]</a> afirma que a vida de uma queer é um exílio onde toda a totalidade deste mundo é construída para nos marginalizar e explorar. Ele coloca o queer como o criminoso. Ele glorifica a homossexualidade <a href="#fn2" class="footnote" id="fn_back2">[2]</a> e a criminalidade como as mais belas e adoráveis formas de conflito com o mundo burguês. Ele escreve sobre os mundos secretos de rebelião e alegria habitados por criminosos e gays.
+</p>
+
+<p>
+Quoth Genet,
+</p>
+
+<blockquote>
+
+<p>
+“Excluído por meu nascimento e gostos da ordem social, não tinha consciência de sua diversidade. Nada no mundo era irrelevante: as estrelas na manga de um general, as cotações da bolsa, a colheita da azeitona, o estilo do judiciário, o mercado do trigo, os canteiros de flores. Nada. Essa ordem, temerosa e temida, cujos detalhes estavam todos interligados, tinha um significado: meu exílio.”
+</p>
+
+</blockquote>
+<h3 id="toc6">VI</h3>
+
+
+<p>
+Um bicha é espancada porque sua apresentação de gênero é muito feminina. Um homem trans pobre não pode pagar seus hormônios que salvam vidas. Uma profissional do sexo é assassinada por seu cliente. Uma pessoa genderqueer é estuprada porque ela só precisava ser “fodida direito”. Quatro lésbicas negras são enviadas para a prisão por ousarem se defender de um agressor heterossexual <a href="#fn3" class="footnote" id="fn_back3">[3]</a>. Policiais nos espancam nas ruas e nossos corpos estão sendo destruídos por empresas farmacêuticas porque não podemos dar um centavo a elas. Queers experimentam, diretamente com nossos corpos, a violência e a dominação deste mundo. Classe, Raça, Gênero, Sexualidade, Capacidade; embora muitas vezes essas categorias de opressão inter-relacionadas e sobrepostas sejam perdidas na abstração, queers são forçadas a entender fisicamente cada uma. Nossos corpos e desejos foram roubados de nós, mutilados e vendidos de volta para nós como um modelo de vida que nunca poderemos incorporar.
+</p>
+
+<p>
+Foucault diz que
+</p>
+
+<blockquote>
+
+<p>
+“o poder deve ser entendido em primeira instância como a multiplicidade de relações de força imanentes à esfera em que operam e que constituem sua própria organização; como os processos que, através de lutas e enfrentamentos incessantes, os transformam, fortalecem ou os revertem; como o suporte que essas relações de força encontram umas nas outras, formando assim uma cadeia ou sistema, ou, ao contrário, as disjunções e contradições que as isolam umas das outras; e, por último, como as estratégias em que se efetivam, cujo desenho geral ou cristalização institucional se materializa no aparelho do Estado, na formulação da lei, nas diversas hegemonias sociais”.
+</p>
+
+</blockquote>
+
+<p>
+Experimentamos a complexidade da dominação e do controle social amplificados pela heterossexualidade. Quando a polícia nos mata, queremos que eles também morram. Quando as prisões aprisionam nossos corpos e nos estupram porque nossos gêneros não são contidos da mesma forma, é lógico que queremos fogo para todos eles. Quando as fronteiras são erguidas para construir uma identidade nacional ausente de pessoas de cor e queers, vemos apenas uma solução: todas as nações e fronteiras reduzidas a escombros.
+</p>
+<h3 id="toc7">VII</h3>
+
+
+<p>
+A perspectiva de queers dentro do mundo heteronormativo é uma lente através da qual podemos criticar e atacar o aparato do capitalismo. Podemos analisar as formas como a Medicina, o Sistema Prisional, a Igreja, o Estado, o Casamento, a Mídia, as Fronteiras, o Exército e a Polícia são usados para nos controlar e destruir. Mais importante, podemos usar esses casos para articular uma crítica coesa de todas as maneiras pelas quais somos alienados e dominados.
+</p>
+
+<p>
+Queer é uma posição para atacar mais o normativo, uma posição para entender e atacar as formas pelas quais o normal é reproduzido e reiterado. Ao desestabilizar e problematizar a normalidade, podemos desestabilizar e nos tornar um problema para a Totalidade.
+</p>
+
+<p>
+A história do movimento queer organizado nasceu dessa posição. A trans mais marginalizada, pessoas de cor, profissionais do sexo - sempre foram os catalisadores de explosões desenfreadas de resistência queer. Essas explosões foram combinadas com uma análise radical que afirma de todo o coração que a libertação das pessoas queer está intrinsecamente ligada à aniquilação do capitalismo e do estado. Não é de admirar, então, que as primeiras pessoas a falar publicamente sobre a libertação sexual neste país tenham sido anarquistas, ou que aqueles no século passado que lutaram pela libertação queer também lutaram simultaneamente contra o capitalismo, o racismo, o patriarcado e o império. Esta é a nossa história.
+</p>
+<h3 id="toc8">VIII</h3>
+
+
+<p>
+Se a história prova alguma coisa, é que o capitalismo tem uma traiçoeira tendência recuperativa para pacificar os movimentos sociais radicais. Funciona de forma bastante simples, na verdade. Um grupo ganha privilégio e poder dentro de um movimento e, logo depois, vende seus companheiros. Alguns anos depois de stonewall<a href="#fn6" class="footnote" id="fn_back6">[6]</a>, homens brancos gays ricos marginalizaram completamente todos que tornaram seu movimento possível e abandonaram sua revolução com eles. Antigamente ser queer era estar em conflito direto com as forças de controle e dominação. Agora, nos deparamos com uma condição de total estagnação e esterilidade. Como sempre, o capital recuperou rainhas de rua que atiravam tijolos e as transformou em políticos e ativistas de terno. Existem republicanos de log cabin<a href="#fn7" class="footnote" id="fn_back7">[7]</a> e “stonewall” refere-se a democratas gays. Há bebidas energéticas gays e uma estação de televisão “queer” que faz guerra contra as mentes, corpos e autoestima de jovens impressionáveis.
+</p>
+
+<p>
+O establishment político “LGBT” tornou-se uma força de assimilação, gentrificação, poder do estado e do capital. A identidade gay tornou-se tanto uma mercadoria comercializável quanto um dispositivo de retirada da luta contra a dominação. Agora eles não criticam o casamento, os militares ou o estado. Em vez disso, temos campanhas para assimilação queer em cada uma dessas coisas. Sua política é a defesa dessas instituições opressivas, ao invés da aniquilação de todas elas. “Gays podem matar pessoas pobres em todo o mundo, assim como pessoas heterossexuais!” “Os gays podem manter as rédeas do estado e do capital, assim como os heterossexuais!” “Somos como você.” Os assimilacionistas querem nada menos do que construir o homossexual como normal - branco, monogâmico, rico, 2,5 filhos, carros caros e uma cerca branca em casa. Essa construção, evidentemente, reproduz a estabilidade da heterossexualidade, da branquitude, do patriarcado, do gênero binário e do próprio capitalismo.
+</p>
+
+<p>
+Se queremos genuinamente arruinar essa totalidade, precisamos fazer uma ruptura. Não precisamos de inclusão no casamento, nas forças armadas e no estado. Precisamos acabar com eles. Chega de políticos, CEOs e policiais gays. Precisamos articular rápida e imediatamente um grande abismo entre a política de assimilação e a luta pela libertação.
+</p>
+
+<p>
+Precisamos redescobrir nossa herança desenfreada como anarquistas queer. Precisamos destruir as construções de normalidade e, em vez disso, criar uma posição baseada em nossa alienação dessa normalidade e capaz de desmantelá-la. Devemos usar essas posições para instigar rupturas, não apenas do mainstream assimilacionista, mas do próprio capitalismo. Essas posições podem se tornar ferramentas de uma força social pronta para criar uma ruptura completa com este mundo. Nossos corpos nasceram em conflito com essa ordem social. Precisamos aprofundar esse conflito e fazê-lo se espalhar.
+</p>
+<h3 id="toc9">IX</h3>
+
+
+<p>
+Susan Stryker escreve que o estado age para
+</p>
+
+<blockquote>
+
+<p>
+“regular os corpos, tanto grandes como pequenos, ao enredá-los em normas e expectativas que determinam que tipos de vida são considerados vivíveis ou úteis e fechando o espaço de possibilidade e transformação imaginativa onde a vida das pessoas começa a exceder e escapar do uso do estado para eles.”
+</p>
+
+</blockquote>
+
+<p>
+Devemos criar um espaço onde seja possível que o desejo floresça. Esse espaço, certamente, exige conflito com essa ordem social. Desejar, num mundo estruturado para confinar o desejo, é uma tensão que vivemos diariamente. Devemos entender essa tensão para que possamos nos tornar poderosos por meio dela - devemos entendê-la para que ela possa destruir nosso confinamento.
+</p>
+
+<p>
+Este terreno, nascido da ruptura, deve desafiar a opressão em sua totalidade. Isso, sem dúvida, significa negação total deste mundo. Devemos nos tornar corpos em revolta. Precisamos mergulhar e entrar no poder. Podemos aprender a força de nossos corpos na luta por espaço para nossos desejos. No desejo encontraremos o poder de destruir não só o que nos destrói, mas também aqueles que aspiram a fazer de nós uma alegre imitação daquilo que nos destrói. Devemos estar em conflito com os regimes do normal. Isso significa estar em guerra com tudo. Se desejamos um mundo sem restrições, devemos destruir este mundo. Devemos viver além da medida, amar e desejar das formas mais devastadoras. Devemos entender o sentimento de guerra social. Podemos aprender a ser uma ameaça, podemos nos tornar a mais queer das insurreições.
+</p>
+<h3 id="toc10">X</h3>
+
+
+<p>
+Para ser preciso: nos desesperamos por nunca podermos estar tão bem vestidos ou cultos quanto os Fab Five. Não encontramos nada em Brokeback Mountain. Passamos muito tempo nos arrastando pelos corredores com a cabeça baixa. Não damos a mínima para o casamento ou para o exército. Mas, oh, nós tivemos o sexo mais quente em todos os lugares de todas as maneiras que não deveríamos e os outros meninos na escola definitivamente não podem saber disso.
+</p>
+
+<p>
+E quando eu tinha dezesseis anos, um valentão me empurrou e me chamou de bicha. Eu bati na boca dele. A relação do meu punho com o rosto dele foi muito mais sexy e libertadora do que qualquer coisa que a MTV já ofereceu à nossa geração. Com o pré-sêmen do desejo nos lábios soube desde então que era um anarquista. Em suma, este mundo nunca foi suficiente para nós. Dizemos a ele: “queremos tudo, desgraçado, tente nos impedir!”
+</p>
+
+<p>
+<br />
+<strong>Nos tornemos decadentes!
+<br />
+Depravação é a nossa política!
+<br />
+Depravação é a nossa vida!</strong>
+</p>
+<h3 id="toc11">Apêndice: Mitologia Queer Relevante</h3>
+
+
+<p>
+Cooper&#x27;s Donuts era uma loja de donuts aberta a noite toda em um trecho decadente da Main Street em Los Angeles. Era um ponto de encontro regular para rainhas de rua e prostitutas queer em todas as horas da noite. O assédio policial era um elemento regular do Cooper, mas em uma noite de maio de 1959, os bichas reagiram. O que começou com os clientes jogando rosquinhas na polícia se transformou em brigas de rua. No caos que se seguiu, todos os rebeldes empunhando rosquinhas escaparam noite adentro.
+</p>
+
+<p>
+Um fim de semana em agosto de 1966 - Compton&#x27;s, uma lanchonete 24 horas no bairro de Tenderloin, em São Francisco, estava fervilhando com sua habitual multidão noturna de drag queens, traficantes, favelados, passantes, adolescentes fugitivos e frequentadores regulares do bairro. A gerência do restaurante ficou incomodada com uma multidão barulhenta de jovens rainhas em uma mesa que parecia estar gastando muito tempo sem gastar muito dinheiro, e chamou a polícia para prendê-las. Um policial mal-humorado, acostumado a maltratar impunemente a clientela de Compton, agarrou o braço de uma das rainhas e tentou arrastá-la para longe. Ela inesperadamente jogou o café na cara dele, no entanto, e uma confusão estourou: pratos, bandejas, copos e talheres voaram pelo ar na direção do policial assustado que correu para fora e pediu reforços. Os fregueses viraram as mesas, quebraram as vidraças e se espalharam pelas ruas. Quando os reforços policiais chegaram, brigas de rua começaram por toda a vizinhança de Compton. As drag queens espancaram a polícia com suas bolsas pesadas e chutaram-nas com seus sapatos de salto alto. Um carro da polícia foi vandalizado, uma caixa de jornal foi totalmente queimada e o caos geral foi causado por todo o Tenderloin.
+</p>
+
+<p>
+O que começou como um ataque matinal em 28 de junho de 1969 no Stonewall Inn de Nova York, evoluiu para quatro dias de tumultos em Greenwich Village. A polícia conduziu a operação como de costume; visando pessoas de cor, pessoas trans e variantes de gênero para assédio e violência. Tudo mudou, porém, quando uma sapatão resistiu à prisão e várias rainhas de rua começaram a atirar garrafas e pedras na polícia. A polícia começou a espancar as pessoas, mas logo pessoas de toda a vizinhança correram para o local, aumentando o número de manifestantes para mais de 2.000. Os policiais em número muito menor se barricaram dentro do bar, enquanto um parquímetro era usado como aríete pela multidão. Coquetéis molotov foram jogados no bar. A polícia de choque chegou ao local, mas não conseguiu retomar o controle da situação. Drag queens dançavam uma linha de conga e cantavam canções em meio à luta de rua para zombar da incapacidade da polícia de restabelecer a ordem. Os tumultos continuaram até o amanhecer, apenas para recomeçar ao anoitecer dos dias seguintes.
+</p>
+
+<p>
+Na noite de 21 de maio de 1979 , no que ficou conhecido como White Night Riots, a comunidade queer de San Francisco ficou indignada e queria justiça pelo assassinato de Harvey Milk. As bichas indignadas foram até a prefeitura onde quebraram as janelas e a porta de vidro do prédio. A multidão tumultuada saiu às ruas, interrompendo o tráfego, quebrando vitrines e janelas de carros, desativando ônibus e incendiando doze viaturas da polícia de São Francisco. Os tumultos se espalharam pela cidade enquanto outros se juntavam à diversão!
+</p>
+
+<p>
+Em 1970, as veteranas de Stonewall, Marsha P. Johnson e Sylvia Rivera, fundaram a STAR Street Travestite Action Revolutionaries. Eles abriram a STAR house, uma versão radical da cultura “house” das comunidades queer negras e latinas. A casa fornecia um lugar seguro e gratuito para juventude queer e trans de rua ficarem. Marsha e Sylvia como as “Mães da Casa” se apressaram para pagar o aluguel para que as garotas não fossem forçadas a isso. Seus “filhos” vasculhavam e roubavam comida para que todos na casa pudessem comer. Isso é o que chamamos de ajuda mútua!
+</p>
+
+<p>
+No período entre os motins de Stonewall e o surto de HIV, a comunidade queer de Nova York viu o surgimento de uma cultura de sexo público. Os gays faziam orgias em prédios ocupados, em caminhões abandonados, nos píers e em bares e clubes ao longo da rua Christopher. Esta é a nossa ideia de associação voluntária de indivíduos livres! Muitos marcam este como o momento mais sexualmente liberado que este país já viu. No entanto, os autores deste zine acreditam sinceramente que podemos superá-los.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back1" id="fn1">[1]</a> Jean Genet era queer, criminoso, vagabundo que passou sua juventude viajando pela Europa deixando um rastro de casos sórdidos em seu rastro. Ele foi condenado à prisão perpétua após quase uma dúzia de prisões por roubo, prostituição, vadiagem e comportamento obsceno. Enquanto estava na prisão, ele começou a escrever e inspirou Sartre e Picasso a fazer uma petição ao governo francês por sua libertação. Após sua libertação, ele foi convocado para o serviço militar, apenas para ser libertado por causa de outros soldados. O resto de sua vida foi marcado por flertes com vários revolucionários, filósofos, levantes e revoltas. A vida de Genet é um belo exemplo de decadência queer criminal revolucionária.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back2" id="fn2">[2]</a> “Homossexualidade” usado apenas como Genet o usa. Quando falamos de queers, queremos dizer infinitamente mais.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back3" id="fn3">[3]</a> Veja o New Jersey 4. E vamos libertar todas as outras enquanto isso. N.T. New Jersey 4 é como ficaram conhecidas as quatro lésbicas negras de New Jersey que foram absurdamente condenadas à prisão após se defenderem de agressões verbais e físicas vindas de um homem branco hétero.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back4" id="fn4">[4]</a> N.T. Str8 Acting ou Straight Acting (atuar como hétero) é um termo para se referir a pessoas que não são hétero mas agem como se fossem.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back5" id="fn5">[5]</a> N.T. Queer Eye For The Straight Guy (um olhar queer para um cara hétero) foi um reality show em que um grupo de cinco gays davam dicas de comportamento e vestimenta a um homem hétero, paradoxalmente fortalecendo a heteronormatividade.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back6" id="fn6">[6]</a> N.T. Rebeliões e levantes em resposta à repressão e agressão policial contra representantes LGBT que tiveram início no bar Stonewall em Nova Iorque.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back7" id="fn7">[7]</a> N.T. Organização que defende os interesses de gays e lésbicas dentro do partido Republicano dos EUA.
+</p>
+
+ </div>
+  <hr />
+  
+  <div id="impressum">
+
+    
+
+    
+    <div class="amw-impressum amw-text-source" id="source">
+    Adquirido em 05/01/2023 de <a class="text-amuse-link text-amuse-is-single-link" href="https://theanarchistlibrary.org/library/mary-nardini-gang-toward-the-queerest-insurrection">https://theanarchistlibrary.org/library/mary-nardini-gang-toward-the-queerest-insurrection</a>
+    </div>
+    
+    
+    <div class="amw-impressum amw-text-notes" id="notes">
+    Título Original: Toward the queerest insurrection. Tradução: Contraciv, 2023.
+    </div>
+    
+
+    
+
+    
+
+    
+
+    
+
+
+  </div>
+  
+</div>
+</body>
+</html>
+
+

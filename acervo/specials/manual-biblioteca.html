@@ -1,0 +1,587 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="pt" lang="pt" dir="ltr">
+<head>
+  <meta http-equiv="Content-type" content="application/xhtml+xml; charset=UTF-8" />
+  <title>Manual para inclusão de textos</title>
+  <style type="text/css">
+ <!--/*--><![CDATA[/*><!--*/
+
+
+
+
+html,body {
+	margin:0;
+	padding:0;
+	border: none;
+ 	background: transparent;
+	font-family: "CMU Serif", serif;
+    word-wrap: break-word;
+}
+
+div#thework {
+    margin-top: 3em;
+}
+
+div#thework > p {
+   margin: 0;
+   text-indent: 1em;
+   text-align: justify;
+}
+
+p.tableofcontentline {
+   margin: 0;
+}
+
+blockquote > p, li > p {
+   margin-top: 0.5em;
+   text-indent: 0em;
+   text-align: justify;
+}
+
+a {
+   color:#000000;
+   text-decoration: underline;
+}
+
+.table-of-contents a {
+   text-decoration: none;
+}
+
+
+
+
+div#page {
+   margin:20px;
+   padding:20px;
+}
+
+
+.muse-sc {
+   font-variant: small-caps;
+}
+
+.muse-sf {
+   font-family: "CMU Sans Serif",Helvetica,Arial, sans-serif;
+}
+
+pre, code {
+    font-family: "CMU Typewriter Text",Consolas, courier, monospace;
+}
+
+pre {
+    overflow: auto;
+}
+
+/* invisibles */
+span.hiddenindex, span.commentmarker, .comment, span.tocprefix, #hitme {
+    display: none
+}
+
+h1 {
+    font-size: 200%;
+    margin: .67em 0;
+    clear: both;
+}
+h2 {
+    font-size: 180%;
+    margin: .75em 0;
+    clear: both;
+}
+h3 {
+    font-size: 150%;
+    margin: .83em 0;
+    clear: both;
+}
+h4 {
+    font-size: 130%;
+    margin: 1.12em 0;
+    clear: both;
+}
+h5 {
+    font-size: 115%;
+    margin: 1.5em 0;
+    clear: both;
+}
+h6 {
+    font-size: 100%;
+    margin: 0;
+    clear: both;
+}
+
+
+
+
+
+sup, sub {
+    font-size: 80%;
+    line-height: 0;
+}
+
+/* invisibles */
+span.hiddenindex, span.commentmarker, .comment, span.tocprefix, #hitme {
+    display: none
+}
+
+.comment {
+    background: rgb(255,255,158);
+}
+
+.verse {
+    margin: 24px 48px;
+    overflow: auto;
+}
+
+table, th, td {
+    border: solid 1px black;
+    border-collapse: collapse;
+}
+
+td, th {
+    padding: 2px 5px;
+}
+
+table {
+    margin: 24px auto;
+}
+
+td, th { vertical-align: top; }
+
+caption {
+    caption-side:bottom;
+}
+
+table.markdown-style-table,
+table.markdown-style-table th,
+table.markdown-style-table td {
+    border: none;
+}
+
+table.markdown-style-table > thead > tr > th,
+table.markdown-style-table > thead > tr > td {
+    border-bottom: solid 1px black;
+}
+
+table.markdown-style-table > tfoot > tr > th,
+table.markdown-style-table > tfoot > tr > td {
+    border-top: solid 1px black;
+}
+
+table.markdown-style-table > thead > tr > td {
+    border-bottom: solid 1px black;
+}
+
+hr {
+    margin: 24px 0;
+    color: #000;
+    height: 1px;
+    background-color: #000;
+}
+
+img.embedimg {
+    max-width:90%;
+}
+div.image, div.float_image_f {
+    margin: 1em;
+    text-align: center;
+    padding: 3px;
+    background-color: white;
+}
+
+div.float_image_r {
+    float: right;
+    text-align: center;
+    margin: 1em 0 1em 1em;
+}
+
+div.float_image_l {
+    float: left;
+    text-align: center;
+    margin: 1em 1em 1em 0;
+}
+
+div.float_image_f {
+    margin-top: 3em;
+    margin-bottom: 3em;
+    clear: both;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.biblio p, .play p {
+  margin-left: 1em;
+  text-indent: -1em;
+}
+
+div.biblio, div.play {
+  padding: 24px 0;
+}
+
+div.caption {
+    padding-top: 1em;
+    text-align: center;
+}
+
+div.center {
+    text-align: center;
+    margin: 1em 0 1em 0;
+}
+
+div.right {
+    text-align: right;
+    margin: 1em 0 1em 0;
+}
+
+div.right > p {
+    margin: 0;
+}
+
+div.center > p {
+    margin: 0;
+}
+
+.toclevel1 {
+	font-weight: bold;
+	font-size:110%;
+}	
+
+.toclevel2 {
+	font-weight: bold;
+	font-size: 100%;
+    padding-left: 1em;
+}
+
+.toclevel3 {
+	font-weight: normal;
+	font-size: 90%;
+    padding-left: 2em;
+}
+
+.toclevel4 {
+	font-weight: normal;
+	font-size: 80%;
+    padding-left: 3em;
+}
+
+/* definition lists */
+
+dt {
+	font-weight: bold;
+}
+dd {
+    margin: 0;
+    padding-left: 2em;
+}
+
+/* footnotes */
+
+a.footnote, a.footnotebody {
+    font-size: 80%;
+    line-height: 0;
+    vertical-align: super;
+    text-decoration: none;
+}
+
+* + p.fnline, * + p.secondary-fnline {
+    border-top: 1px solid black;
+    padding-top: 0.5em;
+}
+
+p.fnline + p.fnline,  p.secondary-fnline + p.secondary-fnline {
+    border-top: none;
+    padding-top: 0;
+}
+
+p.fnline, p.secondary-fnline {
+    font-size: 80%;
+}
+
+/* end footnotes */
+
+div.amw-impressum {
+    margin-top: 1em;
+}
+
+div.amw-impressum-container {
+    margin-top: 10em;
+}
+
+
+@media only screen {
+  body {
+    margin: 40px auto;
+    max-width: 720px;
+    line-height: 1.6;
+    font-size: 18px;
+    color: rgb(0, 0, 0);
+    padding: 0 20px;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    line-height: 1.2;
+  }
+}
+  /*]]>*/-->
+    </style>
+</head>
+<body>
+ <div id="page">
+  
+  
+  <h1 class="amw-text-title">Manual para inclusão de textos</h1>
+  
+  
+  
+  
+ <div id="thework">
+
+<p>
+Para enviar um novo texto, clique no botão &quot;Adicionar novo texto&quot; localizado na barra superior do site.
+</p>
+
+<p>
+Preencha os campos obrigatórios, como título, autor e conteúdo do texto. Certifique-se de que o texto esteja formatado corretamente, seguindo as diretrizes de formatação da biblioteca. A Biblioteca utiliza a marcação Text::Amuse para formatar os textos.
+</p>
+
+<p>
+Após o envio, seu texto passará por uma moderação para garantir a conformidade com as diretrizes da biblioteca. Você será notificado por e-mail sobre a aprovação ou necessidade de ajustes no seu texto.
+</p>
+
+<p>
+Uma vez aprovado, seu texto estará disponível na Biblioteca Anarquista Lusófona para leitura e download em diversos formatos, como PDF, EPUB e HTML.
+</p>
+
+<p>
+Não é possível a inclusão direta de PDF. As inclusões precisam ser em texto.
+</p>
+
+<p>
+Para mais informações sobre o projeto e diretrizes de publicação, visite a seção &quot;Sobre este projeto&quot; no site da biblioteca.
+</p>
+
+<p>
+Dicas de formatação:
+</p>
+
+<p>
+1. Títulos de seção: Use asteriscos no início da linha para indicar o nível do título.
+</p>
+
+<p>
+Exemplo:
+</p>
+
+<pre class="example">
+
+ * Capítulo 1
+
+ ** Seção 1.1
+
+ *** Subseção 1.1.1
+
+</pre>
+
+<p>
+Observação: Certifique-se de adicionar um espaço entre os asteriscos e o título. O título será automaticamente destacado em negrito e aparecerá no sumário em forma de link.
+</p>
+
+<p>
+2. Notas de rodapé:
+</p>
+
+<p>
+Para adicionar uma nota de rodapé, insira o texto da nota entre colchetes no ponto desejado do texto.
+</p>
+
+<p>
+Exemplo:
+</p>
+
+<pre class="example">
+
+Este é um exemplo de texto com uma nota de rodapé[1].
+
+</pre>
+
+<p>
+Nesse exemplo, o conteúdo da nota deve ser adicionado em outra linha, que começa com [x]. Por exemplo:
+</p>
+
+<pre class="example">
+
+[1] Esta é uma nota de rodapé.
+
+</pre>
+
+<p>
+Observação: Certifique-se de adicionar um espaço antes do início do texto da nota de rodapé, como no exemplo. As notas aparecerão no final do texto.
+</p>
+
+<p>
+3. Evite quebras de linha excessivas:
+</p>
+
+<p>
+Quebras de linha simples (quando está digitando e aperta Enter) não são lidas pelo Amuse. Use uma linha em branco para separar parágrafos (apertando Enter duas vezes). Evite inserir quebras de linha manuais (&lt;verbatim&gt;<br />&lt;verbatim&gt;) para melhorar a compatibilidade do texto com outros formatos.
+</p>
+
+<p>
+Se precisar definir uma quebra de página, use cinco asteriscos com espaços entre eles:
+</p>
+
+<p>
+Exemplo:
+</p>
+
+<pre class="example">
+
+ * * * * *
+
+</pre>
+
+<p>
+4. Citações:
+</p>
+
+<p>
+Para incluir uma citação preservando os espaços de linha e quebras de linha simples, inicie a linha com um sinal de “maior que” (&gt;).
+</p>
+
+<p>
+Exemplo:
+</p>
+
+<pre class="example">
+
+&gt; Esta é uma citação em bloco.
+
+</pre>
+
+<p>
+Ou utilize &lt;verse&gt;Seu texto&lt;/verse&gt;
+</p>
+
+<p>
+Para formatar automaticamente a seção de referências bibliográficas, siga o exemplo:
+</p>
+
+<pre class="example">
+
+&lt;bilbio&gt;
+
+Suas referências bibliográficas
+
+&lt;/bilbio&gt;
+
+</pre>
+
+<p>
+Você também pode centralizar o texto com &lt;center&gt;texto centralizado&lt;/center&gt;.
+</p>
+
+<p>
+5. Incluindo tabelas
+</p>
+
+<pre class="example">
+
+Barras triplas ||| Separam os campos do rodapé
+
+Barras duplas || Separam os campos do cabeçalho
+
+Barras simples | Separam os campos do corpo do texto
+
+|+ Esta é a legenda da tabela +|
+
+</pre>
+
+<p>
+6. Links e imagens:
+</p>
+
+<p>
+Clique na caixa de seleção “Tornar todos os links ativos”, na seção “Filtros”, para transformar toda URL do seu texto num link clicável. Ou adicione o link entre colchetes duplos:
+</p>
+
+<pre class="example">
+
+[[link][descrição]]
+
+</pre>
+
+<p>
+Images são um tipo de link:
+</p>
+
+<pre class="example">
+
+[[exemplo de imagem.png]]
+
+</pre>
+
+<p>
+É preciso carregar a imagem no editor para usá-la no texto. Clique na caixa de seleção “Insira o arquivo no corpo na posição do cursor” e depois clique no botão em “Escolher arquivo” para criar um link para a imagem automaticamente.
+</p>
+
+<p>
+Para adicionar uma legenda na imagem, faça como no exemplo da descrição de link:
+</p>
+
+<pre class="example">
+
+[[imagem][legenda]]
+
+</pre>
+
+<p>
+Observação: Não são permitidos URLs remotos. Além disso, a verificação de caminho é bastante rigorosa, portanto, use apenas nomes de arquivos alfanuméricos para suas imagens.
+</p>
+
+<p>
+Para incluir uma linha horizontal, digite quatro traços. Não se esqueça de colocar linhas em branco antes e depois dos traços, ou serão considerados parte de um parágrafo.
+</p>
+
+<p>
+Exemplo:
+</p>
+
+<pre class="example">
+
+----
+
+</pre>
+
+<p>
+Aconselhamos abrir a página de edição de um texto já publicado para ver um exemplo de formatação aceitável.
+</p>
+
+<p>
+Para mais informações, consulte o manual completo do Amuse, em inglês: <a class="text-amuse-link text-amuse-is-single-link" href="https://amusewiki.org/library/manual">https://amusewiki.org/library/manual</a>
+</p>
+
+ </div>
+  <hr />
+  
+  <div id="impressum">
+
+    
+
+    
+    
+
+    
+
+    
+
+    
+
+    
+
+
+  </div>
+  
+</div>
+</body>
+</html>
+
+

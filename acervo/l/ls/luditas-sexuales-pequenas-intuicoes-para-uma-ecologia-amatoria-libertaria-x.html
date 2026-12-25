@@ -1,0 +1,632 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="pt" lang="pt" dir="ltr">
+<head>
+  <meta http-equiv="Content-type" content="application/xhtml+xml; charset=UTF-8" />
+  <title>Pequenas intuições para uma ecologia amatória libertária</title>
+  <style type="text/css">
+ <!--/*--><![CDATA[/*><!--*/
+
+
+
+
+html,body {
+	margin:0;
+	padding:0;
+	border: none;
+ 	background: transparent;
+	font-family: "CMU Serif", serif;
+    word-wrap: break-word;
+}
+
+div#thework {
+    margin-top: 3em;
+}
+
+div#thework > p {
+   margin: 0;
+   text-indent: 1em;
+   text-align: justify;
+}
+
+p.tableofcontentline {
+   margin: 0;
+}
+
+blockquote > p, li > p {
+   margin-top: 0.5em;
+   text-indent: 0em;
+   text-align: justify;
+}
+
+a {
+   color:#000000;
+   text-decoration: underline;
+}
+
+.table-of-contents a {
+   text-decoration: none;
+}
+
+
+
+
+div#page {
+   margin:20px;
+   padding:20px;
+}
+
+
+.muse-sc {
+   font-variant: small-caps;
+}
+
+.muse-sf {
+   font-family: "CMU Sans Serif",Helvetica,Arial, sans-serif;
+}
+
+pre, code {
+    font-family: "CMU Typewriter Text",Consolas, courier, monospace;
+}
+
+pre {
+    overflow: auto;
+}
+
+/* invisibles */
+span.hiddenindex, span.commentmarker, .comment, span.tocprefix, #hitme {
+    display: none
+}
+
+h1 {
+    font-size: 200%;
+    margin: .67em 0;
+    clear: both;
+}
+h2 {
+    font-size: 180%;
+    margin: .75em 0;
+    clear: both;
+}
+h3 {
+    font-size: 150%;
+    margin: .83em 0;
+    clear: both;
+}
+h4 {
+    font-size: 130%;
+    margin: 1.12em 0;
+    clear: both;
+}
+h5 {
+    font-size: 115%;
+    margin: 1.5em 0;
+    clear: both;
+}
+h6 {
+    font-size: 100%;
+    margin: 0;
+    clear: both;
+}
+
+
+
+
+
+sup, sub {
+    font-size: 80%;
+    line-height: 0;
+}
+
+/* invisibles */
+span.hiddenindex, span.commentmarker, .comment, span.tocprefix, #hitme {
+    display: none
+}
+
+.comment {
+    background: rgb(255,255,158);
+}
+
+.verse {
+    margin: 24px 48px;
+    overflow: auto;
+}
+
+table, th, td {
+    border: solid 1px black;
+    border-collapse: collapse;
+}
+
+td, th {
+    padding: 2px 5px;
+}
+
+table {
+    margin: 24px auto;
+}
+
+td, th { vertical-align: top; }
+
+caption {
+    caption-side:bottom;
+}
+
+table.markdown-style-table,
+table.markdown-style-table th,
+table.markdown-style-table td {
+    border: none;
+}
+
+table.markdown-style-table > thead > tr > th,
+table.markdown-style-table > thead > tr > td {
+    border-bottom: solid 1px black;
+}
+
+table.markdown-style-table > tfoot > tr > th,
+table.markdown-style-table > tfoot > tr > td {
+    border-top: solid 1px black;
+}
+
+table.markdown-style-table > thead > tr > td {
+    border-bottom: solid 1px black;
+}
+
+hr {
+    margin: 24px 0;
+    color: #000;
+    height: 1px;
+    background-color: #000;
+}
+
+img.embedimg {
+    max-width:90%;
+}
+div.image, div.float_image_f {
+    margin: 1em;
+    text-align: center;
+    padding: 3px;
+    background-color: white;
+}
+
+div.float_image_r {
+    float: right;
+    text-align: center;
+    margin: 1em 0 1em 1em;
+}
+
+div.float_image_l {
+    float: left;
+    text-align: center;
+    margin: 1em 1em 1em 0;
+}
+
+div.float_image_f {
+    margin-top: 3em;
+    margin-bottom: 3em;
+    clear: both;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.biblio p, .play p {
+  margin-left: 1em;
+  text-indent: -1em;
+}
+
+div.biblio, div.play {
+  padding: 24px 0;
+}
+
+div.caption {
+    padding-top: 1em;
+    text-align: center;
+}
+
+div.center {
+    text-align: center;
+    margin: 1em 0 1em 0;
+}
+
+div.right {
+    text-align: right;
+    margin: 1em 0 1em 0;
+}
+
+div.right > p {
+    margin: 0;
+}
+
+div.center > p {
+    margin: 0;
+}
+
+.toclevel1 {
+	font-weight: bold;
+	font-size:110%;
+}	
+
+.toclevel2 {
+	font-weight: bold;
+	font-size: 100%;
+    padding-left: 1em;
+}
+
+.toclevel3 {
+	font-weight: normal;
+	font-size: 90%;
+    padding-left: 2em;
+}
+
+.toclevel4 {
+	font-weight: normal;
+	font-size: 80%;
+    padding-left: 3em;
+}
+
+/* definition lists */
+
+dt {
+	font-weight: bold;
+}
+dd {
+    margin: 0;
+    padding-left: 2em;
+}
+
+/* footnotes */
+
+a.footnote, a.footnotebody {
+    font-size: 80%;
+    line-height: 0;
+    vertical-align: super;
+    text-decoration: none;
+}
+
+* + p.fnline, * + p.secondary-fnline {
+    border-top: 1px solid black;
+    padding-top: 0.5em;
+}
+
+p.fnline + p.fnline,  p.secondary-fnline + p.secondary-fnline {
+    border-top: none;
+    padding-top: 0;
+}
+
+p.fnline, p.secondary-fnline {
+    font-size: 80%;
+}
+
+/* end footnotes */
+
+div.amw-impressum {
+    margin-top: 1em;
+}
+
+div.amw-impressum-container {
+    margin-top: 10em;
+}
+
+
+@media only screen {
+  body {
+    margin: 40px auto;
+    max-width: 720px;
+    line-height: 1.6;
+    font-size: 18px;
+    color: rgb(0, 0, 0);
+    padding: 0 20px;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    line-height: 1.2;
+  }
+}
+  /*]]>*/-->
+    </style>
+</head>
+<body>
+ <div id="page">
+  
+  
+  <h2 class="amw-text-author">Luditas Sexuales</h2>
+  
+  <h1 class="amw-text-title">Pequenas intuições para uma ecologia amatória libertária</h1>
+  
+  <h2>A alcateia em constante devir</h2>
+  
+  
+  <h3 class="amw-text-date">2013</h3>
+  
+  
+  
+  <div class="table-of-contents">
+  <p class="tableofcontentline toclevel2"><span class="tocprefix">&#160;&#160;&#160;&#160;</span><a href="#toc1">I</a></p>
+<p class="tableofcontentline toclevel2"><span class="tocprefix">&#160;&#160;&#160;&#160;</span><a href="#toc2">II</a></p>
+<p class="tableofcontentline toclevel2"><span class="tocprefix">&#160;&#160;&#160;&#160;</span><a href="#toc3">III</a></p>
+<p class="tableofcontentline toclevel2"><span class="tocprefix">&#160;&#160;&#160;&#160;</span><a href="#toc4">IV</a></p>
+<p class="tableofcontentline toclevel2"><span class="tocprefix">&#160;&#160;&#160;&#160;</span><a href="#toc5">V</a></p>
+<p class="tableofcontentline toclevel2"><span class="tocprefix">&#160;&#160;&#160;&#160;</span><a href="#toc6">VI</a></p>
+<p class="tableofcontentline toclevel2"><span class="tocprefix">&#160;&#160;&#160;&#160;</span><a href="#toc7">VII</a></p>
+<p class="tableofcontentline toclevel2"><span class="tocprefix">&#160;&#160;&#160;&#160;</span><a href="#toc8">VIII</a></p>
+<p class="tableofcontentline toclevel2"><span class="tocprefix">&#160;&#160;&#160;&#160;</span><a href="#toc9">IX</a></p>
+<p class="tableofcontentline toclevel2"><span class="tocprefix">&#160;&#160;&#160;&#160;</span><a href="#toc10">X</a></p>
+<p class="tableofcontentline toclevel2"><span class="tocprefix">&#160;&#160;&#160;&#160;</span><a href="#toc11">XI</a></p>
+<p class="tableofcontentline toclevel2"><span class="tocprefix">&#160;&#160;&#160;&#160;</span><a href="#toc12">XII</a></p>
+<p class="tableofcontentline toclevel2"><span class="tocprefix">&#160;&#160;&#160;&#160;</span><a href="#toc13">XIII</a></p>
+<p class="tableofcontentline toclevel2"><span class="tocprefix">&#160;&#160;&#160;&#160;</span><a href="#toc14">XIV</a></p>
+<p class="tableofcontentline toclevel2"><span class="tocprefix">&#160;&#160;&#160;&#160;</span><a href="#toc15">XV</a></p>
+<p class="tableofcontentline toclevel2"><span class="tocprefix">&#160;&#160;&#160;&#160;</span><a href="#toc16">XVI</a></p>
+<p class="tableofcontentline toclevel2"><span class="tocprefix">&#160;&#160;&#160;&#160;</span><a href="#toc17">XVII</a></p>
+
+  </div>
+  
+ <div id="thework">
+
+<blockquote>
+
+<p>
+Dizer sim ao sexo não é dizer não ao poder.
+</p>
+
+<p>
+Michel Foucault
+</p>
+
+</blockquote>
+<h3 id="toc1">I</h3>
+
+
+<p>
+Como putas maravilhosas, acreditamos que o sexo e o afeto sexual são forças fundamentais, atividades com o potencial de fortalecer vínculos, melhorar nossas vidas, abrir a consciência do espírito e até mudar o mundo. Acreditamos que o uso reflexivo dos prazeres é uma potência afirmativa, ativa e criativa na vida dos corpos e seus
+</p>
+
+<p>
+ecossistemas. O sexo torna o mundo um lugar mais emocionante.
+</p>
+<h3 id="toc2">II</h3>
+
+
+<p>
+Somos aventureiras e nos perguntamos: será que ter menos sexo e com menos pessoas é mais virtuoso do que muito sexo com muitas? Nossa ética tortamarica não é medida pelo número de pessoas com quem fizemos sexo, mas pelo cuidado com que as tratamos e nos deixamos tratar. Nos julgamos por nossas tentativas (muitas falhas) de viver
+</p>
+
+<p>
+hoje de forma mais ética e mais livre.
+</p>
+<h3 id="toc3">III</h3>
+
+
+<p>
+A economia que move o mundo nos faz acreditar que não há o suficiente para todas. Nos faz crer que, se algo é muito bom – como o sexo com alguém –, devo guardá-lo só para mim, porque depois não haverá mais. Que, se compartilho o que tenho, subtraio algo da minha economia individual. Nós, as putas, sabemos pouco de economia, mas temos intuições. Supomos que mais sexo pode gerar mais sexo, mais conexões, mais cobertura emocional, mais amizades. “Pode” significa “tem o potencial de”. Nós, as putas, acreditamos em uma economia holística, uma ecologia sexual coletivista de compartilhamento de corpos e sentidos, como um desejo positivo e oposto a essa economia dominante de escassez, monogamia e medo. Nossa economia se move por afinidades. O mundo e a vida nele têm o potencial para que possamos construir múltiplas companhias, companheiras e acompanhantes. Uma floresta de fluidos pulsantes, porque temos, como transhumanas, a capacidade de gerar sexo suficiente, afinidade, apoio mútuo, contenção e nutrientes ao redor do nosso solo fértil, que geram relações afetivas relevantes.
+</p>
+
+<p>
+As relações afetivas e sexuais não são balanços contábeis: não há débito, não há crédito, não se transferem bens de uma coluna para outra. É apenas lembrar o que obtemos na ecologia da botânica afetiva que estabelecemos com aqueles com quem nos conectamos. Lembremos do que é comovente no encontro afetivo entre seres e tentemos nos afetar com alguém mais.
+</p>
+<h3 id="toc4">IV</h3>
+
+
+<p>
+Vivemos em uma cultura que ainda hoje considera aceitável um crime passional (ou seja, matar alguém por ciúme), que aceita como motivo de divórcio que alguém tenha obtido prazer sexual fora de um vínculo conjugal, com uma moral própria da Inquisição. Punimos severamente quem ousar delinquir, despertando a mais mínima insegurança ou ciúme dentro de nós. Abandonamos lares, quebramos fotos, jogamos alianças fora. E isso não acontece apenas com a pequena burguesia. Por outro lado, por amor, prometemos mentiras, mentimos sobre situações, distorcemos fatos, vivemos no engano, falsificamos dados. Por amor e por medo da solidão, do abandono e da punição, vivemos presas.
+</p>
+<h3 id="toc5">V</h3>
+
+
+<p>
+Mas a monogamia não é a cura para o ciúme nem para a insegurança. Quem nunca sentiu ciúmes de alguém muito querido que passa muito tempo no computador, assiste a um filme sozinho ou fala muito ao telefone? A territorialidade sexual é outra norma social à qual nos opomos com a alegria de compartilhar e presentear, puro potlatch. Nossos ciúmes são combatidos com a mesma ferocidade com que combatemos o Estado e todos os seus aparatos repressivos e dispositivos de subjetividade, como gênero, família, escola, prisões, polícia e heterossexualidade.
+</p>
+<h3 id="toc6">VI</h3>
+
+
+<p>
+As razões para fazer sexo com muitas pessoas, ou até mesmo tentar manter várias relações afetivas simultâneas, são várias: Há diferentes tons e nuances de intimidade. Há práticas sexuais que agradam a algumas, mas não a outras. Há necessidades sexuais e físicas que nem todas as pessoas podem ou desejam realizar. Há desejos sexuais sem tentativas amorosas constantes. Há desejos sexuais com diferentes gêneros que não podem ser reduzidos à especificidade de um único corpo. Há desejos sexuais com grupos.
+</p>
+
+<p>
+Por isso, não é apenas impossível, mas também cruel exigir que uma única pessoa cumpra tudo isso. Diante desses múltiplos prazeres, acreditamos ser conveniente encontrar múltiplos parceiros com quem estabelecer vínculos sexo-afetivos éticos e libertários. Outro mundo é possível.
+</p>
+<h3 id="toc7">VII</h3>
+
+
+<p>
+Reivindicamos também ser sós e voltar a ser amicae, amigas sexuais, para os prazeres e para a conexão íntima e profunda do corpo. E ter o potencial de ser muitas outras coisas: companheiras de luta, de caminhada, de aventuras, de farra, roubo, crime… Ser só não é ser solteira, nem uma condição temporária entre casais, nem um período de cura após uma ruptura traumática. Ser só é uma forma de viver, uma escolha e uma maneira de nos construirmos para não tentar nos encaixar melhor na vida de ninguém. Significa aprender a viver consigo mesma e aproveitar isso.
+</p>
+
+<p>
+Nossa relação e nossa amizade conosco mesmas duram a vida toda, até decidirmos que nosso tempo chegou ou até que esse tempo chegue de fato. Ser só e se afetar não são excludentes, mas uma oportunidade de nos construirmos intimamente e de nos esforçarmos para nosso próprio devir.
+</p>
+
+<p>
+Vivemos em uma cultura que segrega, marginaliza e aponta para quem escolhe a aventura da solidão, da associação livre por afinidade, da espontaneidade. Acreditamos que, se ser só não fosse um estigma, o casal não se desenvolveria como a “opção ideal”, infinitamente supervalorizada, tábua de salvação contra a angústia, o descontentamento e as neuroses do capitalismo.
+</p>
+
+<p>
+Ser só poderia permitir, mesmo que pareça paradoxal, o desenvolvimento de ecologias impensáveis hoje, inclassificáveis, múltiplas formas de carinho, cuidados e vínculos que hoje não podemos nem imaginar… Ser sós é devenir lobos, é se mover em alcateia, ser caçadoras, matilha, aproveitar a noite e a manhã e evitar o grande mito da completude.
+</p>
+
+<p>
+Ser só é poder gerar sexualidade com as amizades sem que se tornem vínculos possessivos onde se promete e se promete e se promete. É viver, fundamentalmente viver, no abismo do risco. É nos enriquecermos com conhecimentos alheios.
+</p>
+<h3 id="toc8">VIII</h3>
+
+
+<p>
+As sós devemos lembrar, e devemos lembrar a quem desfruta da sexualidade conosco, que: Merecemos ser ouvidas, cuidadas, respeitadas e assistidas em nossos sentimentos. Não somos cidadãs de segunda classe do afeto em relação aos “grandes amores”.
+</p>
+
+<p>
+Merecemos poder pedir o que precisamos, mesmo que a pessoa a quem pedimos não possa (o que não é o mesmo que não querer) nos dar. Merecemos ser honradas em nossos acordos e nossos planos. Merecemos ser cuidadas se estivermos doentes, ser amadas, ser atendidas em uma emergência, ser assistidas se não pudermos fazer isso sozinhas, como amigas fazem umas pelas outras.
+</p>
+
+<p>
+Merecemos ser incluídas e levadas em consideração em qualquer ecologia onde nossas amantes estejam. Não somos um segredinho sujo.
+</p>
+
+<p>
+Merecemos não ser consideradas um problema. Merecemos ser apreciadas e bem-vindas. Merecemos não ser consideradas invulneráveis. E a verdade é que todas, todas, todas as pessoas com quem decidimos nos envolver sexual e afetivamente merecem isso.
+</p>
+<h3 id="toc9">IX</h3>
+
+
+<p>
+Desejamos que nossas amantes tomem café da manhã juntas, que sejam amigas, que se tornem amantes. Acreditamos que esse ideal é materialmente realizável aqui e agora. Nossas amantes têm muito em comum, por que não podem se compartilhar? Ser amantes mútuas fortalece as possibilidades de crescer e nos desenvolvermos em alcateias. De abandonar o binômio macho/fêmea, o casalzinho, a monogamia que restringe sonhos e desejos, e nos aventurarmos em muitos. As redes afetivas se expandem e lembram novos devenires tribais de amor e apoio mútuo.
+</p>
+
+<p>
+Se nos tratarmos entre amantes como amigas, e permitirmos que nossos amores e nossas amantes, nossas afins e nossos apoios na vida tomem a forma que a espontaneidade ditar, em vez das normas sociais que impomos a elas, nossos vínculos crescerão. Seremos mais prósperas afetivamente. E menos temerosas da solidão.
+</p>
+
+<p>
+Não deveria ser estranho que, entre afins, gostemos das mesmas pessoas, ou pelo menos não as consideremos ameaçadoras ou assustadoras. Se for o caso, e a amante da minha amante for insuportável por razões importantes, é hora de repensar essa afinidade. E mudar.
+</p>
+<h3 id="toc10">X</h3>
+
+
+<p>
+A recompensa pela abolição de ciúmes, invejas e inseguranças em relação às nossas amigas-amantes e suas amigas-amantes será nossa própria liberdade sexual. Liberdade sexual que encontrará sua própria ginástica e agilidade com quem desejarmos correr muito tempo juntas. Com essas pessoas que desejamos tão próximas hoje como no primeiro dia, estabeleceremos redefinições, ressignificações e ressemantizações mutantes ao longo de nossas vidas (Aetatis brevis tempus satis longum ad bene vivendum est).
+</p>
+
+<p>
+Não nascemos grandes amantes libertárias, nos tornamos, devenimos. E desaprender ciúmes e inseguranças é, como todo treinamento, uma tarefa difícil que exige disciplina, como toda ginástica ou tecnologia do Eu.
+</p>
+<h3 id="toc11">XI</h3>
+
+
+<p>
+Nem os ciúmes nem as inseguranças são crimes a serem escondidos como roupa suja. Não há por que negar que os temos, assim como não há por que negar que fomos biopoliticamente designadas a um sexo a partir do ideal regulatório de um gênero. Mas tudo – menos a morte – pode ser desfeito. A experiência do sofrimento romântico que se torna liberdade sexual e afinidade afetiva não é de ordem moral: ninguém pode nos acusar de “isso está certo” ou “isso está errado”. Além disso, aquela que sentir dor (devenir/mudar/mutar dói) deve se tratar com indulgência. Chicotes e açoites são para práticas consensuais de jogos sexuais chamados S/M, não para a ginástica de devenir amantes libertárias.
+</p>
+<h3 id="toc12">XII</h3>
+
+
+<p>
+No entanto, quem sente o compromisso de se modificar no campo do amor deve encarar os deuses de frente, ousar. Qual imagem é a que mais nos assusta? Poder vê-la em toda sua dimensão para conjurar o fantasma. Tem um nome? Chama-se solidão? Beleza? Juventude?
+</p>
+
+<p>
+Poder invocar a imagem que desperta o ódio passional, trazê-la e fazer as pazes com ela – até, quem sabe, poderíamos nos masturbar pensando nessa imagem.
+</p>
+<h3 id="toc13">XIII</h3>
+
+
+<p>
+Aprendamos a nos perdoar, não cristãmente, mas de forma libertária, por nossos erros, para recomeçar. Afinal de contas, somos apenas iniciantes no mar dos sargaços.
+</p>
+
+<p>
+Talvez a única maneira de construir nossa própria homeostase seja cruzando os limites, desestabilizando-nos.
+</p>
+
+<p>
+Com pequenos passos, a dor da mutação pode ser mínima: nenhuma lutadora alonga a frio, nenhuma alonga da mesma maneira no início de um treino e quando já está mais experiente no exercício.
+</p>
+
+<p>
+Não estamos falando de reformismo, mas de cuidados mútuos, afetividades e afinidades. A aspiração não é a reforma, não é alcançar um estado de “eu não pergunto, você não me conta”, mas sim chegar à coletivização do nosso próprio corpo.
+</p>
+<h3 id="toc14">XIV</h3>
+
+
+<p>
+Um exercício: deixar de pensar psicanaliticamente – no que não está, no que me falta, no que foi para outro lugar.
+</p>
+
+<p>
+Opor a esse pessimismo um desejo ativo, um otimismo da vontade: no que está, no que vem, na energia que me envolve.
+</p>
+<h3 id="toc15">XV</h3>
+
+
+<p>
+É difícil. Sabemos disso. Mas a monogamia é ainda mais e oferece muito menos. Nossa aspiração: emancipar-se do conceito de propriedade sobre outros seres e seus corpos – e isso inclui não apenas animais e ecossistemas, mas também a biologia dos vínculos sexuais e afetivos.
+</p>
+
+<p>
+Mas somos capazes de enfrentar nossos medos e desaprender o que nos foi ensinado, somos capazes de administrar nossas emoções em uma ecologia vital de prazer e proliferação.
+</p>
+
+<p>
+Espalhemos a mensagem e repitamos para nós mesmas quando o pânico tentar nos capturar: somos capazes, somos potentes. Possest: somos o que podemos.
+</p>
+<h3 id="toc16">XVI</h3>
+
+
+<p>
+A afetividade também é algo que experimentamos em situações onde não há outro ser humano.
+</p>
+
+<p>
+Quem nunca sentiu a respiração falhar e o coração disparar diante da beleza do mar sem turistas em uma praia deserta? Ou no topo de uma montanha de onde avistamos uma floresta, depois de uma difícil escalada? Ou diante de um prato que nós mesmas cozinhamos e que ficou delicioso? Diante de palavras escritas que julgamos certeiras em um poema, uma carta ou um ensaio?
+</p>
+
+<p>
+Ou diante da insurreição popular e das barricadas em chamas? Diante de gestos de carinho de pessoas desconhecidas?
+</p>
+
+<p>
+Alguém que nos indica um caminho e nos ajuda a chegar a um destino em uma cidade desconhecida.
+</p>
+
+<p>
+Alguém que nos faz companhia compartilhando seu livro em uma viagem.
+</p>
+
+<p>
+Alguém que divide sua comida ou compartilha o que tem.
+</p>
+
+<p>
+E nesses momentos de profunda intimidade não existe desespero, nem desejo baseado na ausência, nem companhia como remédio contra a solidão. Porque nem o desespero nem o medo que ele evoca são bons conselheiros na hora de escolher companhias.
+</p>
+<h3 id="toc17">XVII</h3>
+
+
+<p>
+E se falharmos? Falhamos. Nada acontece. Tentaremos novamente.
+</p>
+
+<p>
+Nossas derrotas não nos tornam erradas. E a dor de um fracasso amoroso dói, e dói fundo, sua ferida não cicatriza rápido. Mas cicatriza, e da dor de um desenlace amoroso indesejado pode nascer uma nova amizade, de outra natureza.
+</p>
+
+<p>
+Porque aquela pessoa com quem nos relacionávamos de determinada maneira e com quem agora é necessário nos relacionarmos de outra – exceto em casos de violência extrema – continua sendo a mesma pessoa com quem um dia comprometemos o coração.
+</p>
+
+<p>
+Por que então deixar de amá-la?
+</p>
+
+ </div>
+  <hr />
+  
+  <div id="impressum">
+
+    
+
+    
+    <div class="amw-impressum amw-text-source" id="source">
+    SEXXXUALES, Ludditas. Ética amatoria del deseo libertario y las afectaciones libres y alegres. Distribuidora Peligrosidad Social, 2015, p. 95-106
+    </div>
+    
+    
+    <div class="amw-impressum amw-text-notes" id="notes">
+    Tradução: Contraciv.
+    </div>
+    
+
+    
+
+    
+
+    
+
+    
+
+
+  </div>
+  
+</div>
+</body>
+</html>
+
+

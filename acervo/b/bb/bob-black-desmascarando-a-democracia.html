@@ -1,0 +1,857 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="pt" lang="pt" dir="ltr">
+<head>
+  <meta http-equiv="Content-type" content="application/xhtml+xml; charset=UTF-8" />
+  <title>Desmascarando a Democracia</title>
+  <style type="text/css">
+ <!--/*--><![CDATA[/*><!--*/
+
+
+
+
+html,body {
+	margin:0;
+	padding:0;
+	border: none;
+ 	background: transparent;
+	font-family: "CMU Serif", serif;
+    word-wrap: break-word;
+}
+
+div#thework {
+    margin-top: 3em;
+}
+
+div#thework > p {
+   margin: 0;
+   text-indent: 1em;
+   text-align: justify;
+}
+
+p.tableofcontentline {
+   margin: 0;
+}
+
+blockquote > p, li > p {
+   margin-top: 0.5em;
+   text-indent: 0em;
+   text-align: justify;
+}
+
+a {
+   color:#000000;
+   text-decoration: underline;
+}
+
+.table-of-contents a {
+   text-decoration: none;
+}
+
+
+
+
+div#page {
+   margin:20px;
+   padding:20px;
+}
+
+
+.muse-sc {
+   font-variant: small-caps;
+}
+
+.muse-sf {
+   font-family: "CMU Sans Serif",Helvetica,Arial, sans-serif;
+}
+
+pre, code {
+    font-family: "CMU Typewriter Text",Consolas, courier, monospace;
+}
+
+pre {
+    overflow: auto;
+}
+
+/* invisibles */
+span.hiddenindex, span.commentmarker, .comment, span.tocprefix, #hitme {
+    display: none
+}
+
+h1 {
+    font-size: 200%;
+    margin: .67em 0;
+    clear: both;
+}
+h2 {
+    font-size: 180%;
+    margin: .75em 0;
+    clear: both;
+}
+h3 {
+    font-size: 150%;
+    margin: .83em 0;
+    clear: both;
+}
+h4 {
+    font-size: 130%;
+    margin: 1.12em 0;
+    clear: both;
+}
+h5 {
+    font-size: 115%;
+    margin: 1.5em 0;
+    clear: both;
+}
+h6 {
+    font-size: 100%;
+    margin: 0;
+    clear: both;
+}
+
+
+
+
+
+sup, sub {
+    font-size: 80%;
+    line-height: 0;
+}
+
+/* invisibles */
+span.hiddenindex, span.commentmarker, .comment, span.tocprefix, #hitme {
+    display: none
+}
+
+.comment {
+    background: rgb(255,255,158);
+}
+
+.verse {
+    margin: 24px 48px;
+    overflow: auto;
+}
+
+table, th, td {
+    border: solid 1px black;
+    border-collapse: collapse;
+}
+
+td, th {
+    padding: 2px 5px;
+}
+
+table {
+    margin: 24px auto;
+}
+
+td, th { vertical-align: top; }
+
+caption {
+    caption-side:bottom;
+}
+
+table.markdown-style-table,
+table.markdown-style-table th,
+table.markdown-style-table td {
+    border: none;
+}
+
+table.markdown-style-table > thead > tr > th,
+table.markdown-style-table > thead > tr > td {
+    border-bottom: solid 1px black;
+}
+
+table.markdown-style-table > tfoot > tr > th,
+table.markdown-style-table > tfoot > tr > td {
+    border-top: solid 1px black;
+}
+
+table.markdown-style-table > thead > tr > td {
+    border-bottom: solid 1px black;
+}
+
+hr {
+    margin: 24px 0;
+    color: #000;
+    height: 1px;
+    background-color: #000;
+}
+
+img.embedimg {
+    max-width:90%;
+}
+div.image, div.float_image_f {
+    margin: 1em;
+    text-align: center;
+    padding: 3px;
+    background-color: white;
+}
+
+div.float_image_r {
+    float: right;
+    text-align: center;
+    margin: 1em 0 1em 1em;
+}
+
+div.float_image_l {
+    float: left;
+    text-align: center;
+    margin: 1em 1em 1em 0;
+}
+
+div.float_image_f {
+    margin-top: 3em;
+    margin-bottom: 3em;
+    clear: both;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.biblio p, .play p {
+  margin-left: 1em;
+  text-indent: -1em;
+}
+
+div.biblio, div.play {
+  padding: 24px 0;
+}
+
+div.caption {
+    padding-top: 1em;
+    text-align: center;
+}
+
+div.center {
+    text-align: center;
+    margin: 1em 0 1em 0;
+}
+
+div.right {
+    text-align: right;
+    margin: 1em 0 1em 0;
+}
+
+div.right > p {
+    margin: 0;
+}
+
+div.center > p {
+    margin: 0;
+}
+
+.toclevel1 {
+	font-weight: bold;
+	font-size:110%;
+}	
+
+.toclevel2 {
+	font-weight: bold;
+	font-size: 100%;
+    padding-left: 1em;
+}
+
+.toclevel3 {
+	font-weight: normal;
+	font-size: 90%;
+    padding-left: 2em;
+}
+
+.toclevel4 {
+	font-weight: normal;
+	font-size: 80%;
+    padding-left: 3em;
+}
+
+/* definition lists */
+
+dt {
+	font-weight: bold;
+}
+dd {
+    margin: 0;
+    padding-left: 2em;
+}
+
+/* footnotes */
+
+a.footnote, a.footnotebody {
+    font-size: 80%;
+    line-height: 0;
+    vertical-align: super;
+    text-decoration: none;
+}
+
+* + p.fnline, * + p.secondary-fnline {
+    border-top: 1px solid black;
+    padding-top: 0.5em;
+}
+
+p.fnline + p.fnline,  p.secondary-fnline + p.secondary-fnline {
+    border-top: none;
+    padding-top: 0;
+}
+
+p.fnline, p.secondary-fnline {
+    font-size: 80%;
+}
+
+/* end footnotes */
+
+div.amw-impressum {
+    margin-top: 1em;
+}
+
+div.amw-impressum-container {
+    margin-top: 10em;
+}
+
+
+@media only screen {
+  body {
+    margin: 40px auto;
+    max-width: 720px;
+    line-height: 1.6;
+    font-size: 18px;
+    color: rgb(0, 0, 0);
+    padding: 0 20px;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    line-height: 1.2;
+  }
+}
+  /*]]>*/-->
+    </style>
+</head>
+<body>
+ <div id="page">
+  
+  
+  <h2 class="amw-text-author">Bob Black</h2>
+  
+  <h1 class="amw-text-title">Desmascarando a Democracia</h1>
+  
+  
+  <h3 class="amw-text-date">2011</h3>
+  
+  
+  
+  <div class="table-of-contents">
+  <p class="tableofcontentline toclevel3"><span class="tocprefix">&#160;&#160;&#160;&#160;&#160;&#160;</span><a href="#toc1"><strong>Objeções à Democracia</strong></a></p>
+<p class="tableofcontentline toclevel3"><span class="tocprefix">&#160;&#160;&#160;&#160;&#160;&#160;</span><a href="#toc2"><strong>Conclusão</strong></a></p>
+
+  </div>
+  
+ <div id="thework">
+
+<p>
+Pela primeira vez na história, “quase todo mundo hoje professa ser um democrata”. <a href="#fn1" class="footnote" id="fn_back1">[1]</a> Professores professam a democracia profusamente, embora a mantenham fora do campus. Democracia — na verdade, “essa palavra pode significar qualquer coisa”. <a href="#fn2" class="footnote" id="fn_back2">[2]</a> Até a Coreia do Norte se autodenomina uma República Popular Democrática. A democracia combina com tudo. Para os campeões do capitalismo, a democracia é inseparável do capitalismo. Para os campeões do socialismo, a democracia é inseparável do socialismo. Diz-se até que a democracia é inseparável do anarquismo. <a href="#fn3" class="footnote" id="fn_back3">[3]</a> Ela é identificada com o bom, o verdadeiro e o belo. <a href="#fn4" class="footnote" id="fn_back4">[4]</a> Há um sabor de democracia para cada gosto: democracia constitucional, democracia liberal, democracia social, democracia cristã, até mesmo democracia industrial. Poetas (reconhecidamente não muitos) louvaram sua glória. E ainda assim a suspeita espreita de que, como pareceu a outro poeta, Oscar Wilde, “democracia significa simplesmente a surra do povo, pelo povo e para o povo. Foi descoberto”. <a href="#fn5" class="footnote" id="fn_back5">[5]</a> Descoberto e considerado infundado.
+</p>
+
+<p>
+Até o século XX, havia poucas democracias. Até o século XIX, a sabedoria das eras era unânime na condenação da democracia. Todos os sábios da Grécia antiga a denunciaram, especialmente os sábios da Atenas democrática. <a href="#fn6" class="footnote" id="fn_back6">[6]</a> Como Hegel escreveu: “Aqueles antigos que, como membros de democracias desde a juventude, acumularam longa experiência e refletiram profundamente sobre ela, tinham visões diferentes sobre a opinião popular daquelas visões mais <em>a priori</em> prevalentes hoje.” <a href="#fn7" class="footnote" id="fn_back7">[7]</a> Os autores da Constituição dos EUA rejeitaram a democracia. <a href="#fn8" class="footnote" id="fn_back8">[8]</a> O mesmo fizeram seus oponentes, os antifederalistas. <a href="#fn9" class="footnote" id="fn_back9">[9]</a> A democracia que era então universalmente desprezada é o que agora é chamado de democracia direta, governo <em>do</em> povo <em>sobre</em> o povo. “Povo” em “pelo povo” significava os cidadãos: uma minoria composta por alguns dos homens adultos. “Povo” em “sobre o povo” significava todos. A cidadania se reunia em intervalos para exercer o poder do estado por voto majoritário. Esse sistema não existe mais em lugar nenhum, e isso torna mais fácil acreditar nele, como observou Hegel.
+</p>
+
+<p>
+A democracia só se tornou respeitável, no século XIX, quando seu significado mudou. Agora significava democracia representativa, na qual a cidadania — agora um eleitorado, mas ainda uma minoria — de tempos em tempos escolhe alguns de seus governantes por voto majoritário (ou melhor, pela maioria dos que realmente votam — o que não é a mesma coisa). Os governantes eleitos nomeiam o restante dos governantes. Como sempre, alguns governam, e todos são governados. No século XIX, quando esse sistema prevaleceu em apenas algumas nações, ele adquiriu alguns proponentes intelectualmente capazes, como John Stuart Mill, mas também evocou alguns oponentes intelectualmente capazes, como Herbert Spencer, Pierre-Joseph Proudhon e Friedrich Nietzsche. A democracia, como uma das ideologias políticas ascendentes da época, acomodou-se às outras: ao liberalismo, ao nacionalismo, ao socialismo e até mesmo ao cristianismo. Eles, por sua vez, a acomodaram, geralmente. Improvável, as doutrinas legitimaram umas às outras, geralmente.
+</p>
+
+<p>
+A popularidade anunciada da democracia é certamente exagerada. Ela tem uma milha de largura e uma polegada de profundidade. Aversão a regimes autoritários não é necessariamente entusiasmo pela democracia. Em algumas das democracias pós-comunistas, a democracia já perdeu seu charme. <a href="#fn10" class="footnote" id="fn_back10">[10]</a> Em outras, como a Rússia, a própria democracia já está perdida. Democracias mais antigas persistem mais por apatia e força do hábito do que por convicção genuína. John Zerzan pergunta razoavelmente: “Já houve tanta tagarelice incessante sobre democracia e menos interesse real nela?” <a href="#fn11" class="footnote" id="fn_back11">[11]</a> Bem, <em>houve?</em>
+</p>
+
+<p>
+A ideia de democracia nunca foi justificada, apenas glorificada. Nenhuma das críticas mais antigas à democracia foi refutada, e nem nenhuma das mais novas. Elas vêm da esquerda, direita e centro. Algumas dessas críticas seguem. Elas estabelecem que a democracia é irracional, ineficiente, injusta e antitética aos próprios valores reivindicados para ela: liberdade, igualdade e fraternidade. Ela nem mesmo implica, por exemplo, liberdade. <a href="#fn12" class="footnote" id="fn_back12">[12]</a> Em vez disso, a tendência instintiva da democracia é “desprezar os direitos individuais e levá-los pouco em conta”. <a href="#fn13" class="footnote" id="fn_back13">[13]</a> A democracia não apenas subverte a comunidade, ela insulta a dignidade e afronta o senso comum. Nem todos esses valores violados são importantes para todos, mas alguns deles são importantes para qualquer um, exceto para alguém para quem nada é importante. É por isso que os pós-modernistas são democratas.
+</p>
+
+<p>
+Nos últimos anos, alguns intelectuais (acadêmicos e ex-radicais) tentaram reviver a democracia direta como um ideal, e a estabeleceram como uma alternativa viável à democracia representativa. Seus esforços extenuantes interessam apenas a eles mesmos. Seus esforços falham, por pelo menos dois motivos.
+</p>
+
+<p>
+A primeira razão é que, na verdade, “não há razão para acreditar que alguma vez tenha havido <em>uma</em> democracia urbana, puramente direta, ou mesmo uma aproximação razoável de uma. Cada caso conhecido envolveu uma mistura considerável de democracia representativa que, mais cedo ou mais tarde, geralmente subordinou a democracia [direta] onde não a eliminou completamente.” <a href="#fn14" class="footnote" id="fn_back14">[14]</a> Não há espaço para provar isso aqui, mas as evidências são amplas. <a href="#fn15" class="footnote" id="fn_back15">[15]</a> A democracia direta é meramente um ideal abstrato, uma fantasia na verdade, sem base na experiência histórica. De acordo com Jean-Jacques Rousseau, que é falsamente reivindicado como um defensor da democracia direta, “por menor que seja um Estado, as sociedades civis são sempre muito populosas para estarem sob o governo imediato de todos os seus membros.” <a href="#fn16" class="footnote" id="fn_back16">[16]</a>
+</p>
+
+<p>
+A segunda razão é que as principais objeções à democracia representativa também se aplicam à democracia direta, mesmo que esta seja considerada uma forma ideal de democracia majoritária pura. Algumas objeções se aplicam a uma versão, algumas à outra, mas a maioria se aplica a ambas. Há razões mais do que suficientes para rejeitar todas as versões de democracia. Vamos, então, considerar algumas dessas objeções.
+</p>
+<h4 id="toc1"><strong>Objeções à Democracia</strong></h4>
+
+
+<p>
+<strong>1. A maioria nem sempre está certa.</strong>
+</p>
+
+<p>
+Como (entre muitos outros) Pierre-Joseph Proudhon, Henry David Thoreau, Mikhail Bakunin, Benjamin Tucker, Errico Malatesta e Emma Goldman disseram — e alguém discorda? — a democracia não garante decisões corretas. “A única coisa especial sobre as maiorias é que elas não são minorias.” <a href="#fn17" class="footnote" id="fn_back17">[17]</a> Não há força nos números, ou melhor, não há nada além de força nos números. Partidos, famílias, corporações, sindicatos, quase todas as associações voluntárias são, por escolha, oligárquicas. <a href="#fn18" class="footnote" id="fn_back18">[18]</a> De fato, em assembleias diretas ou representativas, em eleitorados como em legislaturas, o todo é menor — até menor — do que a soma de suas partes. É até matematicamente demonstrável (mas não por mim) que a tomada de decisão da maioria gera decisões ineficientes, socialmente perdulárias, mais ou menos autodestrutivas. <a href="#fn19" class="footnote" id="fn_back19">[19]</a>
+</p>
+
+<p>
+Além disso, afinal, por que você, por que alguém, deveria aceitar uma decisão que você sabe que está errada? Certamente a qualidade de suas decisões tem algo a ver com a qualidade do processo de tomada de decisão.
+</p>
+
+<p>
+<strong>2. A democracia não dá, como prometido, o direito de influenciar as decisões que a afetam, porque uma pessoa que votou no lado perdedor não teve influência nessa decisão.</strong>
+</p>
+
+<p>
+Como Henry David Thoreau escreveu, “uma minoria é impotente enquanto se conforma à maioria; não é nem mesmo uma minoria então.” <a href="#fn20" class="footnote" id="fn_back20">[20]</a> É, de fato, impotente, não é nada. Thomas Hobbes antecipou Thoreau: “E se o Representante consiste em muitos homens, a voz do maior número deve ser considerada como a voz de todos eles. Pois se o menor número se pronuncia (por exemplo) no Afirmativo, e o maior no Negativo, haverá Negativos mais do que suficientes para destruir os Afirmativos; e, portanto, o excesso de Negativos, permanecendo incontestável, é a única voz que o Representante tem.” <a href="#fn21" class="footnote" id="fn_back21">[21]</a> “A maioria numérica”, escreveu John C. Calhoun, “é tão verdadeiramente um <em>único poder</em> — e exclui o negativo tão completamente quanto o governo absoluto de um ou poucos.” <a href="#fn22" class="footnote" id="fn_back22">[22]</a>
+</p>
+
+<p>
+<strong>3. A democracia, especialmente em pequenos círculos eleitorais, leva à perda de poder de minorias permanentes, que ocupam a mesma posição na democracia que ocupariam em um despotismo.</strong>
+</p>
+
+<p>
+Nem sempre é a mesma maioria momentânea que governa, mas frequentemente é, e as maiorias inconstantes apenas tornam menos provável, não improvável, que algum grupo se oponha sempre ao grupo vencedor. <a href="#fn23" class="footnote" id="fn_back23">[23]</a> Na democracia americana, é bem sabido há muito tempo, até mesmo pela Suprema Corte dos EUA em 1938, que “minorias discretas e insulares” estão em desvantagem política além do mero fato (que é desvantagem suficiente) de serem minorias. <a href="#fn24" class="footnote" id="fn_back24">[24]</a> E quanto menor o eleitorado, mais provável é que muitos interesses possam ser representados “por números tão pequenos que sejam menores do que o mínimo necessário para a defesa desses interesses em qualquer cenário”. <a href="#fn25" class="footnote" id="fn_back25">[25]</a>
+</p>
+
+<p>
+<strong>4. A regra da maioria ignora a urgência das preferências.</strong>
+</p>
+
+<p>
+A preferência varia em intensidade, mas o consentimento não. A preferência é mais ou menos, o consentimento é sim ou não. O voto de uma pessoa que tem apenas uma ligeira preferência por um candidato ou medida conta o mesmo que o voto de alguém apaixonadamente oposto, e assim: “Uma maioria com ligeiras preferências num sentido pode superar quase tantas preferências fortes no outro sentido.” Poderia até haver, como acabámos de referir, uma minoria permanentemente frustrada, o que é uma fonte de instabilidade, ou mesmo de opressão. Por outras palavras, a oportunidade de influenciar uma decisão não é proporcional ao interesse legítimo de alguém no resultado. <a href="#fn26" class="footnote" id="fn_back26">[26]</a>
+</p>
+
+<p>
+Os teóricos democráticos geralmente ignoram a questão ou, como John Rawls, a ignoram dogmatizando que “essa crítica repousa sobre a visão equivocada de que a intensidade do desejo é uma consideração relevante na promulgação de legislação”. <a href="#fn27" class="footnote" id="fn_back27">[27]</a> Mas, por mais embaraçoso que seja para os democratas, “a questão da intensidade é absolutamente vital para a estabilidade dos sistemas democráticos” — e é uma questão para a qual a democracia majoritária pura não tem resposta. <a href="#fn28" class="footnote" id="fn_back28">[28]</a> Rousseau pelo menos reconheceu o problema, embora sua solução seja impraticável. Ele pensava que “quanto mais graves e importantes as questões discutidas, mais perto a opinião que deve prevalecer deve se aproximar da unanimidade”. <a href="#fn29" class="footnote" id="fn_back29">[29]</a> Mas não há como decidir <em>a priori</em> a importância de uma questão. Primeiro você tem que decidir o quão importante a questão é, e a maioria pode muito bem considerar uma questão como sem importância para garantir que a questão seja respondida como essa maioria deseja.
+</p>
+
+<p>
+<strong>5. Não há regras de votação democráticas evidentes.</strong>
+</p>
+
+<p>
+Maioria ou pluralidade? Votação por procuração? Quóruns? Supermaiorias (três quintos? dois terços?) são necessárias para todas, algumas ou nenhuma das decisões? Quem define a pauta? As moções do plenário são aceitas? Quem decide quem fala, por quanto tempo e quem tem a primeira ou a última palavra? Quem agenda a reunião? Quem a adia? E quem decide, e por quais regras, as respostas a todas essas perguntas? “Se os participantes discordarem sobre as regras de votação, eles podem primeiro ter que votar nessas regras. Mas eles podem discordar sobre como votar nas regras de votação, o que pode tornar a votação impossível, pois a decisão sobre como votar é adiada cada vez mais.” <a href="#fn30" class="footnote" id="fn_back30">[30]</a>
+</p>
+
+<p>
+<strong>6. A votação coletiva, do tipo tudo ou nada, é irracional.</strong>
+</p>
+
+<p>
+Uma decisão tomada sobre um assunto importante por um único voto é tão válida quanto um voto unânime sobre uma ninharia. Essa raridade extrema, a única vez em que um voto, a vontade de uma pessoa, faz a diferença, é a mesma situação — monarquia, ditadura, governo de um homem só — que a democracia supostamente seria uma melhoria!
+</p>
+
+<p>
+Em todos os outros momentos, de todos os votos para o lado vencedor, apenas um é decisivo, então os votos de todos os vencedores, exceto um, assim como os votos de todos os perdedores, poderiam muito bem não ter sido emitidos.
+</p>
+
+<p>
+<strong>7. A regra da maioria nem sequer é o que pretende ser: raramente significa literalmente a maioria do povo.</strong> <a href="#fn31" class="footnote" id="fn_back31">[31]</a>
+</p>
+
+<p>
+Muitas pessoas (como crianças, estrangeiros, lunáticos, transeuntes e criminosos) são em todos os lugares negados o direito de votar. Os desfavorecidos nunca estão muito longe de ser a maioria, e às vezes eles são a maioria. E como raramente acontece que cada um dos eleitores elegíveis vote todas as vezes, geralmente a maioria resultante de uma maioria significa regra da pluralidade, <a href="#fn32" class="footnote" id="fn_back32">[32]</a> em outras palavras, a regra da minoria momentaneamente maior, que pode ser bem pequena. A maioria de uma maioria é frequentemente, e a maioria de uma minoria é sempre, uma minoria. Para juntar maiorias a partir de assembleias incoerentes, os líderes geralmente exercem poder literalmente decisivo. <a href="#fn33" class="footnote" id="fn_back33">[33]</a> Sob qualquer governo possível, uma minoria governa.
+</p>
+
+<p>
+<strong>8. Seja votando por distritos eleitorais ou em assembleias populares, as decisões são arbitrárias porque os limites dos distritos determinam a composição de seus eleitorados, que determinam as decisões.</strong>
+</p>
+
+<p>
+Numa democracia, “a definição do círculo eleitoral dentro do qual a contagem é feita é uma questão de importância primária”, mas a teoria democrática é incapaz de dizer quem deve ser incluído num eleitorado. <a href="#fn34" class="footnote" id="fn_back34">[34]</a> Redesenhe os limites e a maioria torna-se uma minoria ou vice-versa, embora ninguém tenha mudado de ideias. Os políticos que desenham e redesenham os limites compreendem isto muito bem.
+</p>
+
+<p>
+<strong>9. Depois, há o Paradoxo do Eleitor, uma contradição técnica, mas muito real, na democracia descoberta por Condorcet antes da Revolução Francesa.</strong>
+</p>
+
+<p>
+Em todas as situações em que dois ou mais eleitores escolhem entre três ou mais alternativas, se os eleitores escolherem consistentemente, a preferência da maioria pode ser determinada somente pela ordem em que as alternativas são votadas. Pode acontecer que A seja preferido a B, B seja preferido a C, mas C seja preferido pela maioria a A! <a href="#fn35" class="footnote" id="fn_back35">[35]</a> Esta não é uma mera possibilidade teórica: aconteceu em votações reais. Existem, de fato, vários desses paradoxos de votação. Em condições ideais, a regra da maioria quase sempre produz essas ordens de preferência cíclicas. Por esta e outras razões, “as várias condições de equilíbrio para a regra da maioria são incompatíveis até mesmo com um grau muito modesto de heterogeneidade de gostos e, para a maioria dos propósitos, não são significativamente menos restritivas do que a condição extrema de unanimidade completa de preferências individuais”. <a href="#fn36" class="footnote" id="fn_back36">[36]</a>
+</p>
+
+<p>
+O que isto significa é que quem controla a agenda controla o voto, ou, pelo menos, “que fazer agendas parece tão significativo quanto aprovar legislação”. <a href="#fn37" class="footnote" id="fn_back37">[37]</a> É apropriado que um matemático do século XIX que escreveu sobre este fenómeno (que ele chamou de “maiorias cíclicas”) seja mais conhecido pelo seu pseudónimo, Lewis Carroll. <a href="#fn38" class="footnote" id="fn_back38">[38]</a> Ele adquiriu o seu sentido do absurdo honestamente.
+</p>
+
+<p>
+<strong>10. Outro método bem conhecido para frustrar a regra da maioria por meio da votação é o logrolling.</strong>
+</p>
+
+<p>
+Logrolling é uma troca de votos entre facções. Cada grupo vota na medida do outro grupo, uma medida que de outra forma seria derrotada porque cada grupo está em minoria. (Note que isso <em>não</em> é um compromisso porque as medidas não são relacionadas. <a href="#fn39" class="footnote" id="fn_back39">[39]</a> As facções não estão dividindo a diferença.) Em certo sentido, o logrolling facilita alguma acomodação da urgência das preferências, uma vez que uma facção apenas troca seus votos por votos que ela valoriza mais — mas o faz por suborno e em detrimento da democracia deliberativa. Nenhuma maioria realmente aprova qualquer medida promulgada pelo logrolling, uma vez que, se o fizesse, não haveria necessidade de logrolling. E aqueles cujos votos são desnecessários podem ser excluídos do processo de logrolling. <a href="#fn40" class="footnote" id="fn_back40">[40]</a> A prática é comum em democracias representativas e diretas. <a href="#fn41" class="footnote" id="fn_back41">[41]</a>
+</p>
+
+<p>
+<strong>11. No caso improvável de um órgão legislativo evitar o diálogo intergovernamental, ele pode sucumbir ao impasse.</strong>
+</p>
+
+<p>
+Considere uma questão política típica, a construção de uma rodovia. (Uma usina elétrica ou um depósito de lixo podem ser um exemplo ainda melhor.) Todo mundo quer uma estrada, mas ninguém a quer em seu quintal. Se três grupos querem uma estrada — mas não em seus quintais, obrigado — eles se unirão para destruir o projeto. <a href="#fn42" class="footnote" id="fn_back42">[42]</a> A estrada que todo mundo quer em algum lugar não será construída em lugar nenhum. Esse é um resultado ainda pior do que com o logrolling, onde pelo menos a estrada é construída em algum lugar e pode ser de alguma utilidade para alguém. Não é fácil dizer o que é pior, uma democracia que não governa ou uma democracia que governa.
+</p>
+
+<p>
+<strong>12. A democracia, especialmente a democracia direta, promove sentimentos desarmônicos e antissociais.</strong>
+</p>
+
+<p>
+A psicologia da <em>ekklesia</em> (assembleia) é a psicologia da <em>ágora</em> (mercado): “Eleitores e clientes são essencialmente as mesmas pessoas. O Sr. Smith compra e vota; ele é o mesmo homem no supermercado e na cabine de votação.” <a href="#fn43" class="footnote" id="fn_back43">[43]</a> O capitalismo e a democracia ascenderam ao domínio juntos como os objetivos da mesma classe, a burguesia. Juntos, eles criaram um mundo comum de individualismo egoísta — uma arena de competição, não um campo de cooperação. A democracia, como o litígio, é um método de decisão adversarial: “A regra da maioria pertence a uma teoria de combate da política. É uma disputa entre forças opostas, e o resultado é a vitória de um lado e a derrota do outro.” De fato, como Georg Simmel notou, a regra da maioria é realmente o equivalente substituto da força. <a href="#fn44" class="footnote" id="fn_back44">[44]</a> “Concordamos em testar a força contando cabeças em vez de quebrar cabeças. A minoria cede não porque está convencida de que está errada, mas porque está convencida de que é uma minoria.” <a href="#fn45" class="footnote" id="fn_back45">[45]</a> Ter que enfrentar um oponente publicamente pode provocar agressão, raiva e sentimentos competitivos. <a href="#fn46" class="footnote" id="fn_back46">[46]</a>
+</p>
+
+<p>
+Num sistema de vencedor leva tudo, não há incentivo para compensar ou conciliar minorias derrotadas, a quem foi dito, na verdade, que não só não conseguiriam o que queriam, como também são estigmatizadas como erradas. A maioria irresponsável é arrogante; a minoria derrotada é ressentida. <a href="#fn47" class="footnote" id="fn_back47">[47]</a> O voto coercivo promove a polarização e endurece posições. A deliberação “pode trazer as diferenças à superfície, alargando-as em vez de as estreitar”. <a href="#fn48" class="footnote" id="fn_back48">[48]</a> Estas consequências, silenciadas em sistemas de votação secreta em larga escala em eleições não muito frequentes, são acentuadas na combinação comunitária imaginada de eleitorados muito pequenos, eleições extremamente frequentes e votação pública. Os cidadãos levarão as suas animosidades e úlceras para casa e representá-las-ão na vida quotidiana. As eleições são indesejáveis ​​em todo o lado, mas em lado nenhum seriam mais destrutivas para a comunidade do que em assembleias e bairros presenciais.
+</p>
+
+<p>
+<strong>13. Outra fonte de irresponsabilidade da maioria e indignidade da minoria é a frivolidade sentida no voto, seu elemento de acaso e arbitrariedade.</strong>
+</p>
+
+<p>
+Como Thoreau (citado por Emma Goldman) disse, “Toda votação é uma espécie de jogo, como damas ou gamão, com um leve toque moral, um jogo com o certo e o errado, com questões morais; e apostas naturalmente o acompanham.” <a href="#fn49" class="footnote" id="fn_back49">[49]</a> A regra da maioria é a roleta da maioria. A popularidade do governo estudantil e do Modelo ONU confirma que há um elemento lúdico e brincalhão na tomada de decisão deliberativa que é independente de suas consequências. Aqui está um interesse que os delegados compartilham entre si, mas não com seus constituintes. Votar é uma disputa, oficialmente arbitrada pela maioria, com apostas às vezes altas. Na medida em que os cidadãos reunidos estão jogando uns com os outros, ou que vencer por si só (ou pela forma como você joga o jogo, nesse caso) <em>desempenha</em> algum papel em sua motivação, a qualidade da tomada de decisão é reduzida ainda mais e a humilhação da submissão à regra da maioria é muito mais aprofundada.
+</p>
+
+<p>
+<strong>14. Em uma democracia representativa com distritos eleitorais, a má distribuição — a criação de distritos com populações desiguais — é possível e, mesmo que sejam iguais, a manipulação eleitoral é quase inevitável.</strong>
+</p>
+
+<p>
+Os democratas modernos concordam com HL Mencken que “deve ficar claro que uma comunidade cujos votos, homem por homem, contam apenas metade dos votos de outra comunidade é uma em que metade dos cidadãos são, para todos os efeitos práticos, incapazes de votar.” <a href="#fn50" class="footnote" id="fn_back50">[50]</a> Mesmo que, como atualmente nos Estados Unidos, os distritos sejam obrigados a ter população quase igual, o gerrymandering — o traçado de seus limites para favorecer algum candidato ou partido — é uma tentação constante. Especialmente porque os titulares fazem o traçado. Usando a mais recente tecnologia libertadora — o computador — é fácil conceber distritos gerrymandered, mas matematicamente iguais.
+</p>
+
+<p>
+<strong>15. A democracia direta, tentando evitar esse mal, adota o federalismo, que aumenta a desigualdade.</strong>
+</p>
+
+<p>
+Se as unidades básicas de vizinhança ou face a face fossem autárquicas — autogovernadas e autossuficientes — não seria da conta de ninguém, a não ser deles, quais pessoas elas incluíam e quantas. Eles poderiam ir para o inferno à sua maneira. Mas os esquemas para democracia direta normalmente exigem um sistema federal com camadas de “delegados mandatados e revogáveis, responsáveis ​​perante a base” pelos quais as decisões das assembleias são reconciliadas. Alguns delegados para os níveis mais altos falarão potencialmente por um número diferente de cidadãos do que outros delegados, mas emitirão votos iguais. Em um sistema federal de unidades de população desigual, a igualdade de votação para as unidades significa desigualdade de votação para os indivíduos. O sistema federalista — mas de membro único — de pluralidade simples evidentemente contemplado pela maioria dos democratas diretos, incluindo os sindicalistas, é o menos proporcional de todos os sistemas de votação. <a href="#fn51" class="footnote" id="fn_back51">[51]</a>
+</p>
+
+<p>
+A desigualdade será agravada em cada nível mais alto. A maioria; a maioria da maioria; a maioria da maioria da maioria — quanto mais alto você for, maior será a desigualdade. Quanto mais você multiplicar por uma fração, menor será o número a que chegará. “Não é possível”, diz-se, “encontrar uma resposta geral para a questão de até que ponto o federalismo pode legitimamente ser autorizado a superar a democracia”. <a href="#fn52" class="footnote" id="fn_back52">[52]</a> Na verdade, há uma resposta geral para a questão. A resposta é não. Um democrata direto que afirma que um sistema confederal abrangente produz decisões majoritárias, <a href="#fn53" class="footnote" id="fn_back53">[53]</a> afirma o impossível como um ato de fé.
+</p>
+
+<p>
+<strong>16. A democracia directa, num grau ainda maior do que a democracia representativa, encoraja a tomada de decisões emocionais e irracionais.</strong> <a href="#fn54" class="footnote" id="fn_back54">[54]</a>
+</p>
+
+<p>
+O contexto face a face da política da assembleia engendra fortes influências psicológicas interpessoais que são, na melhor das hipóteses, estranhas à tomada de decisões sobre os méritos. A multidão é suscetível a oradores e estrelas, e intolerante à contradição. <a href="#fn55" class="footnote" id="fn_back55">[55]</a> Os oradores, no tempo limitado que lhes é atribuído, tendem a sacrificar o raciocínio à persuasão sempre que têm de escolher, se querem vencer. Como escreveu Hobbes, os oradores não partem de princípios verdadeiros, mas de “opiniões comumente aceitas, que são em sua maioria geralmente falsas, e não tentam fazer com que seu discurso corresponda à natureza das coisas, mas às paixões dos corações dos homens. O resultado é que os votos são lançados não com base no raciocínio correto, mas no impulso emocional.” <a href="#fn56" class="footnote" id="fn_back56">[56]</a> “ A democracia <em>pura</em> , como o rum puro, produz facilmente a intoxicação, e com ela mil brincadeiras loucas e tolices.” <a href="#fn57" class="footnote" id="fn_back57">[57]</a> Os dissidentes sentem-se intimidados, como aconteceu, por exemplo, quando a assembleia ateniense votou a favor da desastrosa expedição à Sicília: “O resultado deste entusiasmo excessivo da maioria foi que os poucos que se opunham realmente à expedição tinham medo de serem considerados antipatrióticos se votassem contra, e por isso mantiveram-se calados.” <a href="#fn58" class="footnote" id="fn_back58">[58]</a>
+</p>
+
+<p>
+<strong>17. Uma influência emocional específica e experimentalmente validada que vicia a democracia é a pressão do grupo para se conformar.</strong>
+</p>
+
+<p>
+Isso foi demonstrado de forma impressionante em um famoso experimento do psicólogo social Solomon Asch. Cada um dos sete a nove sujeitos experimentais foi solicitado a comparar uma série de linhas e, em cada caso, identificar as duas linhas que eram iguais em comprimento. Para cada comparação, era óbvio, na verdade extremamente óbvio, quais linhas combinavam — mas, vez após vez, todos os membros do grupo davam a mesma resposta errada — exceto o único sujeito que não tinha conhecimento do real propósito do experimento. Nessas circunstâncias, <em>cinquenta e oito</em> por cento dos sujeitos do teste mudaram sua resposta para concordar com a maioria unânime. Mesmo quando cada sujeito recebeu um aliado, <em>treze</em> por cento dos sujeitos concordaram com o grupo em vez da evidência de seus sentidos. <a href="#fn59" class="footnote" id="fn_back59">[59]</a> Alguns dos conformistas realmente mudaram suas percepções, mas a maioria deles simplesmente decidiu que o grupo deve estar certo, não importa quão forte fosse a evidência em contrário.
+</p>
+
+<p>
+<strong>18. Outra falha inerente à democracia direta, em parte (não inteiramente) consequência da anterior, é a inconstância da política.</strong>
+</p>
+
+<p>
+Isso realmente abrange dois argumentos relacionados contra a democracia. O que a assembleia faz em uma reunião pode desfazer na próxima, seja porque os cidadãos tiveram segundas intenções sóbrias (um bom motivo) ou porque uma mistura diferente de pessoas aparece (um mau motivo). Isso acontecia frequentemente na Atenas clássica, a única entidade política que já tentou seriamente fazer a democracia direta funcionar. Por exemplo, a assembleia votou para dar aos mitilenos, cuja revolta havia sido esmagada, o tratamento de Melian: morte para todos os homens, escravidão para as mulheres e crianças. O julgamento foi revertido no dia seguinte, o segundo navio despachado para Mitilene chegou felizmente primeiro, e assim apenas os mitilenos considerados os principais responsáveis ​​— mais de 1.000 deles — foram executados. <a href="#fn60" class="footnote" id="fn_back60">[60]</a> Melhor, é claro, reverter uma decisão ruim do que mantê-la; mas as pessoas relutam em admitir publicamente que estavam erradas.
+</p>
+
+<p>
+Já é ruim o suficiente se a composição da assembleia flutua aleatoriamente ou por causa de fatores politicamente estranhos, como o clima, por exemplo, influencia os resultados das eleições americanas ao influenciar a participação dos eleitores <a href="#fn61" class="footnote" id="fn_back61">[61]</a> (maiores proporções de democratas comparecem quando o tempo está bom). Mas pode muito bem depender da mobilização deliberada de uma facção. Isso também aconteceu em Atenas. O general Nicias, dirigindo-se à assembleia em oposição à proposta de expedição à Sicília, declarou: “É com verdadeiro alarme que vejo o partido deste jovem [Alcibíades] sentado ao seu lado nesta assembleia, todos chamados para apoiá-lo, e eu, do meu lado, apelo ao apoio dos homens mais velhos entre vocês”. Uma linha do dramaturgo satírico Aristófanes também atesta a votação em bloco na assembleia. <a href="#fn62" class="footnote" id="fn_back62">[62]</a>
+</p>
+
+<p>
+Hobbes observou que “quando os votos são suficientemente próximos para que os derrotados tenham esperanças de ganhar a maioria em uma reunião subsequente, se alguns homens pendem para seu modo de pensar, seus líderes os reúnem todos, e eles mantêm uma discussão privada sobre como revogar a medida que acabou de ser aprovada. Eles resolvem entre si comparecer à próxima reunião em grande número e estar lá primeiro; eles organizam o que cada um deve dizer e em que ordem, para que a questão possa ser levantada novamente, e a decisão que foi tomada quando seus oponentes estavam lá em força possa ser revertida quando eles não aparecerem.” <a href="#fn63" class="footnote" id="fn_back63">[63]</a>
+</p>
+
+<p>
+Hobbes descreve exatamente como Samuel Adams manipulou outra assembleia, a reunião da cidade de Boston, em reuniões privadas anteriores de sua facção no Caucus Club: “O Caucus envolvia a mais ampla previsão de problemas que poderiam surgir e a mais restrita escolha de resposta para cada possibilidade; quem falaria sobre qualquer questão e o que ele diria; com o consentimento geral dos membros do clube garantido, com antecedência, tanto para a escolha do orador quanto para qual seria a mensagem do orador.” Seu primo John Adams ficou surpreso, depois de muitos anos participando de reuniões da cidade, ao saber disso: “Lá eles bebem flip [uma bebida de rum], eu suponho, e lá eles escolhem um moderador que coloca questões para votação regularmente, e os selecionados, avaliadores, diretores, bombeiros e representantes são regularmente escolhidos antes de serem escolhidos pela cidade.” <a href="#fn64" class="footnote" id="fn_back64">[64]</a> Exatamente os mesmos métodos de manipulação eram praticados na assembleia ateniense. <a href="#fn65" class="footnote" id="fn_back65">[65]</a>
+</p>
+
+<p>
+A democracia direta é bem adequada à política de máquinas: “A poderosa reunião municipal [em Boston] nomeou os muitos funcionários municipais, determinou impostos e avaliações e adotou projetos de serviço público que eram uma rica fonte de empregos e generosidade econômica. Durante anos, o Caucus original e seus aliados no Merchants Club agiram como o órgão diretor não oficial da reunião municipal, na qual o fiel do Caucus, Sam Adams, desempenhou um papel fundamental.” <a href="#fn66" class="footnote" id="fn_back66">[66]</a> Esta é a democracia em ação.
+</p>
+
+<p>
+O que Hobbes está falando, como ele prossegue dizendo, é facção, que ele define como “uma espécie de esforço e trabalho duro, que eles usam para <em>moldar</em> pessoas”. <a href="#fn67" class="footnote" id="fn_back67">[67]</a> James Madison argumentou que a democracia direta promove o facciosismo. <a href="#fn68" class="footnote" id="fn_back68">[68]</a> Mas uma organização de organizadores de votos serve a um propósito (o seu próprio) em qualquer assembleia ou legislatura. Os partidos (o eufemismo para “facções”) poderiam desempenhar papéis centrais em uma democracia direta, talvez papéis maiores do que na democracia representativa. <a href="#fn69" class="footnote" id="fn_back69">[69]</a>
+</p>
+
+<p>
+Somente altas participações regulares minimizariam (não eliminariam) essas reversões caprichosas ou manipuladas, já que, se a maioria dos cidadãos comparece a todas as reuniões, a maioria deles que comparece a uma reunião comparecerá a outra. As possibilidades polares são que todas as mesmas pessoas, ou todas as pessoas diferentes, compareçam à próxima reunião. Se forem todas as mesmas pessoas, é oligarquia de fato. Se forem todas pessoas diferentes, é caos, o único tipo de &quot;anarquia&quot; consistente com a democracia direta. Geralmente acabará se aproximando mais da oligarquia.
+</p>
+<h4 id="toc2"><strong>Conclusão</strong></h4>
+
+
+<p>
+A regra da maioria é tão arbitrária quanto a decisão aleatória, mas não tão justa. <a href="#fn70" class="footnote" id="fn_back70">[70]</a> Para um eleitor, a única diferença entre a loteria <a href="#fn71" class="footnote" id="fn_back71">[71]</a> e uma eleição é que ele pode ganhar na loteria. Melhor pura chance do que “ <em>democracia pura</em> , ou a autocracia imediata do povo”, como Joel Barlow descreveu. <a href="#fn72" class="footnote" id="fn_back72">[72]</a> Um celebrante da democracia direta suíça em seu auge admite: “Corrupção, faccionalização, arbitrariedade, violência, desrespeito à lei e um conservadorismo obstinado que se opunha a todo progresso social e econômico eram patologias até certo ponto endêmicas à forma de vida democrática pura.” <a href="#fn73" class="footnote" id="fn_back73">[73]</a> A democracia em qualquer forma é irracional, injusta, ineficiente, caprichosa, divisiva e degradante. Suas versões direta e representativa, como vimos, compartilham muitos vícios. Nenhuma das versões exibe qualquer vantagem clara sobre a outra. Cada uma também tem vícios peculiares a si mesma. Na verdade, os sistemas diferem apenas em grau. De qualquer forma, a pior tirania é a tirania da maioria, <a href="#fn74" class="footnote" id="fn_back74">[74]</a> como a maioria dos anarquistas, alguns conservadores, alguns liberais e até mesmo os democratas mais honestos têm dito frequentemente.
+</p>
+
+<p>
+A democracia é, no entanto, a melhor forma de governo? Mesmo isso não é tão óbvio, depois de analisarmos com atenção o quão ruim ela é. Sua teoria é redutível a ruínas em poucas páginas. Os crentes afirmam que a democracia promove o diálogo, mas onde está o diálogo sobre a democracia em si? Os democratas ignoram seus críticos, como se a democracia fosse algo tão fechado, por que se preocupar em defendê-la? Eles simplesmente tomam como certo que alguém (Locke? Rousseau? Lincoln? Churchill?) há muito tempo apresentou um forte argumento a favor da democracia. Ninguém nunca o fez. É por isso que você não aprendeu na escola. Você foi apenas instruído a acreditar. Os argumentos a favor da democracia — que não são frequentemente articulados — são tão falhos e frágeis, alguns deles até tão tolos, <a href="#fn75" class="footnote" id="fn_back75">[75]</a> que os democratas devotos podem se assustar. <a href="#fn76" class="footnote" id="fn_back76">[76]</a>
+</p>
+
+<p>
+Agora, pode ser que algumas dessas críticas ao governo democrático sejam, na verdade, críticas ao próprio governo. Isso não diminui, mas, ao contrário, aumenta, sua validade. Isso significa apenas que a democracia não é tão especial assim, e que ela <em>foi descoberta</em> .
+</p>
+
+<p>
+NÃO VOTE EM NINGUÉM
+</p>
+
+<p>
+NINGUÉM DIZ A VERDADE.
+</p>
+
+<p>
+Bob Black
+<br />
+Caixa Postal 3112
+<br />
+Albany NY 12203
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back1" id="fn1">[1]</a> David Held, <em>Models of Democrat</em> , (2ª ed.; Stanford, CA: Stanford University Press, 1996), 1; ver também Tibor R. Machan, “Introdução: O Ideal Democrático”, <em>Liberty and Democracy</em> , ed. Tibor R. Machan (Stanford, CA: Hoover Institute Press, 2002), xiii.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back2" id="fn2">[2]</a> Jacques Ellul, <em>A ilusão política</em> , tr. Konrad Kellen (Nova Iorque: Alfred A. Knopf, 1967), 181.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back3" id="fn3">[3]</a> David Graeber (no catálogo da AK Press 2008), citado em Bob Black, carta aos editores, <em>Anarchy: A Journal of Desire Armed</em> , No. 67 (Vol. 26, No. 2) (Primavera-Verão 2009), 75.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back4" id="fn4">[4]</a> “A democracia é tornada idêntica à liberdade intelectual, à justiça económica, ao bem-estar social, à tolerância, à piedade, à integridade moral, à dignidade do homem e à decência civilizada geral.” Robert A. Nisbet, <em>Community and Power</em> (Londres: Oxford University Press, 1962), 248.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back5" id="fn5">[5]</a> “The Soul of Man Under Socialism,” <em>The First Collected Edition of the Works of Oscar Wilde, 1908-1922</em> , ed. Robert Ross (ed. repr.; Londres: Pall Mall, 1969), 8: 294. Wilde era um dândi anarquista decadente. Esses anarquistas de estilo de vida desprezam a democracia. Veja, por exemplo, Octave Mirbeau, “Voters Strike!” em <em>Rants and Incendiary Tracts</em> , ed. Bob Black e Adam Parfrey (Nova York: Amok Press e Port Townsend, WA: Loompanics Unlimited, 1989), 74-78.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back6" id="fn6">[6]</a> Ernest Barker, <em>O pensamento político de Platão e Aristóteles</em> (Nova Iorque Dover, 1959), 13; MI Finley, <em>Democracia, Antiga e Moderna</em> (2.ª ed.; Londres: Hogarth Press, 1985), 5, 29; David Held, “Democracia: das cidades-estado a uma ordem cosmopolita”, em <em>Filosofia política contemporânea: uma antologia</em> , ed. Robert E. Goodin e Philip Pettit (Malden, Mk Blackwell Publishing, 2006), 80.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back7" id="fn7">[7]</a> GWF Hegel, “Sobre o projeto de lei da reforma inglesa”, <em>Political Writings</em> , ed. Laurence Dickey &amp; HB Nisbet (Cambridge: Cambridge University Press, 1999), 235.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back8" id="fn8">[8]</a> Bernard Bailyn, <em>As origens ideológicas da Revolução Americana</em> (Cambridge: Belknap Press da Harvard University Press, 1967), 282284; Gordon S. Wood, <em>A criação da República Americana, 1776-1787</em> (Nova York e Londres: WW Norton &amp; Company, 1972), 222-223, 409-413; ver, por exemplo, <em>The Federalist</em> , ed. Jacob E. Cooke (Hanover, NH: Wesleyan University Press, 1961), 61 (nº 10) (James Madison); <em>Os registros da Convenção Federal de 1787</em> , ed. Max Farrand (New Haven, CT: Yale University Press, 1911), 1: 2627 (Edmund Randolph), 48 (Elbridge Gerry), 49 (George Mason), 288 (Alexander Hamilton). Randolph atribuiu os problemas da América à “turbulência e às loucuras da democracia”. Registros, 1:5 1.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back9" id="fn9">[9]</a> Herbert J. Storing, <em>Para que serviam os antifederalistas</em> (Chicago, IL e Londres: University of Chicago Press, 1981), 29.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back10" id="fn10">[10]</a> Ralf Dahrendorf, <em>Reflexões sobre a Revolução na Europa</em> (New Brunswick, NJ e Londres: Transaction Publishers, 2005), 168.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back11" id="fn11">[11]</a> John Zerzan, “No Way Out”, <em>Running on Emptiness: The Pathology of Civilization</em> (Los Angeles, CA: Feral House 2002), 204.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back12" id="fn12">[12]</a> Bertrand Russell, “As Perspectivas da Democracia”, <em>Mortals and Others: American Essays 1929-1935</em> , ed. Henry Ruja (Londres e Nova Iorque: Routledge, 1996), 2: 24; James Fitzjames Stephen, <em>Liberdade, Igualdade, Fraternidade</em> (Chicago IL e Londres: University of Chicago Press, 1991), 168.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back13" id="fn13">[13]</a> Alexis de Tocqueville, <em>Democracia na América</em> , ed. JP Mayer, tr. George Lawrence (Garden City, Nova Iorque Doubleday &amp; Company, Anchor Books, 1969), 699.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back14" id="fn14">[14]</a> Bob Black, <em>Anarchy after Leftism</em> (Columbia, MO: CAL Press, 1997), 71. A democracia representativa também pode incorporar elementos menores da democracia direta, como acontece nos Estados Unidos, com o julgamento por júri. Mas os representantes oficiais (juízes) circunscrevem severamente o júri. Robert C. Black, “FIJA: Monkeywrenching the Justice System?,” <em>UMKC Law Review</em> 66(1) (outono de 1997), 12-13.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back15" id="fn15">[15]</a> Bob Black, <em>Nightmares of Reason</em> (2010), caps. 14 e 15, disponível online na The Anarchist Library.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back16" id="fn16">[16]</a> Jean-Jacques Rousseau, “Discurso sobre economia política”, <em>O contrato social e os discursos</em> , tr. GDH Cole (Nova Iorque: EP Dutton and Sons e Londres: JM Dent and Sons, 1950), 313.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back17" id="fn17">[17]</a> Loren E. Lomasky, “Democracia Padrão e Dinâmica”, em <em>Liberdade e Democracia</em> , 3.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back18" id="fn18">[18]</a> Clark Kerr, <em>Unions and Union Leaders of Their Own Choosing</em> (Nova Iorque, The Fund for the Republic, 1957), 12. Da mesma forma, a democracia da Suíça é a mais participativa do mundo, mas os suíços não são “particularmente participativos na vida económica e social”. Wolf Linder, <em>Swiss Democracy</em> (3.ª ed., rev. &amp; upci.; Basingstoke, Hamps., Inglaterra e Nova Iorque: Palgrave Macmillan, 2010), 127.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back19" id="fn19">[19]</a> Grant McConnell, <em>Poder privado e democracia americana</em> (New York Vintage Books, 1966), 120-127; James M. Buchanan e Gordon Tullock, <em>O cálculo do consentimento: fundamentos lógicos da democracia constitucional</em> (Ann Arbor, MI: University of Michigan Press, 1962), 169; Elaine Spitz, <em>Regra da maioria</em> (Chatham, NJ: Chatham House Publishers, 1982); Michael Taylor, <em>Comunidade, anarquia e liberdade</em> (Cambridge: Cambridge University Press, 1982), 54-55.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back20" id="fn20">[20]</a> Henry David Thoreau, “Desobediência Civil”, em <em>Walden and Civil Disobedience</em> (Nova Iorque: Signet Classics, 1960), 231.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back21" id="fn21">[21]</a> Thomas Hobbes, <em>Leviathan</em> , ed. CB Macpherson (Harmondsworth, Middlesex, Inglaterra: Pelican Books, 1968), 221.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back22" id="fn22">[22]</a> John C. Calhoun, <em>Disquisições sobre o governo e seleções dos discursos</em> (Indianapolis, IN e Nova York: Bobbs-Merrill Co., 1953), 29.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back23" id="fn23">[23]</a> Spitz, <em>Regra da maioria</em> , 183; Juerg Steiner, “Tomada de decisão”, em <em>Enciclopédia do pensamento democrático</em> , ed. Paul Barry Clarke e Joe Foweracker (Londres e Nova York Routledge, 2001), q/v “Tomada de decisão”.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back24" id="fn24">[24]</a> Estados Unidos v. Carolene Products Co., 304 US 144, 152-53 n. 4 (1938).
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back25" id="fn25">[25]</a> MacConnell, <em>Private Power and American Democracy</em> , 105 (citado), 109.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back26" id="fn26">[26]</a> John Burnheim, <em>A democracia é possível? Alternativas à política eleitoral</em> (Cambridge, Inglaterra: Polity Press, 1985), 83 (citado); Jeremy Waldron, <em>A dignidade da legislação</em> (Cambridge e Nova Iorque: Cambridge University Press, 1999), 132, 142-143; Buchanan e Tullock, <em>Cálculo do consentimento</em> , 125-127, 132-133; Robert A. Dahl, <em>Um prefácio à teoria democrática</em> (Chicago, IL: University of Chicago Press, 1956), 91-99; Robert A. Dahl, <em>Dilemas da democracia pluralista: autonomia vs. controlo</em> (New Haven, CT e Londres: Yale University Press, 1982), 88-89.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back27" id="fn27">[27]</a> John Rawls, <em>Uma Teoria da Justiça</em> (edição rev.; Cambridge: Harvard University Press, Belnap Press, 1999), 230.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back28" id="fn28">[28]</a> Benjamin Barber, <em>The Conquest of Politics: Liberal Philosophy in Democratic Times</em> (Princeton, NJ: Princeton University Press, 1988), 79 (citado); Willmoore Kendall e George W. Carey, “O problema da &#x27;intensidade&#x27; e a teoria democrática”, <em>American Political Science Review</em> 62(1) (março de 1968): 5-24.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back29" id="fn29">[29]</a> Rousseau, “O Contrato Social”, <em>O Contrato Social e os Discursos</em> , 107.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back30" id="fn30">[30]</a> Steiner, “Tomada de decisão”, 130.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back31" id="fn31">[31]</a> Spitz, <em>Regra da Maioria</em> , 3.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back32" id="fn32">[32]</a> John Stuart Mill, “Governo representativo”, em <em>Utilitarismo, liberdade e governo representativo</em> (Nova Iorque: EP Dutton and Company e Londres: JM Dent and Sons, 1951), 346-347; Harold Barday, <em>Pessoas sem governo, uma antropologia do anarquismo</em> (Londres: Kahn &amp; Averill com Cienfuegos Press, 1982), 118; Linder, <em>Democracia suíça</em> , 110.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back33" id="fn33">[33]</a> “A necessidade desses líderes é evidente, uma vez que, sob o nome de chefes de grupos, eles são encontrados nas assembleias de todos os países. Eles são os verdadeiros governantes de uma assembleia.” Gustav Le Bon, <em>The Crowd</em> (Nova York: Compass Books, 1960), 189.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back34" id="fn34">[34]</a> Peter J. Taylor, Graham Gudgin, &amp; RI Johnston, “A Geografia da Representação: Uma Revisão de Descobertas Recentes”, em <em>Leis Eleitorais e Suas Consequências Políticas</em> , ed. Bernard Grofman Aren Lijphart (Nova Iorque: Agathon Press, 1986), 183-184; McConnell, <em>Poder Privado e Democracia Americana</em> , 92 (citado); Dahl, Dilemas da Democracia Pluralista, 97-99; Bruce E. Cain, <em>O Enigma da Redistribuição</em> (Berkeley, CA: University of California Press, 1984), 36-37.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back35" id="fn35">[35]</a> Kenneth Arrow, <em>Social Choice and Individual Values</em> ​​(2ª ed.; Nova Iorque: John Wiley &amp; Sons, 1963), 2-3, 94-95; “Um ensaio sobre a aplicação da teoria da probabilidade à tomada de decisões pluralistas (1785),” em <em>Condorcet: Foundations of Social Choice and Political Theory</em> , tr. e ed. lain McLean e Fiona Hewitt (Aldershot, Hants, England &amp; Brookfield, VT: Edward Elgar Publishing, 1994), 120130. Um certo Rev. Dodgson inventou a noção de “Nenhuma das Acima” como uma opção de votação. “Um Método de Votar em Mais de Duas Questões,” em <em>The Political Pamphlets and Letters of Charles Lutwidge Dodgson and Related Pieces: A Mathematical Approach</em> , ed. Francine F. Abeles (Nova York: Lewis Carroll Society of North America, 2001), 95. Desde o Teorema da Impossibilidade de Arrow, “o caso teórico de que as eleições podem assegurar resultados desejáveis ​​recebeu um golpe do qual é improvável que se recupere totalmente”. William R. Keech, “Thinking About the Length and Renewability of Electoral Terms”, em <em>Electoral Laws and Their Political Consequences</em> , 104.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back36" id="fn36">[36]</a> William H. Riker e Barry R. Weingast, “Regulamentação constitucional da escolha legislativa: as consequências políticas da deferência judicial às legislaturas”, <em>Working Papers in Political Science</em> No. P-86-11 (Stanford, CA: Hoover Institution, 1986), 13-18 (exemplos da vida real de maiorias cíclicas perpétuas); Hanno Nurmi, <em>Voting Paradoxes and How to Deal With Them</em> (Berlim, Alemanha: Springer, 1999); Peter C. Fishburn, “Paradoxes of Voting”, American Political Science Review 68(2) (junho de 1974): 537-546 (mais cinco paradoxos); Gerald H. Kramer, “On a Class of Equilibrium Conditions for Majority Rule”, <em>Econometrica</em> 41(2) (março de 1973), 285 (citado). A única razão pela qual as ordens de preferência cíclicas não são mais comuns na vida real é a influência de outras práticas antidemocráticas, como o logrolling (veja abaixo).
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back37" id="fn37">[37]</a> Ian Shapiro, “Três falácias relativas às maiorias, minorias e política democrática”, em <em>NOMOS XXIII: maiorias e minorias</em> , ed. John W Chapman e Alan Wertheimer (Nova Iorque e Londres: New York University Press, 1990), 97; William H. Riker, “Introdução”, <em>Agenda Formation</em> , ed. William H. Riker (Ann Arbor, MI: University of Michigan Press, 1993), 1 (citado).
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back38" id="fn38">[38]</a> “Método de tomar votos em mais de duas questões”, 46-58; Robert Paul Wolff, <em>Em defesa do anarquismo</em> (New York Harper Torchbooks, 1970), 59-63; Arrow, <em>Escolha social e valores individuais</em> , 94.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back39" id="fn39">[39]</a> Buchanan &amp; Tullock, <em>Cálculo do Consentimento</em> , 132-133; Burnheim, <em>A democracia é possível?</em> , 6; McConnell, <em>Poder privado e democracia americana</em> , 111-112.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back40" id="fn40">[40]</a> John T. Noonan, Jr., Bribery (Nova Iorque: Macmillan &amp; Londres: Collier Macmillan Publishers, 1984), 580; Clayton P. Gillette, “Equality and Variety in the Delivery of Municipal Services,” Harvard Law Review 100(1) (Nov. 1986), 959. Na Itália do século XII, Génova e Pistoia proibiram o logrolling nas eleições consulares. Lauro Martines, <em>Power and Imagination: City-States in Renaissance Italy</em> (Nova Iorque: Alfred A. Knopf, 1979), 29. Tais leis são em vão: “As leis contra o logrolling (provavelmente aprovadas em parte através do logrolling) não têm substancialmente qualquer efeito no funcionamento da democracia em países que as adoptaram.” Gordon Tullock, <em>The Vote Motive</em> (np: The Institute of Economic Affairs, 1976), 41. Apenas convidam ao segredo e à hipocrisia. A maioria de dois terços dos estados para a adoção da Décima Terceira Emenda à Constituição dos EUA abolindo a escravidão foi obtida por meio de logrolling. Noonan, Bribery, 456-458.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back41" id="fn41">[41]</a> Ver, por exemplo, Tullock, <em>The Vote Motive</em> , 45-46. Os referendos, outra expressão de democracia direta, fornecem “o exemplo mais querido” de logrolling, colocando em votação única medidas não relacionadas agrupadas para apelar a uma maioria. Ibid., 48-49. Algumas constituições estaduais tentam proibir a inclusão de mais de um assunto em cada proposta de votação. Essas disposições são notoriamente ineficazes. Elas também são antidemocráticas, porque o judiciário é então o árbitro final. Em um sistema político sem freios e contrapesos, a democracia é tirania. Mas um sistema político com freios e contrapesos não é uma democracia.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back42" id="fn42">[42]</a> Nicholas Rescher, “Risking D: Problemas de decisão política”, <em>Public Affairs Quarterly</em> 13(4) (out. 1999), 298.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back43" id="fn43">[43]</a> Tullock, <em>Vote Motive</em> , 5. Deixando de lado as considerações morais (onde elas pertencem), a regra da maioria com logrolling pode levar a resultados ineficientes — a eficiência máxima requer, surpreendentemente, supermaiorias: “A regra da maioria não é, portanto, geralmente óptima.” Ibid., 51-55, 55 (citado).
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back44" id="fn44">[44]</a> “O fenômeno da superação de votos”, <em>The Sociology of Georg Simmel</em> , ed. Kurt H. Wolff (Nova Iorque: The Free Press &amp; Londres: Collier-Macmillan, 1950), 241-242.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back45" id="fn45">[45]</a> Stephen, <em>Liberdade, Igualdade, Fraternidade</em> , 70.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back46" id="fn46">[46]</a> Spitz, <em>Majority Rule</em> , 192 (citado); Arend Lijphart, <em>Encyclopedia of Democratic Thought</em> , q/v “Consensus Democracy” (a democracia majoritária é “exclusiva, competitiva e adversarial”); Jane L. Mansbridge, <em>Beyond Adversary Democracy</em> (Nova York: Basic Books, 1980), 273. Mansbridge acrescenta que, como é angustiante enfrentar uma maioria hostil, a reunião exerce pressão para a conformidade. Militantes altamente motivados podem simplesmente desgastar-se e durar mais que os outros: “A facção mais baixa e mais fraca é a mais firme em conjunção: e é frequentemente visto que alguns poucos, que são rígidos, se cansam, um número maior, que é mais moderado”. Francis Bacon, “Of Faction”, <em>The Essayes or Counsels, Civill and Morall</em> , ed. Michael Kiernan (Cambridge Harvard University Press, 1985), 155 (ensaio n.º LI.). Não menos importante das muitas desigualdades sérias inerentes à assembleia é a desigualdade entre extrovertidos e introvertidos. O governo da assembleia desencoraja a participação do tipo de pessoa que não gosta de estar na mesma sala com, digamos, Murray Bookchin ou Peter Staudenmeier.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back47" id="fn47">[47]</a> “Ver a proposta de um homem que desprezamos ser preferida à nossa; ver a nossa sabedoria ignorada diante dos nossos olhos; incorrer em certa inimizade numa luta incerta por glória vazia; odiar e ser odiado por causa de diferenças de opinião (que não podem ser evitadas, quer ganhemos ou percamos); revelar os nossos planos e desejos quando não há necessidade e não obter nada com isso; negligenciar os nossos assuntos privados. Estas, digo eu, são desvantagens.” Thomas Hobbes, <em>On the Citizen</em> , ed. &amp; tr. Richard Tuck &amp; Michael Silverthorne (Cambridge: Cambridge University Press, 1998), 120.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back48" id="fn48">[48]</a> ​​Ian Shapiro, “Participação Ótima?” <em>Journal of Political Philosophy</em> 10(2) (junho de 2002), 198-199.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back49" id="fn49">[49]</a> Thoreau, “Desobediência civil”, 226, citado em “Anarquismo: o que ele realmente representa”, Emma Goldman, <em>Red Emma Speaks: Selected Writings and Speeches</em> , ed. Alix Kates Shulman (Nova York: Vintage Books, 1972), 60; Waldron, <em>Dignidade da legislação</em> , 126-127.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back50" id="fn50">[50]</a> HL Mencken, <em>Notes on Democracy</em> (Nova Iorque: Alfred A, Knopf, 1926), 89 (citado); ver também Dahl, <em>Dilemmas of Pluralist Democracy: Autonomy</em> , 83-84.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back51" id="fn51">[51]</a> Sally Burch, <em>Enciclopédia do Pensamento Democrático</em> , q/v “Sistemas Eleitorais”.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back52" id="fn52">[52]</a> Linder, <em>Swiss Democracy</em> , 84. No sistema suíço, o voto de um cidadão em Uri, um pequeno cantão rural, supera os votos de 34 cidadãos em Zurique. Ibid., 81.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back53" id="fn53">[53]</a> Por exemplo, Murray Bookchin, <em>Anarquismo, Marxismo e o Futuro da Esquerda, 1993-1998</em> (Edimburgo, Escócia e São Francisco, CA: AK Press, 1999), 314.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back54" id="fn54">[54]</a> “As características gerais das multidões podem ser encontradas nas assembleias parlamentares: simplicidade intelectual, irritabilidade, sugestionabilidade, exagero dos sentimentos e a influência preponderante de alguns líderes.” Le Bon, <em>The Crowd</em> , 187.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back55" id="fn55">[55]</a> Robert Michels, <em>Political Parties: A Sociological Study of the Oligarchical Tendencies of Modern Democracy</em> (Nova Iorque, The Free Press e Londres: Collier-Macmillan Limited, 1962), 64, 98-102. Para quem tem dúvidas sobre a democracia, este é o primeiro livro a ler.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back56" id="fn56">[56]</a> Hobbes, O Cidadão, 123; ver também Sigmund Freud, <em>Psicologia de Grupo e a Análise do Ego</em> , tr. e ed. James Strachey (Nova Iorque: WW Norton &amp; Company, 1959), 9; Le Bon, <em>A Multidão</em> 187.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back57" id="fn57">[57]</a> John Jay citado em <em>Lift of John Jay</em> ed. William Jay (New York J. &amp; J. Harper, 1833), 2: 315. Jay, coautor de <em>The Federalist</em> , foi o primeiro presidente do Supremo Tribunal dos EUA.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back58" id="fn58">[58]</a> Tucídides, <em>História da Guerra do Peloponeso</em> , tr. Rex Warner (Londres: Reagan Books, 1951), 425.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back59" id="fn59">[59]</a> Solomon E. Asch, <em>Psicologia Social</em> (Englewood Cliffs, NJ: Prentice-Hall, 1952), 458, 477.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back60" id="fn60">[60]</a> Finley, <em>Democracia</em> , 52; Hegel, “Sobre o Projeto de Lei da Reforma Inglesa”, 235; Tucídides, <em>Guerra do Peloponeso</em> , 212-223.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back61" id="fn61">[61]</a> Russell Hardin, <em>Enciclopédia do Pensamento Democrático</em> , “Participação”.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back62" id="fn62">[62]</a> Tucídides, <em>Guerra do Peloponeso</em> , 417 (citado); “Ecclesiazusai,” <em>Aristófanes: Plays II</em> , tr. Patric Dickinson (Londres: Oxford University Press, 1970), 2: 256.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back63" id="fn63">[63]</a> Hobbes, <em>Sobre o cidadão</em> , 124.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back64" id="fn64">[64]</a> Gary Wills, <em>Inventing America: Jefferson&#x27;s Declaration of Independence</em> (Garden City, NY: Doubleday &amp; Company, 1978), 20 (citado), 23 (citando John Adams). Os bostonianos recriaram a sala cheia de fumaça no Congresso Continental, onde Jefferson notou que “[Samuel Adams] estava constantemente realizando caucuses de homens ilustres, entre os quais Richard Henry Lee, nos quais a generalidade das medidas adotadas era previamente determinada, e nos quais as partes eram atribuídas aos diferentes atores que depois apareciam neles.” Citado em ibid., 25.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back65" id="fn65">[65]</a> RKSinclair, <em>Democracia e Participação na Atenas Antiga</em> (Cambridge: Cambridge University Press, 1998), 144-145.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back66" id="fn66">[66]</a> Richard Maxwell Brown, “Violência e a Revolução Americana”, em <em>Ensaios sobre a Revolução Americana</em> , ed. Stephen G. Kurtz e James H. Hutson (Chapel Hill, NC: University of North Carolina Press e Nova York WW Norton &amp; Co., 1973), 102.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back67" id="fn67">[67]</a> Hobbes, <em>Sobre o cidadão</em> , 124.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back68" id="fn68">[68]</a> James Madison, <em>The Federalist</em> No. 10, págs. 56-57.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back69" id="fn69">[69]</a> Murray Bookchin, <em>Ascensão da urbanização e o declínio da cidadania</em> (São Francisco, CA: Sierra Club Books, 1987), 243; Ian Budge, <em>Enciclopédia do pensamento democrático</em> , q/v “Democracia direta”.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back70" id="fn70">[70]</a> Wolff, <em>Em defesa do anarquismo</em> , 44-45.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back71" id="fn71">[71]</a> Assim, “o sufrágio universal não é, aos meus olhos, nada mais que uma lotaria”. Pierre-Joseph Proudhon, <em>General Idea of ​​the Revolution in the Nineteenth Century</em> , tr. John Beverley Robinson (Londres: Freedom Press, 1923), 141.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back72" id="fn72">[72]</a> Joel Barlow, “Aos seus concidadãos dos Estados Unidos. Carta II: Sobre certas medidas políticas propostas para sua consideração”, em <em>American Political Writing during the Founding Era, 1760-1805</em> , ed. Charles S Hyneman e Donald S. Lutz (2 vols.; Indianápolis, IN: Liberty Fund, 1983), 2: 1106.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back73" id="fn73">[73]</a> Benjamin Barber, <em>A Morte da Liberdade Comunitária</em> (Princeton, NJ: Princeton University Press, 1974), 197.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back74" id="fn74">[74]</a> por exemplo, Goldman, “The Individual, Society and the State,” <em>Red Emma Speaks</em> , 98; veja também Robert L Hoffman, <em>Revolutionary Justice: The Social and Political Theory of PJ. Proudhon</em> (Urbana, IL: University of Illinois Press, 1972), 187. A expressão é geralmente creditada a Alexis de Tocqueville ( <em>Democracia na América</em> , 250) e foi posteriormente popularizada por John Stuart Mill; mas foi usada por pelo menos um antifederalista no debate sobre a ratificação. Wood, <em>Creation of the American Republic</em> , 484 &amp; n. 19. Certamente a ideia era amplamente difundida naquela época e desde então.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back75" id="fn75">[75]</a> Por exemplo, diz-se que a residência voluntária num país é um consentimento “tácito” ao seu governo democrático. Ame-o ou deixe-o! Incrivelmente, a maioria dos democratas não consegue perceber que se a residência voluntária conta como consentimento para ser governado, então conta como consentimento para ser governado por qualquer governo, despótico ou democrático. Harry Brighouse, “Democracy and Inequality,” em <em>Democratic Theory Today: Challenges for the 21st Century</em> , ed. April Carter &amp; Geoffrey Stokes (Cambridge, Inglaterra: Polity Press, 2002), 56; JP Plamanatz, <em>Consent, Freedom, and Political Obligation</em> (2.ª ed.; Londres: Oxford University Press, 1968), 7-8; A. John Simmons, <em>Moral Principles and Political Obligations</em> (Princeton, NJ: Princeton University Press, 1979), 7374 &amp; cap. 4. Na antologia <em>Democratic Theory Today</em> , os onze colaboradores — todos eles professores universitários — discutem solenemente o republicanismo cívico, a democracia desenvolvimentista, a democracia deliberativa, a democracia associativa, etc. Nenhum deles faz uma pausa para justificar a democracia em si.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back76" id="fn76">[76]</a> Ver, por exemplo, William Godwin, <em>Enquiry Concerning Political Justice</em> , ed. Isaac Kramnick (Harmondsworth, Middlesex, Inglaterra: Penguin Books, 1976), 209-253; Crispin Sartwell, <em>Against the State</em> (Albany, NY: State University of New York Press, 2008), 39-96 (citado).
+</p>
+
+ </div>
+  <hr />
+  
+  <div id="impressum">
+
+    
+
+    
+    
+
+    
+
+    
+
+    
+
+    
+
+
+  </div>
+  
+</div>
+</body>
+</html>
+
+

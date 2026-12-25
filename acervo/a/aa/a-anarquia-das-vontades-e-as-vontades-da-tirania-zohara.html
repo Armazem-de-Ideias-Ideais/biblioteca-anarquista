@@ -1,0 +1,576 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="pt" lang="pt" dir="ltr">
+<head>
+  <meta http-equiv="Content-type" content="application/xhtml+xml; charset=UTF-8" />
+  <title>A Anarquia das Vontades e as Vontades da Tirania</title>
+  <style type="text/css">
+ <!--/*--><![CDATA[/*><!--*/
+
+
+
+
+html,body {
+	margin:0;
+	padding:0;
+	border: none;
+ 	background: transparent;
+	font-family: "CMU Serif", serif;
+    word-wrap: break-word;
+}
+
+div#thework {
+    margin-top: 3em;
+}
+
+div#thework > p {
+   margin: 0;
+   text-indent: 1em;
+   text-align: justify;
+}
+
+p.tableofcontentline {
+   margin: 0;
+}
+
+blockquote > p, li > p {
+   margin-top: 0.5em;
+   text-indent: 0em;
+   text-align: justify;
+}
+
+a {
+   color:#000000;
+   text-decoration: underline;
+}
+
+.table-of-contents a {
+   text-decoration: none;
+}
+
+
+
+
+div#page {
+   margin:20px;
+   padding:20px;
+}
+
+
+.muse-sc {
+   font-variant: small-caps;
+}
+
+.muse-sf {
+   font-family: "CMU Sans Serif",Helvetica,Arial, sans-serif;
+}
+
+pre, code {
+    font-family: "CMU Typewriter Text",Consolas, courier, monospace;
+}
+
+pre {
+    overflow: auto;
+}
+
+/* invisibles */
+span.hiddenindex, span.commentmarker, .comment, span.tocprefix, #hitme {
+    display: none
+}
+
+h1 {
+    font-size: 200%;
+    margin: .67em 0;
+    clear: both;
+}
+h2 {
+    font-size: 180%;
+    margin: .75em 0;
+    clear: both;
+}
+h3 {
+    font-size: 150%;
+    margin: .83em 0;
+    clear: both;
+}
+h4 {
+    font-size: 130%;
+    margin: 1.12em 0;
+    clear: both;
+}
+h5 {
+    font-size: 115%;
+    margin: 1.5em 0;
+    clear: both;
+}
+h6 {
+    font-size: 100%;
+    margin: 0;
+    clear: both;
+}
+
+
+
+
+
+sup, sub {
+    font-size: 80%;
+    line-height: 0;
+}
+
+/* invisibles */
+span.hiddenindex, span.commentmarker, .comment, span.tocprefix, #hitme {
+    display: none
+}
+
+.comment {
+    background: rgb(255,255,158);
+}
+
+.verse {
+    margin: 24px 48px;
+    overflow: auto;
+}
+
+table, th, td {
+    border: solid 1px black;
+    border-collapse: collapse;
+}
+
+td, th {
+    padding: 2px 5px;
+}
+
+table {
+    margin: 24px auto;
+}
+
+td, th { vertical-align: top; }
+
+caption {
+    caption-side:bottom;
+}
+
+table.markdown-style-table,
+table.markdown-style-table th,
+table.markdown-style-table td {
+    border: none;
+}
+
+table.markdown-style-table > thead > tr > th,
+table.markdown-style-table > thead > tr > td {
+    border-bottom: solid 1px black;
+}
+
+table.markdown-style-table > tfoot > tr > th,
+table.markdown-style-table > tfoot > tr > td {
+    border-top: solid 1px black;
+}
+
+table.markdown-style-table > thead > tr > td {
+    border-bottom: solid 1px black;
+}
+
+hr {
+    margin: 24px 0;
+    color: #000;
+    height: 1px;
+    background-color: #000;
+}
+
+img.embedimg {
+    max-width:90%;
+}
+div.image, div.float_image_f {
+    margin: 1em;
+    text-align: center;
+    padding: 3px;
+    background-color: white;
+}
+
+div.float_image_r {
+    float: right;
+    text-align: center;
+    margin: 1em 0 1em 1em;
+}
+
+div.float_image_l {
+    float: left;
+    text-align: center;
+    margin: 1em 1em 1em 0;
+}
+
+div.float_image_f {
+    margin-top: 3em;
+    margin-bottom: 3em;
+    clear: both;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.biblio p, .play p {
+  margin-left: 1em;
+  text-indent: -1em;
+}
+
+div.biblio, div.play {
+  padding: 24px 0;
+}
+
+div.caption {
+    padding-top: 1em;
+    text-align: center;
+}
+
+div.center {
+    text-align: center;
+    margin: 1em 0 1em 0;
+}
+
+div.right {
+    text-align: right;
+    margin: 1em 0 1em 0;
+}
+
+div.right > p {
+    margin: 0;
+}
+
+div.center > p {
+    margin: 0;
+}
+
+.toclevel1 {
+	font-weight: bold;
+	font-size:110%;
+}	
+
+.toclevel2 {
+	font-weight: bold;
+	font-size: 100%;
+    padding-left: 1em;
+}
+
+.toclevel3 {
+	font-weight: normal;
+	font-size: 90%;
+    padding-left: 2em;
+}
+
+.toclevel4 {
+	font-weight: normal;
+	font-size: 80%;
+    padding-left: 3em;
+}
+
+/* definition lists */
+
+dt {
+	font-weight: bold;
+}
+dd {
+    margin: 0;
+    padding-left: 2em;
+}
+
+/* footnotes */
+
+a.footnote, a.footnotebody {
+    font-size: 80%;
+    line-height: 0;
+    vertical-align: super;
+    text-decoration: none;
+}
+
+* + p.fnline, * + p.secondary-fnline {
+    border-top: 1px solid black;
+    padding-top: 0.5em;
+}
+
+p.fnline + p.fnline,  p.secondary-fnline + p.secondary-fnline {
+    border-top: none;
+    padding-top: 0;
+}
+
+p.fnline, p.secondary-fnline {
+    font-size: 80%;
+}
+
+/* end footnotes */
+
+div.amw-impressum {
+    margin-top: 1em;
+}
+
+div.amw-impressum-container {
+    margin-top: 10em;
+}
+
+
+@media only screen {
+  body {
+    margin: 40px auto;
+    max-width: 720px;
+    line-height: 1.6;
+    font-size: 18px;
+    color: rgb(0, 0, 0);
+    padding: 0 20px;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    line-height: 1.2;
+  }
+}
+  /*]]>*/-->
+    </style>
+</head>
+<body>
+ <div id="page">
+  
+  
+  <h2 class="amw-text-author">Anrihardo Zohara</h2>
+  
+  <h1 class="amw-text-title">A Anarquia das Vontades e as Vontades da Tirania</h1>
+  
+  
+  <h3 class="amw-text-date">24 de Jun. 2025</h3>
+  
+  
+  
+  <div class="table-of-contents">
+  <p class="tableofcontentline toclevel1"><span class="tocprefix">&#160;&#160;</span><a href="#toc1">A Anarquia das Vontades e as Vontades da Tirania</a></p>
+
+  </div>
+  
+ <div id="thework">
+<h2 id="toc1">A Anarquia das Vontades e as Vontades da Tirania</h2>
+
+
+<p>
+por Anrihardo Zohara
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Aviso de conteúdo: erotismo explícito, violência extrema, linguagem forte.
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+se pudesse ser dito por outro que mal é este, me orgulharia di ser s’um porco. Parte disso aconteceu em sonhos e traumas punheticos. Não pretendi simbolismo, ambiciono escrita cringe e pós-irônica, compulsão criadora, concebo a expressão como encenação. Terminei Ádã; do barro d’uma clareira, fiz o ômu branco, co’s cabelos loiros enroladinhos como o dos malaches. Amaciei com os dedos encardidos, destruí o refiz [com preguiça (no pingulinzinho, esculpido à pressa porque já não aguentara masturbar o meu)]. Aos olhos nervios di Ádã, todas as coisas nos fisgavam confortabilidade, pois, como era recém-nascido, era infinito estava ali — as araucárias, ventos, mares; os pés peludos, perninhas finas, o torso os braços. Andou ‘té a baía, performance ditéria ressaca. Assim que as coisas começaram a ter som ele começou a ouvir o som das coisas. Desespero do grande vazio que era o céu branco aproveitou para dar o primeiro choro, expelindo parte líquida d’el constructo lamosa qual aborto. Chorava sem saber o que era o choro, até então, não haviam sido inventadas as palavras, mas sabia — porque sentia — desse muito-sentir nos olhos, tráfego di energias dentro da cara, muito prazeroso para si.
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+próxima à beira’água, uma longa mesa di madeira polida, com diversos pratos sobre, comida abundante. A água batia nos pés da mesa, os-escurecendo, voltava pro mar. Ádã seguia à mesa, sei por quê, mas, ao ver a comida, teve fome. Sentou na banqueta, da vista pro oceano. Com o olhar pr’abaixo: uma tigela di quirera banhenta com frango, outra di farofa com ovo salgado, rabanada, ceroulas (das salgadas), salmão grelhado fatiado, pão francês com linguiça carnuda, arroz. Pressentiu. Decotado, devorava, hiperativo, as pilhas, levando tudo pra boca com punhados nas mãos. Xavá vinha daonde a água ainda dava pé. Vendavais dilaceravam suas correntes cacheadas, que vazaveram castanhas pela pele do rosto, dos ombros, das costas, das costelas. Não havendo sequer potência em Xavá, fora serenidade. Diria que tinha uma testa grande, nariz fino, boca di cu, pescoço comprido. Tinha também suculentos seios fartos, meio vesgos, meio despencados, mas daí empinados, com mamilos pequenos roxinhos. A gordura pulante se acumulava nas laterais do abdômen, fazendo divisórias entre os morros. Uma boceta enrugada rosadinha, com uma leve camada di pêlos castanhos claros encaracolados. Coxas molengas que davam em pernas finas vincentas.
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+sou mera coisa sem importância a outrem — deve ter pensado Xavá diante daquele ômu arectu. E Xavá sonhou. Tanto que só quis sonhar. E Ádã, ao ver Xavá, ao ver os peitos di Xavá, ao ver a xereca di Xavá, não teve tesão algum no pau; agamicamente mole. Continuou comendo as tigelas e pratos e pães, continuou parada a outra criatura, frente à mesa, frente ao mar. Disposta.
+</p>
+
+<p>
+“Eu sou sua, Ádã. Fui talhada do mesmo barro. Faça em mim suas Vontades.”
+</p>
+
+<p>
+Não falou português, gemeu notas musicais. Cantarola Sol sustenido. Encurralando a mesa ela, pé na mesa pós pé no solo, sentou suas nádegas gordas sobre a madeira abriu pernas pantanais na frente do imundo, depois di deitar. O ômu desviava o olhar di sua vagina. Tamanho incômodo fez ele agarrar uma das pernas da coisa pelo joelho um di seus pulsos, virando ela di lado enquanto esfolava as costas dela na tábula. Xavá esticou as pernas, se levantou foi andando corcunda di volta até a beira’água, na areia se deitou alí, na igual posição que Ádã a tinha colocado na mesa. Ele andou até ela se ajoelhou diante di seu corpo.
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+a mão esquerda dele, do umbigo, passou-se pelo volume dos peitos dela e pousou neles. Voltou num mamilo. A mão direita foi da virilha até um pouco antes dos joelhos. Ádã mordisca o ventre, perfurando c’os dentes a pele elástica di gosto almiscarado. Nem olhei Xavá nessa hora. Sua língua se enche da banha rançosa, mas, com força dentária, chegou a sentir o gosto do ferro na carne fora-do-ponto. Olhava além, estava tonta, estava gozando ao se ver na boca di Ádã. Ele mastiga uma carne escura di ferro quebradiço, tentando puxar para fora com os dentes, mas vai inundando-se a garganta di sangue espesso amargo. Ela ficava branca ofegava — gozava como se fosse gozar —, mas mantinha seus olhos entediados. Ádã tirou seu rosto da cratera pulsante, engoliu a massa que, com esforço, mastigava, seu pau, pequeno com fimose, latejou.
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Sábado, em que se tocaram e sentiram os cheiros dos corpos; depois di se esquentarem com os toques da pele — um escorrendo pelos braços do outro. Se-arrepiavo. Vieram os beijos, junto Domingo — para isso fiz os lábios, erógenos. Quiseram agarrar, disseram a se meter, apertar para se terem, pra se descansar. Pouco a pouco, os braços musculosos di Ádã eram o nariz fino di Xavá, e o pescoço fino dela era a boca dele. As pernas magras finas roçavam, tanto que o calor delas os fez lamber a língua um do outro até que o pau di Ádã estivesse lubrificado. Segunda, se quiseram imóveis; não comeram, bastavam-se, se olhando, acaricinhados. Na Quarta à noite, di céu azul, sentam sobre a rocha da praia, à direita da mesa. Parecia a noite estrelada do Van Gogh.
+</p>
+
+<p>
+“Eva.”
+</p>
+
+<p>
+“Adão?”
+</p>
+
+<p>
+“Eu te amo.”
+</p>
+
+<p>
+“O que quer de mim?”
+</p>
+
+<p>
+“Se eu te falasse, você não me daria mais.”
+</p>
+
+<p>
+Xavá virou o rosto, queria: uma razão externa enquão ser desviar. Ádã nsuportávinquieto em leito sonil, Xavá si oposta ele.
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+daí, foram se afastando eu fui me aproximando da Xavá. Rastejei ‘té ela na Sexta-feira, vi a sentada no chão encostada na araucária — as coxas arenosas terra molhado ao seu redor.
+</p>
+
+<p>
+“Quero entrar aí onde sai água.”
+</p>
+
+<p>
+“Como? Eu morrerei!”
+</p>
+
+<p>
+“Sim! Morrerá, no mesmo instante renasceria.”
+</p>
+
+<p>
+Xavá deitou que a pele das coxas grudasse se soltasse. Olhei por um tempo a penugem enroscada e, antes que me náuseasse com o perfume quente, esfreguei minha língua dentre os lábios murchos. Se ouriçou à gelidez. Golpeei minha cabeça dentro da secura até que me inundasse se abafassem os gemidos da fêmea. Lambi tudo dali, daqueles tecidos pulsadores, ofegante por me forçar demais ao ir me cobrindo por inteiro. As escamas conduziam o líquido para fora e já não mais cortavam a carnificina dela. Puxe’i meu corpo e o empurrava; estava ficando mais aconchegante para nós dois. Puoc puoc, latejando a boceta uva-passa, me apertando enquanto escavador. Acabou. Passou um tempo, eu fiquei enrolado na árvore, vendo Xavá murcha, com as pernas encharcadas ainda abertas, espasmando. Chegou Ádã, se reconciliaram e agora estão transando. Esgueirei-me aos cambitinhos conservadores dele para alcançar entre as nádegas. O anel apertou no meu corpo, entretanto, entrei, estraçalhando tudo. Sujasva-eu de merda, i sufoquei, os pentelhos me atrapalhao. Saí di lá.
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+partiu cum breu. Este ômu estava sentado coitadinho, perdera a viagem. Lembrou di seu saco, que, assim como o meu, parecia uma peste doente. Arrastou o indicador o médio nele, sentindo duas massinhas por debaixo da pele. Desesperou! Gerava dois fetos saquíferos. Quando se passavam os dias, os meses, eles aumentaram. Agia que, Ádã, carregar os dois, seu saco quase nos joelhos di tão inchado. As crianças mexiam mãozinhas; a cabeçona delas ficava aparecendo. Ihuu: balançavam nas andanças. Era muito peso para portar. Ádã foi lá e pegou uma pedrona da costa amassou um dos nenéns sob o couro. Houve muita dor, hesitou, bravamente avança. O choro do falecido sumindo dentro do testículo arrebentado. Mais alguns dias se passaram Caium descia pelo pinto do ômu, estourando todo músculo, rasgando a fibra esburacando. Neném e seu corpo carbonizado, esfarelava qual carvão. Ádã, sionista, com nojo. Esmorecido, confinou o filho ao peito o trouxe pra Xavá para que reproduzissem entre si.
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+abocanhei o ômunzinho, esbalheçando o caldo salgado dentr’vácuo, fervendo-lhe d’els sucsos. Cabelinho di malache, chato di fazer, coçava a boca. Mordi a cabeça di Ádã, foi-se rolando ao canal aberto augj gsstrico ruinhdo sjiahsla. Fluídos indo nas comissuras negativa-arquétipas da boca-grã. Mastigava mastigava esta pontuda áspera. Fiz relativa força em cada braço dele. Cambalhotas deu. Cuspi na mão coloquei a forma-pensamento desmembrada no buraquinho da cabeça di meu tirano. Se entalava, me masturbava à cama aberta, o cheiro di pica agridoce emporcalhando a mão o cogumelo peniano. Gozei, foi Ádã escorrendo junto com porra. Tornei à boca todo esperma relaxei, iria ao banheiro me limpar. O súcubus, alimentado por potência criativa, se ocultara em meu gênio — e quão-lucífugo seria; nem por cansaço, solipsista chaoísmo que empurroueis daà falta desinteressadamente gótico.
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+nunca fui torturado, queimado vivo, rasgado ao meio, afogado. Nunca sofri. Estudantes, trabalhadores, empresários e burocratas — aos meus 18 anos, reservo este final para me imaginar despontando em androginia satânica frente aos seus corpos utilitários. Sortes suas que o desejo cruel que advém da repressão do corpo se acaba nesta escrita identitária, tal como a matéria se autodetermina dentro de seu espaço, dentro do pensamento absorto, irrelevante à compulsão se fosse destituída de crença. Mas que sou um romântico com histórico criminal, dentre o nojo e a posse, o carinho e o corte na minha pele, que falha com o progresso humano por eu ser inferior, não ser devoto do fantasma do Estado, das leis, do gênero, eis aqui o meu narciso que chamo di degenerativismo; pois já fui, afirmo com desprezo, petista, conselhista, stalinista, maoísta, bordiguista, autonomista, autogestionário — embora tenha, ainda, apreço pelo egoísmo stirneano, o anarquismo insurrecionário, o post-punk, o anarco-nihilismo e os luciferanos, eu sou apenas a mágica Anarquia.
+</p>
+
+<p>
+<br />
+</p>
+<div class="verse">
+&#160;amorte
+<br /><br />
+Amar: corte de navalha,<br />
+escorrendo pela carne,<br />
+desce fundo, rasgando o peito,<br />
+deleitando-nos com o orgasmo<br />
+da não-existência,<br />
+salgando para que não apodreça,<br />
+e que a gente aceita, porque não tem outro jeito.
+<br /><br />
+amar, mas amar até as veias,<br />
+um amor-caveira,<br />
+que só compete aos egoístas.
+<br /><br />
+amar, amar… Será que entendi?<br />
+Talvez aprendi na maré-cheia,<br />
+na larica gnóstica das freiras,<br />
+na mão que pega sem pedir,<br />
+no sorriso que se abre pra cuspir.<br />
+E se nunca amei?<br />
+E se esse peso na vida<br />
+for só cansaço?
+<br /><br />
+amar é coisa de escravo:<br />
+te ver ser arrastada para o porão,<br />
+sem [im]pedir<br />
+para que me levem.
+<br /><br />
+é o metal roçando a costela;<br />
+a dor da vida que se parte,<br />
+mas quem sangra sou eu!<br />
+Tuas mãos no cabo<br />
+confortam as minhas.
+<br /><br />
+— tu vem?
+<br /><br />
+é te olhar<br />
+e não ver nada<br />
+além do meu riso<br />
+se amamentado.
+<br /><br />
+— sou tu, meu bem.<br />
+quebra meu crânio com um porrete,<br />
+liberte os pensamentos de lá de dentro,<br />
+e veja o amor na única forma de pureza existente: a mental.
+<br /><br />
+Mas fura teus olhos primeiro.<br />
+Perca a cabeça,<br />
+para que veja algo além de si.<br />
+— errado! Tu sou eu. Me conte: o que é amar?
+<br /><br />
+é o murmúrio da vila,<br />
+a voz do vizinho no muro,<br />
+O povo todo reunido pra apontar:<br />
+amar foi buscar foder<br />
+chorando no caminho.
+<br /><br />
+(e o corpo da cama não queria só foder)
+<br /><br />
+24 de Novembro, 2024
+</div>
+
+ </div>
+  <hr />
+  
+  <div id="impressum">
+
+    
+
+    
+    
+    <div class="amw-impressum amw-text-notes" id="notes">
+    — Enviado para fins de arquivamento como literatura anárquica experimental
+    </div>
+    
+
+    
+
+    
+
+    
+
+    
+
+
+  </div>
+  
+</div>
+</body>
+</html>
+
+

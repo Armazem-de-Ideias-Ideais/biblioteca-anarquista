@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="pt" lang="pt" dir="ltr">
+<head>
+  <meta http-equiv="Content-type" content="application/xhtml+xml; charset=UTF-8" />
+  <title>Guerra de Classes</title>
+  <style type="text/css">
+ <!--/*--><![CDATA[/*><!--*/
+
+
+
+
+html,body {
+	margin:0;
+	padding:0;
+	border: none;
+ 	background: transparent;
+	font-family: "CMU Serif", serif;
+    word-wrap: break-word;
+}
+
+div#thework {
+    margin-top: 3em;
+}
+
+div#thework > p {
+   margin: 0;
+   text-indent: 1em;
+   text-align: justify;
+}
+
+p.tableofcontentline {
+   margin: 0;
+}
+
+blockquote > p, li > p {
+   margin-top: 0.5em;
+   text-indent: 0em;
+   text-align: justify;
+}
+
+a {
+   color:#000000;
+   text-decoration: underline;
+}
+
+.table-of-contents a {
+   text-decoration: none;
+}
+
+
+
+
+div#page {
+   margin:20px;
+   padding:20px;
+}
+
+
+.muse-sc {
+   font-variant: small-caps;
+}
+
+.muse-sf {
+   font-family: "CMU Sans Serif",Helvetica,Arial, sans-serif;
+}
+
+pre, code {
+    font-family: "CMU Typewriter Text",Consolas, courier, monospace;
+}
+
+pre {
+    overflow: auto;
+}
+
+/* invisibles */
+span.hiddenindex, span.commentmarker, .comment, span.tocprefix, #hitme {
+    display: none
+}
+
+h1 {
+    font-size: 200%;
+    margin: .67em 0;
+    clear: both;
+}
+h2 {
+    font-size: 180%;
+    margin: .75em 0;
+    clear: both;
+}
+h3 {
+    font-size: 150%;
+    margin: .83em 0;
+    clear: both;
+}
+h4 {
+    font-size: 130%;
+    margin: 1.12em 0;
+    clear: both;
+}
+h5 {
+    font-size: 115%;
+    margin: 1.5em 0;
+    clear: both;
+}
+h6 {
+    font-size: 100%;
+    margin: 0;
+    clear: both;
+}
+
+
+
+
+
+sup, sub {
+    font-size: 80%;
+    line-height: 0;
+}
+
+/* invisibles */
+span.hiddenindex, span.commentmarker, .comment, span.tocprefix, #hitme {
+    display: none
+}
+
+.comment {
+    background: rgb(255,255,158);
+}
+
+.verse {
+    margin: 24px 48px;
+    overflow: auto;
+}
+
+table, th, td {
+    border: solid 1px black;
+    border-collapse: collapse;
+}
+
+td, th {
+    padding: 2px 5px;
+}
+
+table {
+    margin: 24px auto;
+}
+
+td, th { vertical-align: top; }
+
+caption {
+    caption-side:bottom;
+}
+
+table.markdown-style-table,
+table.markdown-style-table th,
+table.markdown-style-table td {
+    border: none;
+}
+
+table.markdown-style-table > thead > tr > th,
+table.markdown-style-table > thead > tr > td {
+    border-bottom: solid 1px black;
+}
+
+table.markdown-style-table > tfoot > tr > th,
+table.markdown-style-table > tfoot > tr > td {
+    border-top: solid 1px black;
+}
+
+table.markdown-style-table > thead > tr > td {
+    border-bottom: solid 1px black;
+}
+
+hr {
+    margin: 24px 0;
+    color: #000;
+    height: 1px;
+    background-color: #000;
+}
+
+img.embedimg {
+    max-width:90%;
+}
+div.image, div.float_image_f {
+    margin: 1em;
+    text-align: center;
+    padding: 3px;
+    background-color: white;
+}
+
+div.float_image_r {
+    float: right;
+    text-align: center;
+    margin: 1em 0 1em 1em;
+}
+
+div.float_image_l {
+    float: left;
+    text-align: center;
+    margin: 1em 1em 1em 0;
+}
+
+div.float_image_f {
+    margin-top: 3em;
+    margin-bottom: 3em;
+    clear: both;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.biblio p, .play p {
+  margin-left: 1em;
+  text-indent: -1em;
+}
+
+div.biblio, div.play {
+  padding: 24px 0;
+}
+
+div.caption {
+    padding-top: 1em;
+    text-align: center;
+}
+
+div.center {
+    text-align: center;
+    margin: 1em 0 1em 0;
+}
+
+div.right {
+    text-align: right;
+    margin: 1em 0 1em 0;
+}
+
+div.right > p {
+    margin: 0;
+}
+
+div.center > p {
+    margin: 0;
+}
+
+.toclevel1 {
+	font-weight: bold;
+	font-size:110%;
+}	
+
+.toclevel2 {
+	font-weight: bold;
+	font-size: 100%;
+    padding-left: 1em;
+}
+
+.toclevel3 {
+	font-weight: normal;
+	font-size: 90%;
+    padding-left: 2em;
+}
+
+.toclevel4 {
+	font-weight: normal;
+	font-size: 80%;
+    padding-left: 3em;
+}
+
+/* definition lists */
+
+dt {
+	font-weight: bold;
+}
+dd {
+    margin: 0;
+    padding-left: 2em;
+}
+
+/* footnotes */
+
+a.footnote, a.footnotebody {
+    font-size: 80%;
+    line-height: 0;
+    vertical-align: super;
+    text-decoration: none;
+}
+
+* + p.fnline, * + p.secondary-fnline {
+    border-top: 1px solid black;
+    padding-top: 0.5em;
+}
+
+p.fnline + p.fnline,  p.secondary-fnline + p.secondary-fnline {
+    border-top: none;
+    padding-top: 0;
+}
+
+p.fnline, p.secondary-fnline {
+    font-size: 80%;
+}
+
+/* end footnotes */
+
+div.amw-impressum {
+    margin-top: 1em;
+}
+
+div.amw-impressum-container {
+    margin-top: 10em;
+}
+
+
+@media only screen {
+  body {
+    margin: 40px auto;
+    max-width: 720px;
+    line-height: 1.6;
+    font-size: 18px;
+    color: rgb(0, 0, 0);
+    padding: 0 20px;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    line-height: 1.2;
+  }
+}
+  /*]]>*/-->
+    </style>
+</head>
+<body>
+ <div id="page">
+  
+  
+  <h2 class="amw-text-author">Mikhail Bakunin</h2>
+  
+  <h1 class="amw-text-title">Guerra de Classes</h1>
+  
+  
+  <h3 class="amw-text-date">1870</h3>
+  
+  
+  
+ <div id="thework">
+
+<p>
+Exceto, Proudhon e M. Louis Blanc, quase todos os historiadores da revolução de 1848 e do golpe de Estado de dezembro de 1851, bem como os maiores escritores do radicalismo burguês, os Victor Hugos, os Quinots, etc. comentaram extensivamente sobre o crime e os criminosos de Dezembro; mas nunca tiveram a dignidade de abordar o crime e os criminosos de Junho. E, no entanto, é tão evidente que Dezembro não foi senão a consequência fatal de Junho e a sua repetição em grande escala.
+</p>
+
+<p>
+Por que esse silêncio sobre Junho? Será porque os criminosos de Junho são republicanos burgueses dos quais os escritores acima mencionados têm sido, moralmente, mais ou menos cúmplices? Cúmplices dos seus princípios e, portanto, cúmplices indiretos dos seus atos. Esta razão é provável, mas há ainda outra que precisamos incluir. O crime de Junho atingiu apenas os trabalhadores, socialistas revolucionários, consequentemente estranhos à classe e inimigos naturais do princípio que todos estes honrados escritores representam. O crime de Dezembro atacou e deportou milhares de republicanos burgueses, os irmãos sociais desses honrados escritores e dos seus correligionários políticos. Além disso, eles próprios foram vítimas. Daí a sua extrema sensibilidade para com os crimes de Dezembro e a sua indiferença para com os de Junho.
+</p>
+
+<p>
+Uma regra geral: um burguês, por mais vermelho ou republicano que seja, será muito mais profundamente afetado, despertado e ferido por um uma desgraça acontecida com outro burguês mesmo que este burguês seja um imperialista rábico, do que pelo infortúnio de um trabalhador, de um homem do povo. Há sem dúvida uma grande injustiça nesta diferença, mas a injustiça não é premeditada, é instintiva. Surge das condições e hábitos de vida que exercem uma influência muito maior sobre os homens do que as suas ideias e convicções políticas. Condições e hábitos, sua maneira especial de existir, de se desenvolver, pensar e agir; todas as suas relações sociais são tão múltiplas e variadas, e ainda assim convergem regularmente para o mesmo objetivo; toda esta diversidade de interesses que expressam a ambição social comum e constituem a vida do mundo burguês, estabelecem entre aqueles que pertencem a este mundo uma solidariedade infinitamente mais real, mais profunda e inquestionavelmente mais sincera do que qualquer outra que possa surgir entre uma parte da burguesia e ils trabalhadores. Nenhuma diferença de opiniões políticas é suficiente para superar a comunidade burguesa de interesses. Nenhum aparente acordo de opiniões políticas é suficiente para superar o antagonismo de interesses que divide a burguesia dils trabalhadores. A comunidade das convicções e das ideias é e deve sempre ser subsidiária de uma comunidade de interesses e preconceitos de classe.
+</p>
+
+<p>
+A vida domina o pensamento e determina a vontade. Esta é uma verdade que nunca deve ser perdida de vista quando queremos compreender algo sobre fenómenos sociais e políticos. Se quisermos estabelecer uma comunidade sincera e completa de pensamento e vontade entre os homens, devemos fundá-la em condições de vida semelhantes ou numa comunidade de interesses. E como existe, pelas próprias condições das suas respectivas existências, um abismo entre a palavra burguesa e o mundo dils trabalhadores - sendo um o mundo explorador, o outro o mundo dils vitimizades e explorades, concluo que se um o homem nascido e criado no ambiente burguês deseja tornar-se sincera e sem reservas amigo e irmão dils trabalhadores, deve renunciar a todas as condições da sua existência passada e superar todos os seus hábitos burgueses. Deve romper as suas relações de sentimento com o mundo burguês, sua vaidade e ambição. Ele deve virar-lhe as costas e tornar-se seu inimigo; proclamar uma guerra irreconciliável; e se lançou de todo coração no mundo e na causa dil trabalhador.
+</p>
+
+<p>
+Se a sua paixão pela justiça é fraca demais para inspirá-lo a tal resolução e audácia, que não se engane a si mesmo e que não engane ils trabalhadores. Ele nunca poderá se tornar seu amigo e em cada crise deverá provar ser seu inimigo. Seus pensamentos abstratos, seus sonhos de justiça o influenciarão facilmente nas horas de calma reflexão, quando nada se agita no mundo explorado. Mas deixe chegar o momento da Luta, quando a trégua armada dá lugar ao conflito irreconciliável, os seus interesses o obrigarão a servir no campo dos exploradores. Isso já aconteceu com nossos antigos amigos no passado. Acontecerá novamente com muitos bons republicanos e socialistas que não perderam o seu apego ao mundo burguês.
+</p>
+
+ </div>
+  <hr />
+  
+  <div id="impressum">
+
+    
+
+    
+    <div class="amw-impressum amw-text-source" id="source">
+    Adquirido em 20/07/2024 de <a class="text-amuse-link" href="https://www.marxists.org/reference/archive/bakunin/works/1866/national-catechism.htm">www.marxists.org</a>
+    </div>
+    
+    
+    <div class="amw-impressum amw-text-notes" id="notes">
+    Tradução: Coletivo Editorial Letra A.
+    </div>
+    
+
+    
+
+    
+
+    
+
+    
+
+
+  </div>
+  
+</div>
+</body>
+</html>
+
+

@@ -1,0 +1,427 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="pt" lang="pt" dir="ltr">
+<head>
+  <meta http-equiv="Content-type" content="application/xhtml+xml; charset=UTF-8" />
+  <title>O conceito de Associação em Proudhon</title>
+  <style type="text/css">
+ <!--/*--><![CDATA[/*><!--*/
+
+
+
+
+html,body {
+	margin:0;
+	padding:0;
+	border: none;
+ 	background: transparent;
+	font-family: "CMU Serif", serif;
+    word-wrap: break-word;
+}
+
+div#thework {
+    margin-top: 3em;
+}
+
+div#thework > p {
+   margin: 0;
+   text-indent: 1em;
+   text-align: justify;
+}
+
+p.tableofcontentline {
+   margin: 0;
+}
+
+blockquote > p, li > p {
+   margin-top: 0.5em;
+   text-indent: 0em;
+   text-align: justify;
+}
+
+a {
+   color:#000000;
+   text-decoration: underline;
+}
+
+.table-of-contents a {
+   text-decoration: none;
+}
+
+
+
+
+div#page {
+   margin:20px;
+   padding:20px;
+}
+
+
+.muse-sc {
+   font-variant: small-caps;
+}
+
+.muse-sf {
+   font-family: "CMU Sans Serif",Helvetica,Arial, sans-serif;
+}
+
+pre, code {
+    font-family: "CMU Typewriter Text",Consolas, courier, monospace;
+}
+
+pre {
+    overflow: auto;
+}
+
+/* invisibles */
+span.hiddenindex, span.commentmarker, .comment, span.tocprefix, #hitme {
+    display: none
+}
+
+h1 {
+    font-size: 200%;
+    margin: .67em 0;
+    clear: both;
+}
+h2 {
+    font-size: 180%;
+    margin: .75em 0;
+    clear: both;
+}
+h3 {
+    font-size: 150%;
+    margin: .83em 0;
+    clear: both;
+}
+h4 {
+    font-size: 130%;
+    margin: 1.12em 0;
+    clear: both;
+}
+h5 {
+    font-size: 115%;
+    margin: 1.5em 0;
+    clear: both;
+}
+h6 {
+    font-size: 100%;
+    margin: 0;
+    clear: both;
+}
+
+
+
+
+
+sup, sub {
+    font-size: 80%;
+    line-height: 0;
+}
+
+/* invisibles */
+span.hiddenindex, span.commentmarker, .comment, span.tocprefix, #hitme {
+    display: none
+}
+
+.comment {
+    background: rgb(255,255,158);
+}
+
+.verse {
+    margin: 24px 48px;
+    overflow: auto;
+}
+
+table, th, td {
+    border: solid 1px black;
+    border-collapse: collapse;
+}
+
+td, th {
+    padding: 2px 5px;
+}
+
+table {
+    margin: 24px auto;
+}
+
+td, th { vertical-align: top; }
+
+caption {
+    caption-side:bottom;
+}
+
+table.markdown-style-table,
+table.markdown-style-table th,
+table.markdown-style-table td {
+    border: none;
+}
+
+table.markdown-style-table > thead > tr > th,
+table.markdown-style-table > thead > tr > td {
+    border-bottom: solid 1px black;
+}
+
+table.markdown-style-table > tfoot > tr > th,
+table.markdown-style-table > tfoot > tr > td {
+    border-top: solid 1px black;
+}
+
+table.markdown-style-table > thead > tr > td {
+    border-bottom: solid 1px black;
+}
+
+hr {
+    margin: 24px 0;
+    color: #000;
+    height: 1px;
+    background-color: #000;
+}
+
+img.embedimg {
+    max-width:90%;
+}
+div.image, div.float_image_f {
+    margin: 1em;
+    text-align: center;
+    padding: 3px;
+    background-color: white;
+}
+
+div.float_image_r {
+    float: right;
+    text-align: center;
+    margin: 1em 0 1em 1em;
+}
+
+div.float_image_l {
+    float: left;
+    text-align: center;
+    margin: 1em 1em 1em 0;
+}
+
+div.float_image_f {
+    margin-top: 3em;
+    margin-bottom: 3em;
+    clear: both;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.biblio p, .play p {
+  margin-left: 1em;
+  text-indent: -1em;
+}
+
+div.biblio, div.play {
+  padding: 24px 0;
+}
+
+div.caption {
+    padding-top: 1em;
+    text-align: center;
+}
+
+div.center {
+    text-align: center;
+    margin: 1em 0 1em 0;
+}
+
+div.right {
+    text-align: right;
+    margin: 1em 0 1em 0;
+}
+
+div.right > p {
+    margin: 0;
+}
+
+div.center > p {
+    margin: 0;
+}
+
+.toclevel1 {
+	font-weight: bold;
+	font-size:110%;
+}	
+
+.toclevel2 {
+	font-weight: bold;
+	font-size: 100%;
+    padding-left: 1em;
+}
+
+.toclevel3 {
+	font-weight: normal;
+	font-size: 90%;
+    padding-left: 2em;
+}
+
+.toclevel4 {
+	font-weight: normal;
+	font-size: 80%;
+    padding-left: 3em;
+}
+
+/* definition lists */
+
+dt {
+	font-weight: bold;
+}
+dd {
+    margin: 0;
+    padding-left: 2em;
+}
+
+/* footnotes */
+
+a.footnote, a.footnotebody {
+    font-size: 80%;
+    line-height: 0;
+    vertical-align: super;
+    text-decoration: none;
+}
+
+* + p.fnline, * + p.secondary-fnline {
+    border-top: 1px solid black;
+    padding-top: 0.5em;
+}
+
+p.fnline + p.fnline,  p.secondary-fnline + p.secondary-fnline {
+    border-top: none;
+    padding-top: 0;
+}
+
+p.fnline, p.secondary-fnline {
+    font-size: 80%;
+}
+
+/* end footnotes */
+
+div.amw-impressum {
+    margin-top: 1em;
+}
+
+div.amw-impressum-container {
+    margin-top: 10em;
+}
+
+
+@media only screen {
+  body {
+    margin: 40px auto;
+    max-width: 720px;
+    line-height: 1.6;
+    font-size: 18px;
+    color: rgb(0, 0, 0);
+    padding: 0 20px;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    line-height: 1.2;
+  }
+}
+  /*]]>*/-->
+    </style>
+</head>
+<body>
+ <div id="page">
+  
+  
+  <h2 class="amw-text-author">Laurent Gardin</h2>
+  
+  <h1 class="amw-text-title">O conceito de Associação em Proudhon</h1>
+  
+  
+  <h3 class="amw-text-date">2011</h3>
+  
+  
+  
+ <div id="thework">
+
+<p>
+Desde muito cedo, Proudhon pretendia construir uma &quot;teoria da associação&quot; (Carnets, II, [87], 169). No entanto, em 1851, ele se distanciou dos socialistas associacionistas e questionou a ideia de &quot;associação&quot;, sem atacar as associações em si (Idée gén., 158). Em seus Carnets, há inúmeras referências à associação, especialmente à associação progressiva, à sociedade progressiva ou à mutualidade. Ela é progressiva porque deve conquistar o mundo inteiro, inclusive os governos, começando com a livre associação. Trata-se de reunir produtores e consumidores para cobrir todas as suas necessidades de acordo com os princípios de reciprocidade e justiça.
+</p>
+
+<p>
+A concepção proudhoniana de associação, cujas bases foram lançadas na Premier Mémoire (239-240) de 1840, foi amplamente desenvolvida no final de sua vida, com sua teoria do mutualismo em De la capacité politique des classes ouvrières. Aqui, é necessário entender sua abordagem crítica ao socialismo associacionista e seu posicionamento em relação às conquistas práticas. Para uma perspectiva histórica do associativismo dos trabalhadores, podemos nos referir ao trabalho de Jacques Bouché-Mulet (Le mouvement coopératif et mutuelliste sous le Second Empire, Les travaux de l&#x27;Atelier Proudhon, n°13, Paris: Atelier Proudhon &amp; EHESS, 1993) e ao trabalho de Cyrille Ferraton (Associations et coopératives, Une autre histoire économique, Ramonville Saint-Agne, Éditions Érès, 2007).
+</p>
+
+<p>
+No terceiro estudo intitulado &quot;Du principe d’association&quot; (Sobre o princípio da associação) [1] de l’Idée générale de la Révolution au XIXe siècle (Ideia Geral da Revolução no Século XIX), a institucionalização da associação como um sistema parece dogmática. Colocando reformadores tão diversos quanto Cabet, Fourier, Leroux e Louis Blanc no mesmo nível, ele questionou a produção de &quot;algo fixo, completo, absoluto, imutável&quot;, com o socialismo interpretado dessa forma tornando-se uma religião (Idée gén., 159). Em segundo plano, ele vê exploração e despotismo e ataca um dos princípios socialistas de Louis Blanc sobre a distribuição da riqueza, que seria a fórmula para a associação: &quot;De cada um de acordo com sua capacidade; a cada um de acordo com suas necessidades&quot; (Idée gén., 173).
+</p>
+
+<p>
+Agora, depois de ter zombado da capacidade revolucionária de Louis Blanc, Proudhon pergunta mais seriamente quem está em posição de avaliar essas capacidades e necessidades. A resposta não é fornecida pelo princípio da associação. É uma autoridade superior que teria de decidir, pois haveria novamente uma oferta e uma demanda. Qual seria, assim, a diferença com o trabalho assalariado? Proudhon diverge dos reformadores de sua época que propunham a fraternidade como o elemento fundador das associações. A associação fundada por si mesma, tendo em vista a lei da &quot;devoção&quot; que ele viu em Louis Blanc e Cabet, e fora de qualquer consideração econômica, é &quot;um ato de pura religião, um vínculo sobrenatural, sem valor positivo, um mito&quot; (Idée gén., 166).
+</p>
+
+<p>
+Ao contrário de Fourier e Pierre Leroux, ele não via a associação como geradora de trabalho atraente devido à afinidade entre os trabalhadores. Se o caráter fundamental da associação é de fato a solidariedade, são as razões objetivas (explorar um setor, obter o capital necessário, nivelar e distribuir as chances de perda...) que levam os trabalhadores a se associarem. O homem não tem uma propensão natural para se associar, ele o faz apenas &quot;apesar de si mesmo e porque não pode fazer de outra forma&quot; (Idée gén., 162). A fraternidade não pode ser colocada no mesmo nível que &quot;a divisão do trabalho, a força coletiva, a competição, a troca, o crédito, a propriedade e a liberdade&quot;, que são as &quot;forças econômicas analisadas por Adam Smith&quot;. Nesse sentido, ele diferencia entre associação e força coletiva (Idée gén., 166-167).
+</p>
+
+<p>
+Com essa crítica à transformação da associação em um sistema, é a fraternidade e o risco comunitário que Proudhon aponta na utopia da associação. Além da filantropia ou da esmola, são as sementes do triunfo da comunidade, do comunismo e da autoridade que o preocupam. &quot;O sistema de Luxemburgo, o mesmo em essência que o de Cabet, Owen, os moravianos, Campanella, Morus, Platão, os primeiros cristãos, etc., um sistema comunista, governamental, ditatorial, autoritário, doutrinário, pressupõe que o indivíduo é essencialmente subordinado ao coletivo&quot; (Capacité, 112-113).
+</p>
+
+<p>
+Embora criticasse os socialistas associacionistas, que ele descreveu como utópicos, Proudhon baseou sua teoria mutualista em análises práticas de associacionistas e trabalhadores. Em seu &quot;Toast à la Révolution du 17 octobre 1848&quot; (Brinde à Revolução de 17 de outubro de 1848), ele proclamou: &quot;Revolução de 1848, como você se chama? - Eu me chamo o direito ao trabalho. - Qual é a sua bandeira? - Associação&quot; (Confessions, 401-402).
+</p>
+
+<p>
+Entretanto, dois terços dos 36 milhões de habitantes que pertencem ao campesinato não estão prontos para se associar e nunca estarão. Do terço restante, metade são fabricantes, artesãos, empregados e funcionários públicos, para os quais a questão da associação é, conforme o caso &quot;sem objeto, sem lucro, sem atração&quot; (Idée gén., 175). Isso deixa apenas seis milhões de pessoas, a classe assalariada, que podem estar preparadas para se associar, mas precisam ter motivos para isso. Quando Proudhon detalha as áreas em que a associação poderia se desenvolver, notamos que é no empreendimento que &quot;requer a intervenção combinada de várias indústrias, profissões e especialidades diferentes&quot; (Idée gén., 279) que ele apoia a ideia de associação.
+</p>
+
+<p>
+Essa foi a posição que ele assumiu em apoio à candidatura de Raspail (1848), quando exigiu que as minas, os canais e as ferrovias não fossem administrados pelo Estado, já que &quot;isso ainda é monarquia, ainda é trabalho assalariado&quot; (Mélanges, I, 189), mas por associações de trabalhadores organizadas democraticamente, trabalhando, no entanto, sob as condições estabelecidas pelo Estado e sob sua supervisão. Se esse tipo de organização, &quot;o primeiro núcleo dessa vasta federação de empresas e sociedades unidas pelo vínculo comum da República democrática e social&quot;, deve ser proposto como um modelo para a agricultura, a indústria e o comércio, ele não deve ser imposto.
+</p>
+
+<p>
+Após o período de proliferação de associações durante a Revolução de 1848, ele elaborou uma avaliação crítica desses experimentos. Ele observou que, embora houvesse várias centenas de associações de trabalhadores em Paris em 1850 e 1851, restavam apenas cerca de vinte em 1857 (Manuel du spéculateur à la Bourse, Garnier, 1857, p.474). Para ele, esse fracasso pode ser explicado principalmente pelo pensamento ingênuo e ilusório que os fundou. Não bastava dispensar os patrões e ficar com o lucro que eles monopolizavam, pois isso representava, de acordo com seus cálculos, apenas um aumento de 10% nos salários em uma grande fábrica. Em seguida, ele culpa &quot;o fruto da inexperiência e do preconceito, a influência de ideias de centralização, comunidade, hierarquia, supremacia e acordo político [que] logo deram origem à divisão e ao desânimo&quot; (ibid., 473).
+</p>
+
+<p>
+Além da necessidade de contar com homens treinados para viver sem exploradores, essas observações reforçaram sua ideia do desenvolvimento generalizado do crédito e da troca. Para ele, o sistema mutualista ou o Manifesto dos Sessenta repousa em outras bases que não a de Luxemburgo (que ele julgava exageradamente baseada principalmente na autoridade): &quot;Liberdade e Justiça, que nos lançam muito além da ideia de autoridade, direito coletivo ou divino [...]. Um sistema de equilíbrio entre forças livres, no qual a cada um são assegurados os mesmos direitos sob a condição de cumprir os mesmos deveres, de obter as mesmas vantagens em troca dos mesmos serviços, um sistema que é, portanto, essencialmente igualitário e liberal e que exclui toda aceitação de fortuna, posição e classe&quot; (Capacité, 120-124).
+</p>
+
+<p>
+Ele baseou seu mutualismo na reciprocidade, um princípio &quot;brilhantemente estabelecido por nós em 1848, em meio à efervescência revolucionária, em uma brochura de 50-60 páginas intitulada De l&#x27;Organisation du crédit et de la circulation&quot; (Librairie Lacroix, 1858, p.150). Esse panfleto trata da apresentação da criação do Banco do Povo, fundado por Proudhon em janeiro de 1849. A iniciativa do Banco do Povo faz parte de um movimento mais amplo que Proudhon define em termos da forma como as trocas são realizadas, e não em termos de associação. Com base em realizações concretas, como açougues e mercearias, e em um exemplo bem nomeado de uma sociedade de alfaiates chamada La réciprocité, são as relações estabelecidas entre produtores e consumidores que parecem centrais. Os consumidores se comprometiam a comprar produtos com essa sociedade, que lhes dava cupons. Assim, os trabalhadores podiam prescindir do capital necessário para sua produção e se comprometiam a entregá-la a preço de custo.
+</p>
+
+<p>
+Para Proudhon, isso não é uma associação, mas &quot;uma obrigação, essencialmente comutativa e bilateral, por parte do produtor em relação ao consumidor&quot;, um exemplo de &quot;obrigação mútua&quot;, um exemplo da aplicação da lei da reciprocidade. Sua generalização levaria à criação de uma associação universal que não seria mais uma associação porque respeitaria a liberdade de seus membros: &quot;os costumes comerciais seriam alterados, só isso; a reciprocidade se tornaria uma lei, e todos seriam livres, nem mais nem menos do que antes&quot; (Idée gén., 171-172).
+</p>
+
+ </div>
+  <hr />
+  
+  <div id="impressum">
+
+    
+
+    
+    <div class="amw-impressum amw-text-source" id="source">
+    https://antinomicas.blogspot.com/2023/05/a-nocao-de-associacao-em-proudhon.html
+    </div>
+    
+    
+    <div class="amw-impressum amw-text-notes" id="notes">
+    Esta é uma tradução do verbete Association, escrito por Laurent Gardin, contido no Dictionnaire Proudhon, organizado por Chantal Gaillard e Georges Navet, publicado pela editora Aden, de Bruxelas, Bélgica, em 2011. A tradução foi realizada a partir do texto disponível online no site da Société P.-J. Proudhon. Gardin oferece uma visão ao mesmo tempo panorâmica, isto é, ao longo da obra do autor, e detalhada, contemplando a crítica e a defesa da noção de associação no pensamento de Proudhon. O referido dicionário funciona como uma introdução aos conceitos e temáticas trabalhados por Proudhon ao longo de sua extensa obra, sendo indicado para quem está se iniciando no estudo do pensamento do autor. <em>Raphael Cruz</em>. Referência original: GARDIN, Laurent. Association. In: GAILARD, Chantalet; NAVET, Georges (dir.). Dictionnaire Proudhon. Bruxelles: Aden, 2011. Disponível em: http://www.proudhon.net/wp-content/uploads/2018/11/Association.pdf. Acesso em 04 mai. 2023.
+    </div>
+    
+
+    
+
+    
+
+    
+
+    
+
+
+  </div>
+  
+</div>
+</body>
+</html>
+
+

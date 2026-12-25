@@ -1,0 +1,439 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="pt" lang="pt" dir="ltr">
+<head>
+  <meta http-equiv="Content-type" content="application/xhtml+xml; charset=UTF-8" />
+  <title>Vermelho e Preto: uma Explicação</title>
+  <style type="text/css">
+ <!--/*--><![CDATA[/*><!--*/
+
+
+
+
+html,body {
+	margin:0;
+	padding:0;
+	border: none;
+ 	background: transparent;
+	font-family: "CMU Serif", serif;
+    word-wrap: break-word;
+}
+
+div#thework {
+    margin-top: 3em;
+}
+
+div#thework > p {
+   margin: 0;
+   text-indent: 1em;
+   text-align: justify;
+}
+
+p.tableofcontentline {
+   margin: 0;
+}
+
+blockquote > p, li > p {
+   margin-top: 0.5em;
+   text-indent: 0em;
+   text-align: justify;
+}
+
+a {
+   color:#000000;
+   text-decoration: underline;
+}
+
+.table-of-contents a {
+   text-decoration: none;
+}
+
+
+
+
+div#page {
+   margin:20px;
+   padding:20px;
+}
+
+
+.muse-sc {
+   font-variant: small-caps;
+}
+
+.muse-sf {
+   font-family: "CMU Sans Serif",Helvetica,Arial, sans-serif;
+}
+
+pre, code {
+    font-family: "CMU Typewriter Text",Consolas, courier, monospace;
+}
+
+pre {
+    overflow: auto;
+}
+
+/* invisibles */
+span.hiddenindex, span.commentmarker, .comment, span.tocprefix, #hitme {
+    display: none
+}
+
+h1 {
+    font-size: 200%;
+    margin: .67em 0;
+    clear: both;
+}
+h2 {
+    font-size: 180%;
+    margin: .75em 0;
+    clear: both;
+}
+h3 {
+    font-size: 150%;
+    margin: .83em 0;
+    clear: both;
+}
+h4 {
+    font-size: 130%;
+    margin: 1.12em 0;
+    clear: both;
+}
+h5 {
+    font-size: 115%;
+    margin: 1.5em 0;
+    clear: both;
+}
+h6 {
+    font-size: 100%;
+    margin: 0;
+    clear: both;
+}
+
+
+
+
+
+sup, sub {
+    font-size: 80%;
+    line-height: 0;
+}
+
+/* invisibles */
+span.hiddenindex, span.commentmarker, .comment, span.tocprefix, #hitme {
+    display: none
+}
+
+.comment {
+    background: rgb(255,255,158);
+}
+
+.verse {
+    margin: 24px 48px;
+    overflow: auto;
+}
+
+table, th, td {
+    border: solid 1px black;
+    border-collapse: collapse;
+}
+
+td, th {
+    padding: 2px 5px;
+}
+
+table {
+    margin: 24px auto;
+}
+
+td, th { vertical-align: top; }
+
+caption {
+    caption-side:bottom;
+}
+
+table.markdown-style-table,
+table.markdown-style-table th,
+table.markdown-style-table td {
+    border: none;
+}
+
+table.markdown-style-table > thead > tr > th,
+table.markdown-style-table > thead > tr > td {
+    border-bottom: solid 1px black;
+}
+
+table.markdown-style-table > tfoot > tr > th,
+table.markdown-style-table > tfoot > tr > td {
+    border-top: solid 1px black;
+}
+
+table.markdown-style-table > thead > tr > td {
+    border-bottom: solid 1px black;
+}
+
+hr {
+    margin: 24px 0;
+    color: #000;
+    height: 1px;
+    background-color: #000;
+}
+
+img.embedimg {
+    max-width:90%;
+}
+div.image, div.float_image_f {
+    margin: 1em;
+    text-align: center;
+    padding: 3px;
+    background-color: white;
+}
+
+div.float_image_r {
+    float: right;
+    text-align: center;
+    margin: 1em 0 1em 1em;
+}
+
+div.float_image_l {
+    float: left;
+    text-align: center;
+    margin: 1em 1em 1em 0;
+}
+
+div.float_image_f {
+    margin-top: 3em;
+    margin-bottom: 3em;
+    clear: both;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.biblio p, .play p {
+  margin-left: 1em;
+  text-indent: -1em;
+}
+
+div.biblio, div.play {
+  padding: 24px 0;
+}
+
+div.caption {
+    padding-top: 1em;
+    text-align: center;
+}
+
+div.center {
+    text-align: center;
+    margin: 1em 0 1em 0;
+}
+
+div.right {
+    text-align: right;
+    margin: 1em 0 1em 0;
+}
+
+div.right > p {
+    margin: 0;
+}
+
+div.center > p {
+    margin: 0;
+}
+
+.toclevel1 {
+	font-weight: bold;
+	font-size:110%;
+}	
+
+.toclevel2 {
+	font-weight: bold;
+	font-size: 100%;
+    padding-left: 1em;
+}
+
+.toclevel3 {
+	font-weight: normal;
+	font-size: 90%;
+    padding-left: 2em;
+}
+
+.toclevel4 {
+	font-weight: normal;
+	font-size: 80%;
+    padding-left: 3em;
+}
+
+/* definition lists */
+
+dt {
+	font-weight: bold;
+}
+dd {
+    margin: 0;
+    padding-left: 2em;
+}
+
+/* footnotes */
+
+a.footnote, a.footnotebody {
+    font-size: 80%;
+    line-height: 0;
+    vertical-align: super;
+    text-decoration: none;
+}
+
+* + p.fnline, * + p.secondary-fnline {
+    border-top: 1px solid black;
+    padding-top: 0.5em;
+}
+
+p.fnline + p.fnline,  p.secondary-fnline + p.secondary-fnline {
+    border-top: none;
+    padding-top: 0;
+}
+
+p.fnline, p.secondary-fnline {
+    font-size: 80%;
+}
+
+/* end footnotes */
+
+div.amw-impressum {
+    margin-top: 1em;
+}
+
+div.amw-impressum-container {
+    margin-top: 10em;
+}
+
+
+@media only screen {
+  body {
+    margin: 40px auto;
+    max-width: 720px;
+    line-height: 1.6;
+    font-size: 18px;
+    color: rgb(0, 0, 0);
+    padding: 0 20px;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    line-height: 1.2;
+  }
+}
+  /*]]>*/-->
+    </style>
+</head>
+<body>
+ <div id="page">
+  
+  
+  <h2 class="amw-text-author">Shona Pollock</h2>
+  
+  <h1 class="amw-text-title">Vermelho e Preto: uma Explicação</h1>
+  
+  
+  <h3 class="amw-text-date">21 de Abril de 2024</h3>
+  
+  
+  
+ <div id="thework">
+
+<p>
+O anarco-sindicalismo é mais uma ação do que uma filosofia. Transmitido por pensadores como Rudolf Rocker, ele continua a confundir e entusiasmar a esquerda tradicional. No entanto, com sua ênfase no trabalho em equipe e sua crença fundamental em subverter o poder, sua hora é agora!
+</p>
+
+<p>
+O anarco-sindicalismo pode ser definido como unidades de trabalhadores formando sindicatos horizontais e revolucionários que se unem para derrubar o capitalismo.
+</p>
+
+<p>
+O sindicalismo tem uma herança tão forte quanto qualquer ponto de vista marxista. Desenvolvido por grevistas europeus no final do século XIX, trata-se de formar sindicatos e laços fortes, em vez de monólitos partidários. Ainda é suficiente lutar sob a cobertura de sindicatos institucionais ou são necessários novos e melhores sindicatos?
+</p>
+
+<p>
+Se o poder corrompe, a próxima pergunta é: quais são as alternativas para os trabalhadores que se opõem à servidão e à escravidão assalariada? Para isso, é melhor mergulhar na história. Em 1848, a Europa pegou fogo. Uma onda de greves gerais acendeu-se em todo o mundo industrial, levando não apenas à queda da Segunda República da França, mas também à fundação da Associação Internacional dos Trabalhadores (AIT) em 1864, universalmente reconhecida como a Primeira Internacional.
+</p>
+
+<p>
+Em 1866, a AIT tinha até 8 milhões de membros, mas era amplamente dominada por comunistas. Um jovem participante chamado Karl Marx favorecia a solução estatista, ou seja, a criação de estados proletários dominados por uma vanguarda política. Isso se chocou com a seção anarquista da AIT. Eles viam que novos Estados poderiam se tornar autoritários, mesmo quando estabelecidos em nome da classe trabalhadora. No final do século, essas tensões ideológicas causariam uma divisão decisiva entre comunistas e anarquistas.
+</p>
+
+<p>
+A divisão se resumia a uma questão de agência: quais grupos ou indivíduos tinham a agência para instigar insurreições revolucionárias pelos trabalhadores? E a questão do poder estatal.
+</p>
+
+<p>
+“Se você pegasse o revolucionário mais fervoroso, vestisse ele com poder absoluto, em um ano ele seria pior do que o próprio czar.” – Bakunin, Estatismo e Anarquia
+</p>
+
+<p>
+No início dos anos 1900, o anarco-socialismo britânico foi suplantado por federações como a Federação Social-Democrata e o Partido Trabalhista Independente de Keir Hardie, que replicaram a preocupação de Marx com frentes populares e infiltração parlamentar. Essas organizações tornaram-se cada vez mais reformistas e voltaram as costas para a derrubada revolucionária do sistema de classes. No entanto, à medida que o industrialismo se espalhava para o Novo Mundo, as trabalhadoras assumiram a bandeira do anarco-sindicalismo.
+</p>
+
+<p>
+Nos Estados Unidos, México e Argentina, as trabalhadoras de confecções e operárias eram pobres demais para interessar os Barões dos Sindicatos. Então, elas aperfeiçoaram a greve selvagem, abandonando o trabalho com pouca representação além de seus sindicatos auto-organizados. Todo esse radicalismo do Novo Mundo refletia os valores do terreno. Nas novas repúblicas, questões de liberdade e a liberdade de retirar o trabalho importavam mais do que os decretos dos oficiais sindicais.
+</p>
+
+<p>
+Nos EUA, um influxo de judeus radicais, fugindo de pogroms e perseguições, revitalizou os proudhonistas e Alexander Berkman com novas táticas, às vezes violentas, às vezes não violentas. Em seu rastro, um grupo radical de protofeministas cresceu como flores no esterco das ruas de Nova York.
+</p>
+
+<p>
+Emma Goldman é uma dessas feministas e foi redescoberta. Ela ganhou destaque durante a campanha antidraft de 1917 e foi condenada a 2 anos nas prisões dos EUA, culminando em sua deportação de volta à Rússia revolucionária em 1919. Lá, a nacional lituana bateu de frente com os leninistas, não tendo escolha senão partir para a Inglaterra.
+</p>
+
+<p>
+Às vésperas da Guerra Civil Espanhola, ela foi encontrada em Barcelona, onde foi convidada pela Confederación Nacional del Trabajo (CNT) e seus rivais (embora afiliados), a Federación Anarquista Ibérica (FAI). Tipicamente, em 1939, a frente popular dos trabalhadores estava em frangalhos, pois a CNT começou a se aliar contra os anarquistas, juntando-se aos comunistas para capturar o Exército Espanhol. Essas alianças, apoiadas por Stalin, tornaram-se governos de facto na Ibéria devastada pela guerra. Com a Europa em guerra, sua saúde debilitada a fez buscar refúgio no Canadá, onde morreu em 1940.
+</p>
+
+<p>
+Mas as flores do anarquismo democrático foram semeadas no mundo hispânico. Durante a era da contracultura, radicais redescobriram o anarco-sindicalismo e novos agrupamentos surgiram. Os nomes dessas organizações utópicas refletiam os anos dourados. Ainda há muita disputa sobre qual facção dos grupos de Trabalhadores Internacionais se tornou a Internacional. Isso levou a conversas coloquiais sobre a Internacional Vermelha e Negra, mas, em típica moda anarquista, ninguém pode concordar sobre a coalizão preeminente de anarquistas. Ron, um simpatizante anarquista, resume, opinando: &quot;Há anarquismos demais com adjetivos&quot;.
+</p>
+
+<p>
+No entanto, três grupos adotaram estratégias anarquistas no Reino Unido: ecologistas, ativistas trans e feministas interseccionais de quinta geração.
+</p>
+
+<p>
+Escrever sobre seus manifestos seria desviar do assunto. Crass e Chumbawamba espalharam o anarquismo até o Top Ten do Reino Unido na era rave dos anos 80/90. Surgiu um canto &quot;vermelho e verde com preto no meio&quot; que une uma mistura heterogênea de ocupantes, viajantes da nova era e intelectuais. Todos esses grupos rejeitam sindicatos tradicionais e partidos parlamentares.
+</p>
+
+<p>
+O único valor central é que o poder pertence ao povo, e o povo deve ser visto!
+</p>
+
+ </div>
+  <hr />
+  
+  <div id="impressum">
+
+    
+
+    
+    <div class="amw-impressum amw-text-source" id="source">
+    <a class="text-amuse-link text-amuse-is-single-link" href="https://www.freespiritanarchist.com/post/red-black-an-explanation">https://www.freespiritanarchist.com/post/red-black-an-explanation</a>
+    </div>
+    
+    
+    <div class="amw-impressum amw-text-notes" id="notes">
+    Título original: Red &amp; Black an Explanation. Tradução: Contraciv.
+    </div>
+    
+
+    
+
+    
+
+    
+
+    
+
+
+  </div>
+  
+</div>
+</body>
+</html>
+
+

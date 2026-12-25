@@ -1,0 +1,229 @@
+
+<div id="thework" dir="ltr">
+
+<p>
+Para enviar um novo texto, clique no botão &quot;Adicionar novo texto&quot; localizado na barra superior do site.
+</p>
+
+<p>
+Preencha os campos obrigatórios, como título, autor e conteúdo do texto. Certifique-se de que o texto esteja formatado corretamente, seguindo as diretrizes de formatação da biblioteca. A Biblioteca utiliza a marcação Text::Amuse para formatar os textos.
+</p>
+
+<p>
+Após o envio, seu texto passará por uma moderação para garantir a conformidade com as diretrizes da biblioteca. Você será notificado por e-mail sobre a aprovação ou necessidade de ajustes no seu texto.
+</p>
+
+<p>
+Uma vez aprovado, seu texto estará disponível na Biblioteca Anarquista Lusófona para leitura e download em diversos formatos, como PDF, EPUB e HTML.
+</p>
+
+<p>
+Não é possível a inclusão direta de PDF. As inclusões precisam ser em texto.
+</p>
+
+<p>
+Para mais informações sobre o projeto e diretrizes de publicação, visite a seção &quot;Sobre este projeto&quot; no site da biblioteca.
+</p>
+
+<p>
+Dicas de formatação:
+</p>
+
+<p>
+1. Títulos de seção: Use asteriscos no início da linha para indicar o nível do título.
+</p>
+
+<p>
+Exemplo:
+</p>
+
+<pre class="example">
+
+ * Capítulo 1
+
+ ** Seção 1.1
+
+ *** Subseção 1.1.1
+
+</pre>
+
+<p>
+Observação: Certifique-se de adicionar um espaço entre os asteriscos e o título. O título será automaticamente destacado em negrito e aparecerá no sumário em forma de link.
+</p>
+
+<p>
+2. Notas de rodapé:
+</p>
+
+<p>
+Para adicionar uma nota de rodapé, insira o texto da nota entre colchetes no ponto desejado do texto.
+</p>
+
+<p>
+Exemplo:
+</p>
+
+<pre class="example">
+
+Este é um exemplo de texto com uma nota de rodapé[1].
+
+</pre>
+
+<p>
+Nesse exemplo, o conteúdo da nota deve ser adicionado em outra linha, que começa com [x]. Por exemplo:
+</p>
+
+<pre class="example">
+
+[1] Esta é uma nota de rodapé.
+
+</pre>
+
+<p>
+Observação: Certifique-se de adicionar um espaço antes do início do texto da nota de rodapé, como no exemplo. As notas aparecerão no final do texto.
+</p>
+
+<p>
+3. Evite quebras de linha excessivas:
+</p>
+
+<p>
+Quebras de linha simples (quando está digitando e aperta Enter) não são lidas pelo Amuse. Use uma linha em branco para separar parágrafos (apertando Enter duas vezes). Evite inserir quebras de linha manuais (&lt;verbatim&gt;<br />&lt;verbatim&gt;) para melhorar a compatibilidade do texto com outros formatos.
+</p>
+
+<p>
+Se precisar definir uma quebra de página, use cinco asteriscos com espaços entre eles:
+</p>
+
+<p>
+Exemplo:
+</p>
+
+<pre class="example">
+
+ * * * * *
+
+</pre>
+
+<p>
+4. Citações:
+</p>
+
+<p>
+Para incluir uma citação preservando os espaços de linha e quebras de linha simples, inicie a linha com um sinal de “maior que” (&gt;).
+</p>
+
+<p>
+Exemplo:
+</p>
+
+<pre class="example">
+
+&gt; Esta é uma citação em bloco.
+
+</pre>
+
+<p>
+Ou utilize &lt;verse&gt;Seu texto&lt;/verse&gt;
+</p>
+
+<p>
+Para formatar automaticamente a seção de referências bibliográficas, siga o exemplo:
+</p>
+
+<pre class="example">
+
+&lt;bilbio&gt;
+
+Suas referências bibliográficas
+
+&lt;/bilbio&gt;
+
+</pre>
+
+<p>
+Você também pode centralizar o texto com &lt;center&gt;texto centralizado&lt;/center&gt;.
+</p>
+
+<p>
+5. Incluindo tabelas
+</p>
+
+<pre class="example">
+
+Barras triplas ||| Separam os campos do rodapé
+
+Barras duplas || Separam os campos do cabeçalho
+
+Barras simples | Separam os campos do corpo do texto
+
+|+ Esta é a legenda da tabela +|
+
+</pre>
+
+<p>
+6. Links e imagens:
+</p>
+
+<p>
+Clique na caixa de seleção “Tornar todos os links ativos”, na seção “Filtros”, para transformar toda URL do seu texto num link clicável. Ou adicione o link entre colchetes duplos:
+</p>
+
+<pre class="example">
+
+[[link][descrição]]
+
+</pre>
+
+<p>
+Images são um tipo de link:
+</p>
+
+<pre class="example">
+
+[[exemplo de imagem.png]]
+
+</pre>
+
+<p>
+É preciso carregar a imagem no editor para usá-la no texto. Clique na caixa de seleção “Insira o arquivo no corpo na posição do cursor” e depois clique no botão em “Escolher arquivo” para criar um link para a imagem automaticamente.
+</p>
+
+<p>
+Para adicionar uma legenda na imagem, faça como no exemplo da descrição de link:
+</p>
+
+<pre class="example">
+
+[[imagem][legenda]]
+
+</pre>
+
+<p>
+Observação: Não são permitidos URLs remotos. Além disso, a verificação de caminho é bastante rigorosa, portanto, use apenas nomes de arquivos alfanuméricos para suas imagens.
+</p>
+
+<p>
+Para incluir uma linha horizontal, digite quatro traços. Não se esqueça de colocar linhas em branco antes e depois dos traços, ou serão considerados parte de um parágrafo.
+</p>
+
+<p>
+Exemplo:
+</p>
+
+<pre class="example">
+
+----
+
+</pre>
+
+<p>
+Aconselhamos abrir a página de edição de um texto já publicado para ver um exemplo de formatação aceitável.
+</p>
+
+<p>
+Para mais informações, consulte o manual completo do Amuse, em inglês: <a class="text-amuse-link text-amuse-is-single-link" href="https://amusewiki.org/library/manual">https://amusewiki.org/library/manual</a>
+</p>
+
+</div>
+

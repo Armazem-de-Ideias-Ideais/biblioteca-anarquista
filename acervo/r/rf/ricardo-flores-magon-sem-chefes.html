@@ -1,0 +1,424 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="pt" lang="pt" dir="ltr">
+<head>
+  <meta http-equiv="Content-type" content="application/xhtml+xml; charset=UTF-8" />
+  <title>Sem Chefes</title>
+  <style type="text/css">
+ <!--/*--><![CDATA[/*><!--*/
+
+
+
+
+html,body {
+	margin:0;
+	padding:0;
+	border: none;
+ 	background: transparent;
+	font-family: "CMU Serif", serif;
+    word-wrap: break-word;
+}
+
+div#thework {
+    margin-top: 3em;
+}
+
+div#thework > p {
+   margin: 0;
+   text-indent: 1em;
+   text-align: justify;
+}
+
+p.tableofcontentline {
+   margin: 0;
+}
+
+blockquote > p, li > p {
+   margin-top: 0.5em;
+   text-indent: 0em;
+   text-align: justify;
+}
+
+a {
+   color:#000000;
+   text-decoration: underline;
+}
+
+.table-of-contents a {
+   text-decoration: none;
+}
+
+
+
+
+div#page {
+   margin:20px;
+   padding:20px;
+}
+
+
+.muse-sc {
+   font-variant: small-caps;
+}
+
+.muse-sf {
+   font-family: "CMU Sans Serif",Helvetica,Arial, sans-serif;
+}
+
+pre, code {
+    font-family: "CMU Typewriter Text",Consolas, courier, monospace;
+}
+
+pre {
+    overflow: auto;
+}
+
+/* invisibles */
+span.hiddenindex, span.commentmarker, .comment, span.tocprefix, #hitme {
+    display: none
+}
+
+h1 {
+    font-size: 200%;
+    margin: .67em 0;
+    clear: both;
+}
+h2 {
+    font-size: 180%;
+    margin: .75em 0;
+    clear: both;
+}
+h3 {
+    font-size: 150%;
+    margin: .83em 0;
+    clear: both;
+}
+h4 {
+    font-size: 130%;
+    margin: 1.12em 0;
+    clear: both;
+}
+h5 {
+    font-size: 115%;
+    margin: 1.5em 0;
+    clear: both;
+}
+h6 {
+    font-size: 100%;
+    margin: 0;
+    clear: both;
+}
+
+
+
+
+
+sup, sub {
+    font-size: 80%;
+    line-height: 0;
+}
+
+/* invisibles */
+span.hiddenindex, span.commentmarker, .comment, span.tocprefix, #hitme {
+    display: none
+}
+
+.comment {
+    background: rgb(255,255,158);
+}
+
+.verse {
+    margin: 24px 48px;
+    overflow: auto;
+}
+
+table, th, td {
+    border: solid 1px black;
+    border-collapse: collapse;
+}
+
+td, th {
+    padding: 2px 5px;
+}
+
+table {
+    margin: 24px auto;
+}
+
+td, th { vertical-align: top; }
+
+caption {
+    caption-side:bottom;
+}
+
+table.markdown-style-table,
+table.markdown-style-table th,
+table.markdown-style-table td {
+    border: none;
+}
+
+table.markdown-style-table > thead > tr > th,
+table.markdown-style-table > thead > tr > td {
+    border-bottom: solid 1px black;
+}
+
+table.markdown-style-table > tfoot > tr > th,
+table.markdown-style-table > tfoot > tr > td {
+    border-top: solid 1px black;
+}
+
+table.markdown-style-table > thead > tr > td {
+    border-bottom: solid 1px black;
+}
+
+hr {
+    margin: 24px 0;
+    color: #000;
+    height: 1px;
+    background-color: #000;
+}
+
+img.embedimg {
+    max-width:90%;
+}
+div.image, div.float_image_f {
+    margin: 1em;
+    text-align: center;
+    padding: 3px;
+    background-color: white;
+}
+
+div.float_image_r {
+    float: right;
+    text-align: center;
+    margin: 1em 0 1em 1em;
+}
+
+div.float_image_l {
+    float: left;
+    text-align: center;
+    margin: 1em 1em 1em 0;
+}
+
+div.float_image_f {
+    margin-top: 3em;
+    margin-bottom: 3em;
+    clear: both;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.biblio p, .play p {
+  margin-left: 1em;
+  text-indent: -1em;
+}
+
+div.biblio, div.play {
+  padding: 24px 0;
+}
+
+div.caption {
+    padding-top: 1em;
+    text-align: center;
+}
+
+div.center {
+    text-align: center;
+    margin: 1em 0 1em 0;
+}
+
+div.right {
+    text-align: right;
+    margin: 1em 0 1em 0;
+}
+
+div.right > p {
+    margin: 0;
+}
+
+div.center > p {
+    margin: 0;
+}
+
+.toclevel1 {
+	font-weight: bold;
+	font-size:110%;
+}	
+
+.toclevel2 {
+	font-weight: bold;
+	font-size: 100%;
+    padding-left: 1em;
+}
+
+.toclevel3 {
+	font-weight: normal;
+	font-size: 90%;
+    padding-left: 2em;
+}
+
+.toclevel4 {
+	font-weight: normal;
+	font-size: 80%;
+    padding-left: 3em;
+}
+
+/* definition lists */
+
+dt {
+	font-weight: bold;
+}
+dd {
+    margin: 0;
+    padding-left: 2em;
+}
+
+/* footnotes */
+
+a.footnote, a.footnotebody {
+    font-size: 80%;
+    line-height: 0;
+    vertical-align: super;
+    text-decoration: none;
+}
+
+* + p.fnline, * + p.secondary-fnline {
+    border-top: 1px solid black;
+    padding-top: 0.5em;
+}
+
+p.fnline + p.fnline,  p.secondary-fnline + p.secondary-fnline {
+    border-top: none;
+    padding-top: 0;
+}
+
+p.fnline, p.secondary-fnline {
+    font-size: 80%;
+}
+
+/* end footnotes */
+
+div.amw-impressum {
+    margin-top: 1em;
+}
+
+div.amw-impressum-container {
+    margin-top: 10em;
+}
+
+
+@media only screen {
+  body {
+    margin: 40px auto;
+    max-width: 720px;
+    line-height: 1.6;
+    font-size: 18px;
+    color: rgb(0, 0, 0);
+    padding: 0 20px;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    line-height: 1.2;
+  }
+}
+  /*]]>*/-->
+    </style>
+</head>
+<body>
+ <div id="page">
+  
+  
+  <h2 class="amw-text-author">Ricardo Flores Magón</h2>
+  
+  <h1 class="amw-text-title">Sem Chefes</h1>
+  
+  
+  <h3 class="amw-text-date">1911</h3>
+  
+  
+  
+ <div id="thework">
+
+<p>
+Querer chefes e ao mesmo tempo querer ser livre é querer o impossível. É necessário escolher de uma vez por todas entre duas coisas: ou ser livre, completamente livre, recusando toda autoridade, ou ser escravizado perpetuando o poder do homem sobre o homem.
+<br />
+</p>
+
+<p>
+O chefe ou o governo só são necessários num sistema de desigualdade económica. Se eu tiver mais que o Pedro, naturalmente temo que o Pedro me agarre pelo pescoço e me tire o que precisa.
+<br />
+</p>
+
+<p>
+Neste caso, preciso de um governo ou de um chefe para me proteger contra os possíveis ataques de Pedro; mas se Pedro e eu formos economicamente iguais; se ambos tivermos a mesma oportunidade de aproveitar as riquezas naturais, como a terra, os bosques, as minas e tudo mais, assim como as riquezas criadas pela mão do homem, como as máquinas, as casas, as ferrovias e os mil e um objetos fabricados, a razão diz que seria impossível que eu e o Pedro nos agarrássemos pelos cabelos para disputar as coisas que ambos aproveitamos igualmente e neste caso não há necessidade de ter um chefe.
+<br />
+</p>
+
+<p>
+Falar de patrões entre iguais é uma contradição, a menos que falemos de iguais na servidão, de irmãos na cadeia, como nós trabalhadores somos agora.
+<br />
+</p>
+
+<p>
+Muitos dizem que é impossível viver sem patrões e sem governo; se são os burgueses que dizem tais coisas, admito que têm razão no seu raciocínio porque temem que os pobres os agarrem pelo pescoço e tomar a riqueza que acumularam fazendo o trabalhador suar; mas para que os pobres precisam do chefe ou do governo?
+<br />
+</p>
+
+<p>
+No México, tivemos e temos centenas de provas de que a humanidade não precisa de chefes ou de governo, a não ser em caso de desigualdade económica.
+<br />
+</p>
+
+<p>
+Nas aldeias e comunidades rurais, as pessoas não consideram necessário ter um governo. Até recentemente, a terra, as florestas, a água e os campos eram propriedade comum da população da região. Quando se fala de governo para essas pessoas simples, elas começam a tremer porque para elas o governo é o mesmo que um carrasco; significa o mesmo que tirania. Vivem felizes em sua liberdade, sem saber em muitos casos o nome do Presidente da República, e só sabiam da existência de um governo quando os chefes militares passavam pela região em busca de rapazes para transformar em soldados, ou quando o coletor de impostos do governo vem cobrar impostos. O governo era, então, para grande parte da população mexicana, o tirano que tirava os trabalhadores de suas casas para transforma-los em soldados, ou o explorador brutal que ia tomar tributos deles em nome do fiscal.
+<br />
+</p>
+
+<p>
+Podiam essas populações sentir a necessidade de ter governo? Elas não precisavam dele para nada e puderam viver assim por centenas de anos até que estas riquezas foram tomadas para o proveito dos latifundiários vizinhos. Eles não comiam uns aos outros, como temiam que acontecesse aqueles que apenas conheceram o sistema capitalista; um sistema em que cada um tem que competir com todos os outros para colocar na boca um pedaço de pão; os fortes não exercem tirania sobre os fracos, como acontece na “civilização” capitalista, em que os mais gananciosos e os mais espertos dominam os honrados e os bons. Todos eram irmãos nestas comunidades; todos ajudaram e, sentindo a igualdade como ela realmente era, não precisavam de autoridades para zelar pelos interesses de quem os tinha, temendo possíveis ataques dos que não tinham.
+</p>
+
+<p>
+Nestes momentos, para que precisam de governo as comunidades livres de, Yaqui de Durango, do Sul do México e de tantas outras áreas onde os habitantes tomaram posse da terra? A partir do momento em que se consideram iguais, com o mesmo direito à Mãe Terra, não precisam de um patrão para proteger seus privilégios contra os sem privilégios, porque todos são privilegiados.
+</p>
+
+<p>
+Não nos deixemos enganar proletários: o governo só pode existir quando há desigualdade econômica. Adotem todos como
+<br />
+guia moral o manifesto de 23 de Setembro de 1911.
+</p>
+
+ </div>
+  <hr />
+  
+  <div id="impressum">
+
+    
+
+    
+    <div class="amw-impressum amw-text-source" id="source">
+    https://theanarchistlibrary.org/library/ricardo-flores-magon-without-bosses
+    </div>
+    
+    
+    <div class="amw-impressum amw-text-notes" id="notes">
+    Título original: <em>Sin Jefes.</em> Traduzido da versão em inglês (Without Bosses). Credito: Coletivo Editorial Letra A.
+    </div>
+    
+
+    
+
+    
+
+    
+
+    
+
+
+  </div>
+  
+</div>
+</body>
+</html>
+
+

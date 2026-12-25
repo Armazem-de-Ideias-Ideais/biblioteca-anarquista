@@ -1,0 +1,522 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="pt" lang="pt" dir="ltr">
+<head>
+  <meta http-equiv="Content-type" content="application/xhtml+xml; charset=UTF-8" />
+  <title>O grande jogo</title>
+  <style type="text/css">
+ <!--/*--><![CDATA[/*><!--*/
+
+
+
+
+html,body {
+	margin:0;
+	padding:0;
+	border: none;
+ 	background: transparent;
+	font-family: "CMU Serif", serif;
+}
+
+div#thework {
+    margin-top: 3em;
+}
+
+div#thework > p {
+   margin: 0;
+   text-indent: 1em;
+   text-align: justify;
+}
+
+p.tableofcontentline {
+   margin: 0;
+}
+
+blockquote > p, li > p {
+   margin-top: 0.5em;
+   text-indent: 0em;
+   text-align: justify;
+}
+
+a {
+   color:#000000;
+   text-decoration: underline;
+}
+
+.table-of-contents a {
+   text-decoration: none;
+}
+
+
+
+
+div#page {
+   margin:20px;
+   padding:20px;
+}
+
+
+pre, code {
+    font-family: "CMU Typewriter Text",Consolas, courier, monospace;
+}
+
+pre {
+    overflow: auto;
+}
+
+/* invisibles */
+span.hiddenindex, span.commentmarker, .comment, span.tocprefix, #hitme {
+    display: none
+}
+
+h1 {
+    font-size: 200%;
+    margin: .67em 0;
+    clear: both;
+}
+h2 {
+    font-size: 180%;
+    margin: .75em 0;
+    clear: both;
+}
+h3 {
+    font-size: 150%;
+    margin: .83em 0;
+    clear: both;
+}
+h4 {
+    font-size: 130%;
+    margin: 1.12em 0;
+    clear: both;
+}
+h5 {
+    font-size: 115%;
+    margin: 1.5em 0;
+    clear: both;
+}
+h6 {
+    font-size: 100%;
+    margin: 0;
+    clear: both;
+}
+
+
+
+
+
+sup, sub {
+    font-size: 80%;
+    line-height: 0;
+}
+
+/* invisibles */
+span.hiddenindex, span.commentmarker, .comment, span.tocprefix, #hitme {
+    display: none
+}
+
+.comment {
+    background: rgb(255,255,158);
+}
+
+.verse {
+    margin: 24px 48px;
+    overflow: auto;
+}
+
+table, th, td {
+    border: solid 1px black;
+    border-collapse: collapse;
+}
+
+td, th {
+    padding: 2px 5px;
+}
+
+table {
+    margin: 24px auto;
+}
+
+td, th { vertical-align: top; }
+
+caption {
+    caption-side:bottom;
+}
+
+table.markdown-style-table,
+table.markdown-style-table th,
+table.markdown-style-table td {
+    border: none;
+}
+
+table.markdown-style-table > thead > tr > th,
+table.markdown-style-table > thead > tr > td {
+    border-bottom: solid 1px black;
+}
+
+table.markdown-style-table > tfoot > tr > th,
+table.markdown-style-table > tfoot > tr > td {
+    border-top: solid 1px black;
+}
+
+table.markdown-style-table > thead > tr > td {
+    border-bottom: solid 1px black;
+}
+
+hr {
+    margin: 24px 0;
+    color: #000;
+    height: 1px;
+    background-color: #000;
+}
+
+img.embedimg {
+    max-width:90%;
+}
+div.image, div.float_image_f {
+    margin: 1em;
+    text-align: center;
+    padding: 3px;
+    background-color: white;
+}
+
+div.float_image_r {
+    float: right;
+    text-align: center;
+    margin: 1em 0 1em 1em;
+}
+
+div.float_image_l {
+    float: left;
+    text-align: center;
+    margin: 1em 1em 1em 0;
+}
+
+div.float_image_f {
+    margin-top: 3em;
+    margin-bottom: 3em;
+    clear: both;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.biblio p, .play p {
+  margin-left: 1em;
+  text-indent: -1em;
+}
+
+div.biblio, div.play {
+  padding: 24px 0;
+}
+
+div.caption {
+    padding-top: 1em;
+    text-align: center;
+}
+
+div.center {
+    text-align: center;
+    margin: 1em 0 1em 0;
+}
+
+div.right {
+    text-align: right;
+    margin: 1em 0 1em 0;
+}
+
+div.right > p {
+    margin: 0;
+}
+
+div.center > p {
+    margin: 0;
+}
+
+.toclevel1 {
+	font-weight: bold;
+	font-size:110%;
+}	
+
+.toclevel2 {
+	font-weight: bold;
+	font-size: 100%;
+    padding-left: 1em;
+}
+
+.toclevel3 {
+	font-weight: normal;
+	font-size: 90%;
+    padding-left: 2em;
+}
+
+.toclevel4 {
+	font-weight: normal;
+	font-size: 80%;
+    padding-left: 3em;
+}
+
+/* definition lists */
+
+dt {
+	font-weight: bold;
+}
+dd {
+    margin: 0;
+    padding-left: 2em;
+}
+
+/* footnotes */
+
+a.footnote, a.footnotebody {
+    font-size: 80%;
+    line-height: 0;
+    vertical-align: super;
+    text-decoration: none;
+}
+
+* + p.fnline, * + p.secondary-fnline {
+    border-top: 1px solid black;
+    padding-top: 0.5em;
+}
+
+p.fnline + p.fnline,  p.secondary-fnline + p.secondary-fnline {
+    border-top: none;
+    padding-top: 0;
+}
+
+p.fnline, p.secondary-fnline {
+    font-size: 80%;
+}
+
+/* end footnotes */
+
+div.amw-impressum {
+    margin-top: 1em;
+}
+
+div.amw-impressum-container {
+    margin-top: 10em;
+}
+
+
+  /*]]>*/-->
+    </style>
+</head>
+<body>
+ <div id="page">
+  
+  
+  <h2 class="amw-text-author">Alexander Berkman</h2>
+  
+  <h1 class="amw-text-title">O grande jogo</h1>
+  
+  
+  <h3 class="amw-text-date">1916</h3>
+  
+  
+  
+  <div class="table-of-contents">
+  <p class="tableofcontentline toclevel1"><span class="tocprefix">&#160;&#160;</span><a href="#toc1">Nota de tradução</a></p>
+<p class="tableofcontentline toclevel1"><span class="tocprefix">&#160;&#160;</span><a href="#toc2">A peça</a></p>
+
+  </div>
+  
+ <div id="thework">
+<h2 id="toc1">Nota de tradução</h2>
+
+
+<p>
+Alexander Berkman: Imigrante russo que se tornou proeminente anarquista nos EUA. Cometeu um atentado contra um industrial durante uma greve operária e passou 14 anos na prisão. Em 1919, devido a contundentes manifestações contra a guerra, foi deportado para a Rússia junto com vários anarquistas, inclusive Emma Goldman, sua companheira na vida amorosa e política. Depois de dois anos, deixaram o país e lideraram a crítica libertária aos rumos autoritários da Revolução Russa e das ações do Partido Comunista. Gravemente doente, Berkman morreu aos 66 anos, na França, em 1936.
+</p>
+<h2 id="toc2">A peça</h2>
+
+
+<p>
+<em>Personagens</em>:
+</p>
+
+<p>
+Eu (industriais e capitalistas)
+</p>
+
+<p>
+Você (operários)
+</p>
+
+<p>
+Negra Figura (Lei)
+</p>
+
+<p>
+<em>(Abrem-se as cortinas)</em>
+</p>
+
+<p>
+Eu ― Desçam ao interior da terra. Tragam a luz o carvão e o ouro, o ferro, a prata e as pedras preciosas.
+</p>
+
+<p>
+Você ― Considere feito.
+</p>
+
+<p>
+Eu ― Construam fabricas e maravilhosas ferramentas e modelem o mundo em jubilo e beleza.
+</p>
+
+<p>
+Você ― Considere feito.
+</p>
+
+<p>
+Eu ― Muito bem, meus homens. Maravilhoso! Quanta abundancia! Quantas riquezas! Todas minhas.
+</p>
+
+<p>
+Algumas vozes ― Suas? Por quê? Nós fizemos tudo!
+</p>
+
+<p>
+<em>(Comoção no palco)</em>
+</p>
+
+<p>
+Mais vozes <em>(enfurecidas)</em> ― São nossas! Nós as fizemos.
+</p>
+
+<p>
+Eu ― Silêncio! Eu não mandei que o fizessem?
+</p>
+
+<p>
+Vozes ― Mas é nosso. Nós o fizemos.
+</p>
+
+<p>
+Eu ― Chamemos a Lei!
+</p>
+
+<p>
+<em>(Entra a Negra Figura, vestida de preto, levando uma Bíblia em uma mão, a espada desembainhada na outra. As duas mãos com luvas)</em>
+</p>
+
+<p>
+<em>(Um silêncio solene quando fala a Lei)</em>
+</p>
+
+<p>
+Negra Figura ― É seu. Assim está decretado. A integridade de nossas justas e livres instituições deve ser mantida.
+</p>
+
+<p>
+<em>(Todos reverentemente ajoelham-se diante da Negra Figura)</em>
+</p>
+
+<p>
+<em>(Sai a Negra Figura)</em>
+</p>
+
+<p>
+Eu <em>(orgulhosamente jubiloso)</em> ― É meu, por Lei.
+</p>
+
+<p>
+Você ― Nós somos pobres. Nossas esposas precisam de comida, nossas crianças têm fome.
+</p>
+
+<p>
+Eu ― Eu darei a vocês as coisas de que precisam.
+</p>
+
+<p>
+Você ― Nos dê! Nos dê!
+</p>
+
+<p>
+Eu ― Em troca de mais trabalho. Venderei as coisas que vocês fazem e lhes darei um salário por isso.
+</p>
+
+<p>
+Você ― Salários! Bons salários?
+</p>
+
+<p>
+Eu ― Sim, um salário justo.
+</p>
+
+<p>
+Você ― Tome, tome! Um salário justo!
+</p>
+
+<p>
+Eu ― Entregarei a vocês comida e roupa em troca de seus salários.
+</p>
+
+<p>
+Você ― Um amo carinhoso! Tome, pegue nossos salários!
+</p>
+
+<p>
+<em>(Eu pega os salários e entrega escassas rações de comida)</em>
+</p>
+
+<p>
+<em>(Você, depois de ter devorado a comida, em pé com as mãos vazias, com semblante satisfeito)</em>
+</p>
+
+<p>
+Eu <em>(com profunda auto-satisfação)</em> ― A indústria e a economia são a coluna vertebral de nossa grande prosperidade nacional.
+</p>
+
+<p>
+Você ― Mas nós não obtivemos nada.
+</p>
+
+<p>
+Eu ― Elejam-me para o ministério e aprovarei uma lei para abrir cozinhas populares para aqueles dentre vocês que merecerem minha generosidade.
+</p>
+
+<p>
+Você ― Viva! Viva! Nosso candidato!
+</p>
+
+<p>
+<em>(Um desfile com tochas)</em>
+</p>
+
+<p>
+<em>(Fecham-se lentamente as cortinas)</em>
+</p>
+
+ </div>
+  <hr />
+  
+  <div id="impressum">
+
+    
+
+    
+    <div class="amw-impressum amw-text-source" id="source">
+    The Blast, San Francisco, Estados Unidos, 29 de janeiro de 1916.
+    </div>
+    
+    
+    <div class="amw-impressum amw-text-notes" id="notes">
+    <em>A peça “O grande jogo”, de Alexander Berkman, traduzida por Natalia Montebello e publicada na Revista Verve, número 14, em 2008.</em> <br />
+    </div>
+    
+
+    
+
+    
+
+    
+
+
+  </div>
+  
+</div>
+</body>
+</html>
+
+

@@ -1,0 +1,605 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="pt" lang="pt" dir="ltr">
+<head>
+  <meta http-equiv="Content-type" content="application/xhtml+xml; charset=UTF-8" />
+  <title>Comédia de um ato</title>
+  <style type="text/css">
+ <!--/*--><![CDATA[/*><!--*/
+
+
+
+
+html,body {
+	margin:0;
+	padding:0;
+	border: none;
+ 	background: transparent;
+	font-family: "CMU Serif", serif;
+}
+
+div#thework {
+    margin-top: 3em;
+}
+
+div#thework > p {
+   margin: 0;
+   text-indent: 1em;
+   text-align: justify;
+}
+
+p.tableofcontentline {
+   margin: 0;
+}
+
+blockquote > p, li > p {
+   margin-top: 0.5em;
+   text-indent: 0em;
+   text-align: justify;
+}
+
+a {
+   color:#000000;
+   text-decoration: underline;
+}
+
+.table-of-contents a {
+   text-decoration: none;
+}
+
+
+
+
+div#page {
+   margin:20px;
+   padding:20px;
+}
+
+
+pre, code {
+    font-family: "CMU Typewriter Text",Consolas, courier, monospace;
+}
+
+pre {
+    overflow: auto;
+}
+
+/* invisibles */
+span.hiddenindex, span.commentmarker, .comment, span.tocprefix, #hitme {
+    display: none
+}
+
+h1 {
+    font-size: 200%;
+    margin: .67em 0;
+    clear: both;
+}
+h2 {
+    font-size: 180%;
+    margin: .75em 0;
+    clear: both;
+}
+h3 {
+    font-size: 150%;
+    margin: .83em 0;
+    clear: both;
+}
+h4 {
+    font-size: 130%;
+    margin: 1.12em 0;
+    clear: both;
+}
+h5 {
+    font-size: 115%;
+    margin: 1.5em 0;
+    clear: both;
+}
+h6 {
+    font-size: 100%;
+    margin: 0;
+    clear: both;
+}
+
+
+
+
+
+sup, sub {
+    font-size: 80%;
+    line-height: 0;
+}
+
+/* invisibles */
+span.hiddenindex, span.commentmarker, .comment, span.tocprefix, #hitme {
+    display: none
+}
+
+.comment {
+    background: rgb(255,255,158);
+}
+
+.verse {
+    margin: 24px 48px;
+    overflow: auto;
+}
+
+table, th, td {
+    border: solid 1px black;
+    border-collapse: collapse;
+}
+
+td, th {
+    padding: 2px 5px;
+}
+
+table {
+    margin: 24px auto;
+}
+
+td, th { vertical-align: top; }
+
+caption {
+    caption-side:bottom;
+}
+
+table.markdown-style-table,
+table.markdown-style-table th,
+table.markdown-style-table td {
+    border: none;
+}
+
+table.markdown-style-table > thead > tr > th,
+table.markdown-style-table > thead > tr > td {
+    border-bottom: solid 1px black;
+}
+
+table.markdown-style-table > tfoot > tr > th,
+table.markdown-style-table > tfoot > tr > td {
+    border-top: solid 1px black;
+}
+
+table.markdown-style-table > thead > tr > td {
+    border-bottom: solid 1px black;
+}
+
+hr {
+    margin: 24px 0;
+    color: #000;
+    height: 1px;
+    background-color: #000;
+}
+
+img.embedimg {
+    max-width:90%;
+}
+div.image, div.float_image_f {
+    margin: 1em;
+    text-align: center;
+    padding: 3px;
+    background-color: white;
+}
+
+div.float_image_r {
+    float: right;
+    text-align: center;
+    margin: 1em 0 1em 1em;
+}
+
+div.float_image_l {
+    float: left;
+    text-align: center;
+    margin: 1em 1em 1em 0;
+}
+
+div.float_image_f {
+    margin-top: 3em;
+    margin-bottom: 3em;
+    clear: both;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.biblio p, .play p {
+  margin-left: 1em;
+  text-indent: -1em;
+}
+
+div.biblio, div.play {
+  padding: 24px 0;
+}
+
+div.caption {
+    padding-top: 1em;
+    text-align: center;
+}
+
+div.center {
+    text-align: center;
+    margin: 1em 0 1em 0;
+}
+
+div.right {
+    text-align: right;
+    margin: 1em 0 1em 0;
+}
+
+div.right > p {
+    margin: 0;
+}
+
+div.center > p {
+    margin: 0;
+}
+
+.toclevel1 {
+	font-weight: bold;
+	font-size:110%;
+}	
+
+.toclevel2 {
+	font-weight: bold;
+	font-size: 100%;
+    padding-left: 1em;
+}
+
+.toclevel3 {
+	font-weight: normal;
+	font-size: 90%;
+    padding-left: 2em;
+}
+
+.toclevel4 {
+	font-weight: normal;
+	font-size: 80%;
+    padding-left: 3em;
+}
+
+/* definition lists */
+
+dt {
+	font-weight: bold;
+}
+dd {
+    margin: 0;
+    padding-left: 2em;
+}
+
+/* footnotes */
+
+a.footnote, a.footnotebody {
+    font-size: 80%;
+    line-height: 0;
+    vertical-align: super;
+    text-decoration: none;
+}
+
+* + p.fnline, * + p.secondary-fnline {
+    border-top: 1px solid black;
+    padding-top: 0.5em;
+}
+
+p.fnline + p.fnline,  p.secondary-fnline + p.secondary-fnline {
+    border-top: none;
+    padding-top: 0;
+}
+
+p.fnline, p.secondary-fnline {
+    font-size: 80%;
+}
+
+/* end footnotes */
+
+div.amw-impressum {
+    margin-top: 1em;
+}
+
+div.amw-impressum-container {
+    margin-top: 10em;
+}
+
+
+  /*]]>*/-->
+    </style>
+</head>
+<body>
+ <div id="page">
+  
+  
+  <h2 class="amw-text-author">Anônimo</h2>
+  
+  <h1 class="amw-text-title">Comédia de um ato</h1>
+  
+  
+  
+  
+  <div class="table-of-contents">
+  <p class="tableofcontentline toclevel1"><span class="tocprefix">&#160;&#160;</span><a href="#toc1">GIL</a></p>
+<p class="tableofcontentline toclevel1"><span class="tocprefix">&#160;&#160;</span><a href="#toc2">CENA I</a></p>
+<p class="tableofcontentline toclevel1"><span class="tocprefix">&#160;&#160;</span><a href="#toc3">CENA II</a></p>
+<p class="tableofcontentline toclevel1"><span class="tocprefix">&#160;&#160;</span><a href="#toc4">CENA III</a></p>
+<p class="tableofcontentline toclevel1"><span class="tocprefix">&#160;&#160;</span><a href="#toc5">CENA IV</a></p>
+
+  </div>
+  
+ <div id="thework">
+<h2 id="toc1">GIL</h2>
+
+
+<p>
+<em>O Estado está sentado em um trono feito de caveiras: empunha o açoite e tem na cabeça a metade de um boné vermelho e metade de uma coroa real. A decoração da sala é rica, mas estúpida... as paredes foram pintadas com sangue; ao pé do trono dorme um chacal que na coleira traz escrito: polícia.</em>
+</p>
+
+<p>
+<em>Época, passada e presente.</em>
+</p>
+
+<p>
+<em>A ação desenrola-se aqui e além.</em>
+</p>
+<h2 id="toc2">CENA I</h2>
+
+
+<p>
+(<em>O Estado só</em>.)
+</p>
+
+<p>
+Eu do alto deste trono em que me acho, empunhando o cetro que Deus me deu, dirijo ao estalido da chibata esta humanidade estúpida e imbecil que para nada mais serve, senão para trabalhar e proporcionar bem-estar a mim e aos meus satélites.
+</p>
+
+<p>
+Ah! Quero desfrutá-la, quero tornar-me um Nero, um Júlio César, um Calígula, ou todos reunidos!
+</p>
+
+<p>
+E quem me poderá impedir?
+</p>
+
+<p>
+Pois não sou o senhor absoluto? A minha vontade não é inatacável?
+</p>
+
+<p>
+Quem é que ignora que tudo é meu, que tudo me pertence?
+</p>
+
+<p>
+São meus estes montes, são minhas estas campinas, é minha aquela torrente, e é minha esta humanidade idiota com tudo quanto possui, e aqui ninguém tem o direito de viver sem o meu consentimento.
+</p>
+<h2 id="toc3">CENA II</h2>
+
+
+<p>
+<em>Entra o Clero</em>.)
+</p>
+
+<p>
+ESTADO: Quem és tu, o luxuriento fantasma que assim ousas vir à minha presença? Vens de alguma orgia, nesses trajes de dançarina grega e com esse pandeiro na cabeça? Diz-me, a que sexo pertences, és homem ou mulher?
+</p>
+
+<p>
+CLERO: Sou o teu braço direito. Sem o meu concurso, há muito que a tua soberania teria desaparecido, e tu para viveres terias que ir plantar batatas, como os demais.
+</p>
+
+<p>
+ESTADO: Como assim? Chamo-me Estado.
+</p>
+
+<p>
+CLERO: Tu governas, porém sou eu quem atrofia as consciências e que as preparar a fim que humildemente se submetam a serem governadas; para isso tenho espalhado sobre toda a superfície da terra milhões de aves negras, dignos discípulos de Loyola, os quais não obedevem senão às minhas ordens, e não fazem outra coisa a não ser catequizar a plebe para que se resigne a obedecer-te e cumprir à risca as tuas e as minhas ordens; como recompensa a essa obediência passiva, prometo-lhe a glória do além-túmulo, de onde ninguém poderá voltar reclamar coisa alguma.
+</p>
+
+<p>
+E quando alguém quer interpretar as coisas diversamente do que lhes ordeno, quando ousam falar em liberdade, igualdade, o punhal do sicário ou as fogueiras do S. Ofício sabem fazê-los calar para sempre.
+</p>
+
+<p>
+Tu tens a força que te garante; mas ai de ti se ela compreendesse que não tem obrigação alguma de garantir o bem-estar de outrem, em detrimento próprio; se ela pudesse perceber que, o enquanto te serve de guarda-costas, tu a exploras tanto quanto a plebe (pois que ela é composta na sua maioria de filhos do povo), abadonar-te-ia a ti e aos teus; descansa, porém, que aqui está o clero, pronto a impedir o desenvolvimento intelectual dos teus comandados.
+</p>
+
+<p>
+ESTADO: E por que forma?
+</p>
+
+<p>
+CLERO: Por meio das escolas das igrejas, dos missionários.
+</p>
+
+<p>
+Nas escolas aproveitamos a infância que é fácil de dominar à vossa vontade: incutimos-lhe no espírito que deve obedecer a Deus, à Igreja e ao Governo e convencemo-la de que somos seus superiores, que nos deve obediência, que é por vontade de Deus que o mundo é feito assim, e que nós somos enviados para guiar a humanidade no caminho do dever a fim de que esta possa alcançar o reino do céu.
+</p>
+
+<p>
+Essa infância de hoje serão os homens do amanhã que, assim preparados pelo clero, continuarão a prestar-te homenagem e a julgarem-se tuas eternas bestas de carga; para que alguém não se desvie do caminho que lhe traçamos, temos as igrejas com os respectivos confessionários, por meio dos quais sabemos tudo o que se passa e podemos mandar para a fogueira alguma ovelha que entenda pôr o rebanho a perder.
+</p>
+
+<p>
+Temos também um Deus bom, justo, caridoso, infalível, que tudo vê e sabe premiar e elevar ao reino dos céus, onde tudo é música, alegria e flores, os que sofrem com resignação as misérias desta vida. Além disso, o povo está convencido de que o nosso Deus também é perveso, sanguinário, mau, dinamiteiro, eterno foguista dos caldeirões dos infernos, onde se diverte a fazer ferver os que não seguem à risca o que lhes manda a santa madre Igreja, da sou ministro pleni-potenciário, com carta-branca para, em nome de um Deus que não conheço nem desejo conhecer, podermos amordaçar as consciências, aterrorizar os francos, suplicar os sábios, estuprar menores e viver à custas de todos esses imbecis, que, com medo de ir visitar o nosso Deus foguista, fazem o que lhes mando, convencidos de ganharem o reino das glórias ou... da estupidez.
+</p>
+
+<p>
+Enquanto isso, nós gozamos as delícias da terra e aspiramos a essência dessas beldades peregrinas, traídas pelos salmos cantados ao som das nossas vandálicas gargalhadas, ah! Ah! Ah! Isso até quando essas gargalhadas não se transforarem em riso macabro, enquanto as nossas caveiras não escarnecerem de nós mesmos.
+</p>
+<h2 id="toc4">CENA III</h2>
+
+
+<p>
+(<em>Os mesmo e um desconhecido</em>.)
+</p>
+
+<p>
+ESTADO: Quem és tu, oh mísera lesma? Como te atreveste a sair da lama em que vegetas?
+</p>
+
+<p>
+CLERO: Sim, como conseguiste vir até aqui?...
+</p>
+
+<p>
+ESTADO: Sem que a chibata do mordomo te retalhasse o focinho?
+</p>
+
+<p>
+CLERO: E o que é que queres?
+</p>
+
+<p>
+<em>O desconhecido fez uma reverência e inclinou-se até ficar de quatro para representar o que é.</em>
+</p>
+
+<p>
+DESCONHECIDO: Trim-blim-blim, vai, vai, vai fechar. O burro é o azar. Última quinela! Atucha*, rapaziada! Quem mais joga, menos puxa! Olha o zerinho da Santa Casa... Ninguém ganhou. Atucha de novo, que esta não prestou. Trim, blim, blim... Ao tiro americano, sistema máuser, feito! Feito o joguinho do caipira, quem mais joga menos tira... Coragem, rapaziada! Quem não ganha trepa pau da cocanha e desforra-se! Trim, blim, blim... vai, vai... Prepara... Fecha! Catatrai** fechooo!
+</p>
+
+<p>
+(<em>Dirigindo-se aos dois</em>:)
+</p>
+
+<p>
+Reverenda Santidade... Sua Excelência o Estado...
+</p>
+
+<p>
+ESTADO: Quem és tu, meu arlequim?
+</p>
+
+<p>
+CLERO: Quem és tu, meu arlequim?
+</p>
+
+<p>
+CLERO (<em>à parte</em>): Quem será essa ave?
+</p>
+
+<p>
+DESCONHECIDO: Ora essa! Querem ver que, apesar da minha popularidade, há quem não me conhece?
+</p>
+
+<p>
+Pois eu sou o Bicho, o afamado Bicho, o digno continuador da vossa obra...
+</p>
+
+<p>
+Tudo quanto tendes posto em prática não chega para reduzir à impotência os vossos súditos; isso de impostos, latim e benzeduras não chega. É necessário o joguinho do bicho; ele, sim, os depena às mil maravilhas: o bichinho impede ao povo de fazer economias, torna-o vadio, velhaco, desmoralizado, perde o crédito, finta a Deus e ao diabo, empenha e vende o que possui, e, quando mais nada tem para jogar, vai aos quintais dos vizinhos e carrega o que lé encontra: roupa, lenha, galinha, tudo lhe serve; e nesse labutar constante não tem tempo de ver o despotismo dos governos, de ver o que fazem os representantes das nações, como se executam as leis e tantas outras coisas.
+</p>
+
+<p>
+Já vedes, pois, que graças ao bicho podeis dormir descansados, porque a maioria dos vossos súditos não tem tempo de sindicar o que fazeis, se está realmente separada a Igreja o que fazeis, se está realmente separada a Igreja do Estado, como é que os padres se ocupam de política, por que é que os frades não pagam impostos para darem espetáculos no meio da rua, por que há tanta miséria, por que não há trabalho, por que há tanta ladroeira nos cofres públicos e os culpados passeiam impunes, e os presos em flagrante, réus confessos, são por fim despronunciados. Podeis dormir sossegados o sono da inocência, que o Bicho dá-lhes muito que fazer sem deixar-lhes tempo de se ocuparem de vós. O que eles querem e eu também é poder jogar mesmo nas bardas da lei!
+</p>
+
+<p>
+ESTADO: Bravos! Venha de lá um abraço e podes jogar à vontade.
+</p>
+
+<p>
+(<em>Abraçam-se os três</em>.)
+</p>
+<h2 id="toc5">CENA IV</h2>
+
+
+<p>
+<em>(Uma voz oculta, cantando</em>:)
+</p>
+
+<p>
+A mísera plebe morre de fome,
+</p>
+
+<p>
+Por toda parte miséria e peste.
+</p>
+
+<p>
+Além só se ouvem ânsias e gritos,
+</p>
+
+<p>
+aqui só se vê o azul celeste.
+</p>
+
+<p>
+(<em>Com ironia</em>:)
+</p>
+
+<p>
+Oh! Torpe matéria!...
+</p>
+
+<p>
+Se os triturassem qual pedra bruta
+</p>
+
+<p>
+Que foco de miséria irromperia de tais almas corruptas!
+</p>
+
+<p>
+(<em>Todos, assustados</em>:)
+</p>
+
+<p>
+O que será isto?
+</p>
+
+<p>
+CLERO: Ah! É a voz da igualdade que clama contra o nosso despotismo. Vamos, em campo! Todos os meios são bons para sufocá-la. Acendam as fogueiras, preparem os patíbulos!
+</p>
+
+<p>
+(<em>Todos</em>:)
+</p>
+
+<p>
+Vamos, vamos!
+</p>
+
+<p>
+(<em>Saem de braços dados</em>.)
+</p>
+
+<p>
+(<em>A mesma voz que se afasta</em>:)
+</p>
+
+<p>
+Ah! Vida, vida, incendiada tragédia, transfigurado horror, sonho transfigurado; macabras contorções de lúgubre comédia, que um cérebro de louco houvesse imaginado.
+</p>
+
+<p>
+(<em>Desce o pano</em>)
+</p>
+
+<p>
+<em>O Despertar</em>, PR, ano I, nº 4, 8 out. 1904.
+</p>
+
+ </div>
+  <hr />
+  
+  <div id="impressum">
+
+    
+
+    
+    <div class="amw-impressum amw-text-source" id="source">
+    Contos Anarquistas, vários autores, organizado por Arnoni Prado, Foot Hardman e Claudia Leal, lançado pela Editora Martins Fontes.
+    </div>
+    
+    
+
+    
+
+    
+
+    
+
+
+  </div>
+  
+</div>
+</body>
+</html>
+
+

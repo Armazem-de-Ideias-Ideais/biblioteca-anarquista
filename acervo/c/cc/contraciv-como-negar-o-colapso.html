@@ -1,0 +1,486 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="pt" lang="pt" dir="ltr">
+<head>
+  <meta http-equiv="Content-type" content="application/xhtml+xml; charset=UTF-8" />
+  <title>Como Negar o Colapso</title>
+  <style type="text/css">
+ <!--/*--><![CDATA[/*><!--*/
+
+
+
+
+html,body {
+	margin:0;
+	padding:0;
+	border: none;
+ 	background: transparent;
+	font-family: "CMU Serif", serif;
+    word-wrap: break-word;
+}
+
+div#thework {
+    margin-top: 3em;
+}
+
+div#thework > p {
+   margin: 0;
+   text-indent: 1em;
+   text-align: justify;
+}
+
+p.tableofcontentline {
+   margin: 0;
+}
+
+blockquote > p, li > p {
+   margin-top: 0.5em;
+   text-indent: 0em;
+   text-align: justify;
+}
+
+a {
+   color:#000000;
+   text-decoration: underline;
+}
+
+.table-of-contents a {
+   text-decoration: none;
+}
+
+
+
+
+div#page {
+   margin:20px;
+   padding:20px;
+}
+
+
+.muse-sc {
+   font-variant: small-caps;
+}
+
+.muse-sf {
+   font-family: "CMU Sans Serif",Helvetica,Arial, sans-serif;
+}
+
+pre, code {
+    font-family: "CMU Typewriter Text",Consolas, courier, monospace;
+}
+
+pre {
+    overflow: auto;
+}
+
+/* invisibles */
+span.hiddenindex, span.commentmarker, .comment, span.tocprefix, #hitme {
+    display: none
+}
+
+h1 {
+    font-size: 200%;
+    margin: .67em 0;
+    clear: both;
+}
+h2 {
+    font-size: 180%;
+    margin: .75em 0;
+    clear: both;
+}
+h3 {
+    font-size: 150%;
+    margin: .83em 0;
+    clear: both;
+}
+h4 {
+    font-size: 130%;
+    margin: 1.12em 0;
+    clear: both;
+}
+h5 {
+    font-size: 115%;
+    margin: 1.5em 0;
+    clear: both;
+}
+h6 {
+    font-size: 100%;
+    margin: 0;
+    clear: both;
+}
+
+
+
+
+
+sup, sub {
+    font-size: 80%;
+    line-height: 0;
+}
+
+/* invisibles */
+span.hiddenindex, span.commentmarker, .comment, span.tocprefix, #hitme {
+    display: none
+}
+
+.comment {
+    background: rgb(255,255,158);
+}
+
+.verse {
+    margin: 24px 48px;
+    overflow: auto;
+}
+
+table, th, td {
+    border: solid 1px black;
+    border-collapse: collapse;
+}
+
+td, th {
+    padding: 2px 5px;
+}
+
+table {
+    margin: 24px auto;
+}
+
+td, th { vertical-align: top; }
+
+caption {
+    caption-side:bottom;
+}
+
+table.markdown-style-table,
+table.markdown-style-table th,
+table.markdown-style-table td {
+    border: none;
+}
+
+table.markdown-style-table > thead > tr > th,
+table.markdown-style-table > thead > tr > td {
+    border-bottom: solid 1px black;
+}
+
+table.markdown-style-table > tfoot > tr > th,
+table.markdown-style-table > tfoot > tr > td {
+    border-top: solid 1px black;
+}
+
+table.markdown-style-table > thead > tr > td {
+    border-bottom: solid 1px black;
+}
+
+hr {
+    margin: 24px 0;
+    color: #000;
+    height: 1px;
+    background-color: #000;
+}
+
+img.embedimg {
+    max-width:90%;
+}
+div.image, div.float_image_f {
+    margin: 1em;
+    text-align: center;
+    padding: 3px;
+    background-color: white;
+}
+
+div.float_image_r {
+    float: right;
+    text-align: center;
+    margin: 1em 0 1em 1em;
+}
+
+div.float_image_l {
+    float: left;
+    text-align: center;
+    margin: 1em 1em 1em 0;
+}
+
+div.float_image_f {
+    margin-top: 3em;
+    margin-bottom: 3em;
+    clear: both;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.biblio p, .play p {
+  margin-left: 1em;
+  text-indent: -1em;
+}
+
+div.biblio, div.play {
+  padding: 24px 0;
+}
+
+div.caption {
+    padding-top: 1em;
+    text-align: center;
+}
+
+div.center {
+    text-align: center;
+    margin: 1em 0 1em 0;
+}
+
+div.right {
+    text-align: right;
+    margin: 1em 0 1em 0;
+}
+
+div.right > p {
+    margin: 0;
+}
+
+div.center > p {
+    margin: 0;
+}
+
+.toclevel1 {
+	font-weight: bold;
+	font-size:110%;
+}	
+
+.toclevel2 {
+	font-weight: bold;
+	font-size: 100%;
+    padding-left: 1em;
+}
+
+.toclevel3 {
+	font-weight: normal;
+	font-size: 90%;
+    padding-left: 2em;
+}
+
+.toclevel4 {
+	font-weight: normal;
+	font-size: 80%;
+    padding-left: 3em;
+}
+
+/* definition lists */
+
+dt {
+	font-weight: bold;
+}
+dd {
+    margin: 0;
+    padding-left: 2em;
+}
+
+/* footnotes */
+
+a.footnote, a.footnotebody {
+    font-size: 80%;
+    line-height: 0;
+    vertical-align: super;
+    text-decoration: none;
+}
+
+* + p.fnline, * + p.secondary-fnline {
+    border-top: 1px solid black;
+    padding-top: 0.5em;
+}
+
+p.fnline + p.fnline,  p.secondary-fnline + p.secondary-fnline {
+    border-top: none;
+    padding-top: 0;
+}
+
+p.fnline, p.secondary-fnline {
+    font-size: 80%;
+}
+
+/* end footnotes */
+
+div.amw-impressum {
+    margin-top: 1em;
+}
+
+div.amw-impressum-container {
+    margin-top: 10em;
+}
+
+
+@media only screen {
+  body {
+    margin: 40px auto;
+    max-width: 720px;
+    line-height: 1.6;
+    font-size: 18px;
+    color: rgb(0, 0, 0);
+    padding: 0 20px;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    line-height: 1.2;
+  }
+}
+  /*]]>*/-->
+    </style>
+</head>
+<body>
+ <div id="page">
+  
+  
+  <h2 class="amw-text-author">Contraciv</h2>
+  
+  <h1 class="amw-text-title">Como Negar o Colapso</h1>
+  
+  <h2>Um ensaio sobre o aquecimento global e seus negadores</h2>
+  
+  
+  <h3 class="amw-text-date">09/03/2019</h3>
+  
+  
+  
+  <div class="table-of-contents">
+  <p class="tableofcontentline toclevel1"><span class="tocprefix">&#160;&#160;</span><a href="#toc1"><strong>A indústria da negação</strong></a></p>
+<p class="tableofcontentline toclevel1"><span class="tocprefix">&#160;&#160;</span><a href="#toc2"><strong>Mas afinal, o que há de errado com um pouco mais de calor?</strong></a></p>
+<p class="tableofcontentline toclevel1"><span class="tocprefix">&#160;&#160;</span><a href="#toc3"><strong>O que fazer? Vamos ser propositivos</strong></a></p>
+
+  </div>
+  
+ <div id="thework">
+
+<p>
+Imagine que você é um fumante e está num local público se deliciando com seu vício favorito quando então vê uma pessoa que, por uma questão de princípios, não fuma, detesta fumaça e não faz questão de esconder seu incômodo.
+</p>
+
+<p>
+Ela não precisa dizer nada, não precisa de nenhum olhar de reprovação. Você se sente potencialmente julgada só por saber que ela deve ter algum motivo para se abster de algo tão bom, e portanto deve haver alguma razão para você também se abster, mas você não quer pensar nisso. Porém, por mais que evite pensar, sente que a inocência do seu prazer foi perdida, substituída por uma culpa potencial. A presença daquela pessoa pode ser suficiente para estragar seu momento. Você começa a montar defesas para acusações que nem sequer foram feitas e isso altera seu humor.
+</p>
+
+<p>
+É assim que muitas pessoas reagem a ativistas. Toda ativista é uma pessoa insuportável só por existir. Algumas são excecionalmente chatas porque seriam chatas mesmo que não fossem ativistas. E alguns assuntos são excepcionalmente chatos por si sós, independente de quem fale sobre eles, ou como fale, porque tocam num ponto sensível.
+</p>
+
+<p>
+Uma das coisas que está voltando à moda graças à crescente onda conservadora é negar a importância de se fazer algo a respeito das mudanças climáticas. O consenso científico sobre o aquecimento global estava se estabelecendo significativamente desde os anos 60, e até os anos 90 não havia nenhum grande estudo negando o aquecimento global ou a influência da ação humana nele. Então, algo aconteceu:
+</p>
+<h2 id="toc1"><strong>A indústria da negação</strong></h2>
+
+
+<blockquote>
+
+<p>
+Em 1991, a Western Fuels Association, a National Coal Association e o Edison Electric Institute criaram um grupo chamado Information Council for the Environment (Ice). Seus documentos fundadores foram vazados. O texto foi disponibilizado online pela cientista Naomi Oreskes. A estratégia foi exposta em um documento produzido pela Western Fuels Association: “reposicionar o aquecimento global como teoria (não como fato)”.
+</p>
+
+<p>
+A Ice recebeu US $ 510 mil para testar suas mensagens nos principais mercados, que por acaso eram chefiados pelos membros dos comitês de energia e comércio ou de meios da Câmara dos Deputados dos EUA. O objetivo era “demonstrar que um programa midiático de conscientização do consumidor pode mudar positivamente as opiniões de uma população selecionada em relação à validade do aquecimento global”. Se funcionasse, a Ice “implementaria o programa em todo o país”. —https://www.theguardian.com/environment/georgemonbiot/2009/dec/07/george-monbiot-blog-climate-denial-industry
+</p>
+
+</blockquote>
+
+<p>
+Uma indústria da negação foi criada para manter os negócios num patamar seguro, ou pelo menos para atrasar as mudanças necessárias na indústria por um tempo economicamente conveniente; pois os líderes dessa campanha de desinformação sabiam desde o começo que se era só uma questão de tempo até a mentira se tornar insustentável. Entre elas estavam os mesmos advogados e relações públicas que negaram por anos, em campanhas publicitárias e jurídicas, que o cigarro estava relacionado ao câncer, mesmo conhecendo todos os estudos demonstrando o contrário. Mesmo assim, o “dissenso” causado na comunidade científica não passou de 10%, e agora está diminuindo a cada ano.
+</p>
+
+<p>
+O aquecimento global toca num nervo muito profundo, porque o que está em jogo não é um prazer supérfluo, como comer carne ou beber cerveja ou fumar um cigarro… É a própria estrutura produtiva da civilização que causa o aquecimento global e que precisaria mudar radicalmente, pois praticamente tudo que produzimos hoje, da comida ao iPhone, depende de combustível fóssil e emissão de gases que alteram o clima. Em outras palavras, depende de energia barata e esgotamento de certos recursos.
+</p>
+
+<p>
+Com o negacionismo convencional dos anos 90 entrando numa crise insuperável, surgem dois novos tipos de negacionismo: o <strong>eco-consumismo</strong> e o <strong>apocaliptismo</strong>. Um coloca um peso incompatível nas escolhas do consumidor, enquanto o outro pergunta “<em>Se o mundo vai acabar, por que se importar?</em>”.
+</p>
+
+<p>
+O eco-consumismo se aproveita da culpa e do desejo por mudança para vender ilusões de consumo sustentável ou ecológico, enquanto o apocaliptismo nos conforma a um modelo econômico que valoriza o lucro imediato e não tem tempo a perder com o futuro ou com os outros. A fachada verde se tornou difícil de manter para a maioria das indústrias, mas ela nunca foi projetada para durar.
+</p>
+
+<p>
+Por coincidência ou não, a mudança na indústria da energia tem muitos paralelos com o que ocorreu na indústria do tabaco: A estratégia de venda de cigarros mudou de modo semelhante à da venda de carros e produção de poluentes.
+</p>
+
+<p>
+Nós temos hoje um mercado “alternativo” de tabaco, falsamente identificado como mais natural ou mesmo “ecológico”: o cigarro de palha ou artesanal, que supostamente não teria tantos produtos tóxicos quanto o cigarro convencional. Porém, o palheiro é comprovadamente tão ou mais prejudicial à saúde do que o cigarro normal: ele vicia mais e aumenta os danos colaterais do tabagismo, que estavam em queda no mundo inteiro. Hoje o mercado independente ou alternativo de cigarros artesanais é um dos que mais cresce no Brasil.
+</p>
+
+<p>
+A indústria de cigarros, como a de energia, trabalha basicamente com a fina arte da negação. Mas há um outro elo nessa corrente, o extremo-conservadorismo que tem voltado à tona no mundo inteiro. Tanto Trump quanto Bolsonaro foram eleitos graças a incríveis estratégias de manipulação da informação para a negação de fatos. Eles também, não coincidentemente, são aliados ferrenhos do discurso que nega o aquecimento global.
+</p>
+<h2 id="toc2"><strong>Mas afinal, o que há de errado com um pouco mais de calor?</strong></h2>
+
+
+<p>
+A maioria das pessoas está ao menos vagamente consciente que gases como dióxido de carbono e metano produzem o chamado “efeito estufa”, e que quanto mais desses gases da atmosfera, menos o calor se dissipa, e isso significa aumento da temperatura. O problema disso não se limita a gastar mais com ar condicionado ou o derretimento das calotas polares elevando o nível do mar. Um dos principais problemas é o derretimento do <strong>pergelissolo</strong> (ou permafrost). Trata-se de uma camada de solo cheia de matéria orgânica congelada que é decomposta rapidamente por bactérias e fungos quando derrete, liberando uma grande quantidade de gases do efeito estufa, o que pode iniciar uma reação em cadeia. No pergelissolo do ártico há mais do que o dobro de gases do efeito estufa do que no resto da atmosfera terrestre.
+</p>
+
+<p>
+Este dado é extremamente preocupante porque significa que poderíamos estar diante de uma bomba relógio geológica que irá alterar a atmosfera do planeta de modo imprevisível e potencialmente perigoso. O derretimento do pergelissolo é uma ameaça equivalente à guerra atômica. Este assunto é tão extremo que afeta inclusive a saúde mental das pessoas afetadas e dos pesquisadores da área.
+</p>
+
+<p>
+Enquanto isso, encontramos uma negação misturada com cinismo por parte de uma elite que não está preocupada com impacto de uma mudança dessas no mundo, mas sim em encontrar algum meio de sobreviver a este cenário apocalíptico custe o que custar. Aparentemente, tecnologias de sobrevivência em cenários hostis estão voltando à moda nos catálogos de compras dos 0,1% mais ricos. A cada dia, mais e mais pessoas e organizações estão se convencendo de que, sim, o colapso social a curto prazo é uma possibilidade real.
+</p>
+
+<blockquote>
+
+<p>
+Mudanças ambientais causadas pelo homem estão ocorrendo em uma escala e ritmo sem precedentes e ameaçam corroer as condições de que a civilização humana depende para a estabilidade, de acordo com um novo relatório que pede ações urgentes para proteger esses sistemas. — https://anarchimedia.com/2019/02/14/climate-change-and-environmental-destruction-threatens-societal-collapse
+</p>
+
+</blockquote>
+
+<blockquote>
+
+<p>
+Os principais debates políticos falharam em reconhecer que os impactos humanos no meio ambiente atingiram um estágio crítico, potencialmente corroendo as condições em que a estabilidade socioeconômica é possível. — https://www.ippr.org/research/publications/age-of-environmental-breakdown
+</p>
+
+</blockquote>
+<h2 id="toc3"><strong>O que fazer? Vamos ser propositivos</strong></h2>
+
+
+<p>
+Então esta é a parte do texto que realmente importa, certo? Não faz nenhum sentido falar tudo isso sem propor alguma coisa, já que seria apenas criticar por criticar, e isso já temos demais, não é? Pois é, não. Se você pensa assim, está apenas em outro modo de negação. Pois está de certo modo dizendo que até agora o texto não disse nada de importante. Sua ansiedade por uma proposta é na verdade um sinal de que não estava realmente aberto ao que foi dito. Você ainda não ouviu. Está como que tampando os ouvidos e dizendo: “Não importa o quanto esse problema é grave, me diga uma solução!”.
+</p>
+
+<p>
+Mas não é assim que funciona. Importa sim, saber o quão grave é o problema. E faz parte da única solução possível que você realmente ENTENDA o grau desse problema, e entenda que provavelmente, muito provavelmente, não há realmente NADA que possamos fazer, por agora. Mas não confunda isso com conformismo. Não se deixe levar pelo seu desespero, porém não trate esse problema como se fosse algo banal. Nossas ações tem consequências, e algumas vezes o médico não pode salvar seu paciente, mesmo que faça tudo ao seu alcance. É preciso ter maturidade para encarar que as consequências da civilização provavelmente não podem ser revertidas a curto prazo, e que o colapso a curto prazo, caso elas não sejam revertidas rapidamente, é uma possibilidade real. Ou seja, talvez não haja saída para a civilização. Mas isso não é o fim da linha.
+</p>
+
+<p>
+A espécie humana quase foi extinta há cerca de 70 mil anos atrás, por conta de uma erupção vulcânica que mudou a atmosfera do planeta. Segundo estudos, a população mundial chegou a apenas 10 mil. Os seres humanos são insistentes. O ser humano persiste não por causa, mas APESAR da civilização. Talvez seja preciso mudar o foco. Talvez estejamos insistindo nas coisas erradas. Insistindo em soluções tecnológicas que prometem muito mais do que cumprem. Insistindo em proteger tesouros que talvez sejam dispensáveis, enquanto agimos de modo negligente com coisas que são indispensáveis, como a vida dos povos nativos, por exemplo. É indispensável que o modo de vida originário sobreviva. Perder isso seria um fracasso total para a humanidade. Um fracasso possivelmente sem chance de remissão.
+</p>
+
+<p>
+Assim, a proposta prioritária é justamente a <strong>revisão de prioridades</strong>. O que realmente tem valor, o que realmente importa na história humana? O avanço tecno-industrial dos últimos dois séculos pode ter um peso maior do que os 200 mil anos de forrageamento? Há muitas premissas que só estamos começando a questionar agora. Afirmações insustentáveis que foram tomadas como verdade por milênios. Há uma cultura de negação do colapso desde antes da queda do primeiro império. Quanto tempo mais poderemos manter nossas ilusões de grandeza?
+</p>
+
+ </div>
+  <hr />
+  
+  <div id="impressum">
+
+    
+
+    
+    <div class="amw-impressum amw-text-source" id="source">
+    https://contraciv.noblogs.org/como-negar-o-colapso/
+    </div>
+    
+    
+
+    
+
+    
+
+    
+
+    
+
+
+  </div>
+  
+</div>
+</body>
+</html>
+
+

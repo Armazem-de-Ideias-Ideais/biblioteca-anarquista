@@ -1,0 +1,503 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="pt" lang="pt" dir="ltr">
+<head>
+  <meta http-equiv="Content-type" content="application/xhtml+xml; charset=UTF-8" />
+  <title>Anarquismo logístico e infraestruturas de resistência</title>
+  <style type="text/css">
+ <!--/*--><![CDATA[/*><!--*/
+
+
+
+
+html,body {
+	margin:0;
+	padding:0;
+	border: none;
+ 	background: transparent;
+	font-family: "CMU Serif", serif;
+    word-wrap: break-word;
+}
+
+div#thework {
+    margin-top: 3em;
+}
+
+div#thework > p {
+   margin: 0;
+   text-indent: 1em;
+   text-align: justify;
+}
+
+p.tableofcontentline {
+   margin: 0;
+}
+
+blockquote > p, li > p {
+   margin-top: 0.5em;
+   text-indent: 0em;
+   text-align: justify;
+}
+
+a {
+   color:#000000;
+   text-decoration: underline;
+}
+
+.table-of-contents a {
+   text-decoration: none;
+}
+
+
+
+
+div#page {
+   margin:20px;
+   padding:20px;
+}
+
+
+.muse-sc {
+   font-variant: small-caps;
+}
+
+.muse-sf {
+   font-family: "CMU Sans Serif",Helvetica,Arial, sans-serif;
+}
+
+pre, code {
+    font-family: "CMU Typewriter Text",Consolas, courier, monospace;
+}
+
+pre {
+    overflow: auto;
+}
+
+/* invisibles */
+span.hiddenindex, span.commentmarker, .comment, span.tocprefix, #hitme {
+    display: none
+}
+
+h1 {
+    font-size: 200%;
+    margin: .67em 0;
+    clear: both;
+}
+h2 {
+    font-size: 180%;
+    margin: .75em 0;
+    clear: both;
+}
+h3 {
+    font-size: 150%;
+    margin: .83em 0;
+    clear: both;
+}
+h4 {
+    font-size: 130%;
+    margin: 1.12em 0;
+    clear: both;
+}
+h5 {
+    font-size: 115%;
+    margin: 1.5em 0;
+    clear: both;
+}
+h6 {
+    font-size: 100%;
+    margin: 0;
+    clear: both;
+}
+
+
+
+
+
+sup, sub {
+    font-size: 80%;
+    line-height: 0;
+}
+
+/* invisibles */
+span.hiddenindex, span.commentmarker, .comment, span.tocprefix, #hitme {
+    display: none
+}
+
+.comment {
+    background: rgb(255,255,158);
+}
+
+.verse {
+    margin: 24px 48px;
+    overflow: auto;
+}
+
+table, th, td {
+    border: solid 1px black;
+    border-collapse: collapse;
+}
+
+td, th {
+    padding: 2px 5px;
+}
+
+table {
+    margin: 24px auto;
+}
+
+td, th { vertical-align: top; }
+
+caption {
+    caption-side:bottom;
+}
+
+table.markdown-style-table,
+table.markdown-style-table th,
+table.markdown-style-table td {
+    border: none;
+}
+
+table.markdown-style-table > thead > tr > th,
+table.markdown-style-table > thead > tr > td {
+    border-bottom: solid 1px black;
+}
+
+table.markdown-style-table > tfoot > tr > th,
+table.markdown-style-table > tfoot > tr > td {
+    border-top: solid 1px black;
+}
+
+table.markdown-style-table > thead > tr > td {
+    border-bottom: solid 1px black;
+}
+
+hr {
+    margin: 24px 0;
+    color: #000;
+    height: 1px;
+    background-color: #000;
+}
+
+img.embedimg {
+    max-width:90%;
+}
+div.image, div.float_image_f {
+    margin: 1em;
+    text-align: center;
+    padding: 3px;
+    background-color: white;
+}
+
+div.float_image_r {
+    float: right;
+    text-align: center;
+    margin: 1em 0 1em 1em;
+}
+
+div.float_image_l {
+    float: left;
+    text-align: center;
+    margin: 1em 1em 1em 0;
+}
+
+div.float_image_f {
+    margin-top: 3em;
+    margin-bottom: 3em;
+    clear: both;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.biblio p, .play p {
+  margin-left: 1em;
+  text-indent: -1em;
+}
+
+div.biblio, div.play {
+  padding: 24px 0;
+}
+
+div.caption {
+    padding-top: 1em;
+    text-align: center;
+}
+
+div.center {
+    text-align: center;
+    margin: 1em 0 1em 0;
+}
+
+div.right {
+    text-align: right;
+    margin: 1em 0 1em 0;
+}
+
+div.right > p {
+    margin: 0;
+}
+
+div.center > p {
+    margin: 0;
+}
+
+.toclevel1 {
+	font-weight: bold;
+	font-size:110%;
+}	
+
+.toclevel2 {
+	font-weight: bold;
+	font-size: 100%;
+    padding-left: 1em;
+}
+
+.toclevel3 {
+	font-weight: normal;
+	font-size: 90%;
+    padding-left: 2em;
+}
+
+.toclevel4 {
+	font-weight: normal;
+	font-size: 80%;
+    padding-left: 3em;
+}
+
+/* definition lists */
+
+dt {
+	font-weight: bold;
+}
+dd {
+    margin: 0;
+    padding-left: 2em;
+}
+
+/* footnotes */
+
+a.footnote, a.footnotebody {
+    font-size: 80%;
+    line-height: 0;
+    vertical-align: super;
+    text-decoration: none;
+}
+
+* + p.fnline, * + p.secondary-fnline {
+    border-top: 1px solid black;
+    padding-top: 0.5em;
+}
+
+p.fnline + p.fnline,  p.secondary-fnline + p.secondary-fnline {
+    border-top: none;
+    padding-top: 0;
+}
+
+p.fnline, p.secondary-fnline {
+    font-size: 80%;
+}
+
+/* end footnotes */
+
+div.amw-impressum {
+    margin-top: 1em;
+}
+
+div.amw-impressum-container {
+    margin-top: 10em;
+}
+
+
+@media only screen {
+  body {
+    margin: 40px auto;
+    max-width: 720px;
+    line-height: 1.6;
+    font-size: 18px;
+    color: rgb(0, 0, 0);
+    padding: 0 20px;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    line-height: 1.2;
+  }
+}
+  /*]]>*/-->
+    </style>
+</head>
+<body>
+ <div id="page">
+  
+  
+  <h2 class="amw-text-author">Jeff Shantz</h2>
+  
+  <h1 class="amw-text-title">Anarquismo logístico e infraestruturas de resistência</h1>
+  
+  
+  <h3 class="amw-text-date">2014</h3>
+  
+  
+  
+ <div id="thework">
+
+<p>
+A resistência social atingiu um certo impasse quando os Estados-nação impuseram a austeridade como regime de governança da vida social.
+</p>
+
+<p>
+Na América do Norte, os movimentos apenas reagem as crises e a organização ocorre em torno de questões bastante restritas.
+</p>
+
+<p>
+Os movimentos antiglobalização das últimas décadas, como o Occupy e os protestos de rua contra o FMI, o Banco Mundial e o G20, são geralmente apresentados como resistências espontâneas ao Estado e ao capital.
+</p>
+
+<p>
+Isto implicou no entendimento de que a sociedade guarda as sementes de sua própria destruição, que brotarão quando forem apresentados exemplos esperançosos de luta.
+</p>
+
+<p>
+Duas perspectivas forjaram esta compreensão: uma insurrecionalista que procura uma faísca (um motim, talvez) para iniciar uma revolta, explorando a raiva pré-existente, e uma pré-figurativa que procura inspirar as pessoas mostrando-lhes o “melhor caminho” através de experiências em pequena escala.
+</p>
+
+<p>
+As perspectivas insurrecionalista e pré-figurativa são acompanhadas de ativismo em movimentos e protestos. Ambas são, e têm sido pouco adequadas aos desafios colocados pelos governantes agressivamente ativos e com bons recursos.
+</p>
+
+<p>
+As abordagens baseadas em ativismo não são suficientes. Há uma diferença real entre o movimentismo e as mobilizações sociais que ocorrem nas comunidades.
+</p>
+
+<p>
+Os movimentos atuais na América do Norte estão lutando para superar o ativismo oposicionista (movimentismo) em direção à mobilização social de resistência.
+</p>
+
+<p>
+Há uma necessidade de mudar das praças públicas para os bairros. No contexto atual onde as instituições sociais oficiais entraram em colapso, como na Grécia e na Espanha, elas foram substituídas, em parte, por projetos de ajuda mútua de maior escala, mas localizados. O terreno havia sido preparado pela construção de infraestruturas de resistência antes da ocorrência das recentes revoltas de massa e serviu de base para elas.
+</p>
+
+<p>
+ <strong>PREPARAÇÃO É A CHAVE</strong>
+</p>
+
+<p>
+O apoio popular a esses movimentos vem do fato de garantirem a satisfação das necessidades básicas e de conquistarem vitórias concretas, e não do ativismo ou das faíscas insurrecionalistas.
+</p>
+
+<p>
+Muitos que se juntam àquelas iniciativas o fazem pelo desejo de encontrar comunidade ou segurança, e de obter ganhos tangíveis, em vez de primeiramente aderir aos princípios ou objetivos gerais, ou seja, acabar com o capitalismo e abolir o Estado.
+</p>
+
+<p>
+As alternativas devem, em parte, ser capazes de oferecer um senso de pertencimento, união e atender às necessidades imediatas da comunidade, ao mesmo tempo em que defendem a ideia de ir além das relações sociais estatistas e capitalistas. Essas alternativas precisam desenvolver estratégias e táticas que nos aproximem do objetivo de ir além do Estado e do capital.
+</p>
+
+<p>
+No contexto dos movimentos dos anos 1960, o escritor anarquista Paul Goodman insistiu que devemos desenvolver soluções concretas. Clínicas de saúde, escolas, fornecimento de roupas e alimentos, instalações comunitárias e recreação juvenil são alguns dos recursos essenciais que os movimentos têm efetivamente assegurado desde os projetos Pantera Negra dos anos 60 até os centros populares e anarquistas criados mais recentemente após o Katrina e os furacões Sandy nos EUA.
+</p>
+
+<p>
+Mas estes têm de vir de dentro da comunidade. As infraestruturas de resistência fornecem uma base logística para a construção de um amplo apoio. Muitas dessas infraestruturas foram destruídas ou desmobilizadas após a repressão estatal do final dos anos 60 e início dos anos 70. A “guerra contra o crime” ou “guerra contra as drogas” desempenhou um papel nisso, uma vez que a repressão policial foi dirigida precisamente a essas infraestruturas e as pessoas nelas envolvidas, de modo que as comunidades as perderam ou tiveram que redirecionar sua atenção para cuidar dos membros prejudicados pelo Estado.
+</p>
+
+<p>
+Como as infraestruturas comunitárias se desmoronam hoje em toda a América do Norte, não faltam bairros e lugares de trabalho para começarmos a atender coletivamente nossas necessidades. Lembre-se, isto não é ativismo. As ações são tomadas porque atendem a necessidades específicas, não para “despertar” as pessoas.
+</p>
+
+<p>
+A ênfase em especialistas e profissionais em sociedades capitalistas avançadas, e o domínio das burocracias administrativas desencorajam as pessoas a afirmar suas próprias capacidades para a tomada de decisão. As pessoas são condicionadas a buscar conselhos e opiniões de especialistas. Isto é ilustrado pela popularidade dos programas de palestras diurnas como Oprah, Dr. Phil, e pela profusão de literatura de autoajuda na qual os especialistas dizem às pessoas como realizar tarefas básicas da vida.
+</p>
+
+<p>
+A socióloga Heidi Rimke observa que esta é uma forma de governança ou auto-regulamentação em regimes políticos neoliberais. Como Goodman observou, isto deixa as pessoas despreparadas para experimentar a liberdade quando surgem oportunidades.
+</p>
+
+<p>
+Uma vez que as pessoas vejam as estruturas do sistema como incapazes de atender às necessidades básicas – e as alternativas se tornam disponíveis – elas terão dificuldades para romper com as infraestruturas de resistência.
+</p>
+
+<p>
+As batalhas são ganhas ou perdidas antes mesmo de serem travadas. A preparação é fundamental. Deve haver uma capacidade material (recursos, habilidades, experiências etc.) para alcançar vitórias tangíveis; precisamos ser realistas na avaliação de nossas capacidades. As pessoas precisam alcançar os resultados para ter razões para acreditar que sua própria organização e participação ativa dentro das lutas sociais melhorará suas vidas de maneira significativa. Atividades como protestos de rua não podem fazer isso; se nos organizarmos apenas para protestos, só teremos protestos.
+</p>
+
+<p>
+Os anarquistas devem ser capazes de ajudar as pessoas e suas comunidades a desenvolver habilidades para atender agora às necessidades materiais que o Estado ou o mercado não podem ou não querem atender. Ao mesmo tempo, devem oferecer espaços nos quais novas formas de relacionamento podem ser praticadas, e nos quais as perspectivas de ir além das estruturas religiosas estatais, capitalistas ou autoritárias podem ser desenvolvidas e debatidas.
+</p>
+
+<p>
+De fato, é em parte por apoiar as pessoas em suas comunidades e fornecer os recursos necessários que a Direita religiosa e as igrejas têm ultrapassado a Esquerda em partes da América do Norte, por mais que possamos lamentar suas atividades.
+</p>
+
+<p>
+Consideramos radical, no sentido de ir às raízes, o esforço para atender necessidades básicas em um contexto no qual estas são negadas ou confinadas dentro das estruturas do mercado capitalista ou de serviços estatais. Curiosamente chegamos a um ponto em que momentos raros e descontínuos (como um protesto de rua ou um confronto com a polícia) são vistos como radicais, pelo menos pelos ativistas. Estes últimos passaram a dominar a estratégia e a ação do movimento anarquista.
+</p>
+
+<p>
+As ideias e práticas anarquistas são importantes para ir além da sobrevivência dentro das condições atuais, particularmente porque a lacuna entre nossas necessidades e o atendimento a elas continua a ser sentida. Os espaços anarquistas poderiam fornecer tanto os recursos necessários quanto as perspectivas para uma mudança mais profunda, mas devem ampliar sua base.
+</p>
+
+<p>
+As classes trabalhadoras e os oprimidos precisam de oportunidades para mudar as interações econômicas interpessoais. Assim, precisamos de espaços para praticarmos a cooperação uns com os outros, em vez de sermos obrigados pelas circunstâncias econômicas ou por nossa socialização a agir de forma competitiva ou manipuladora.
+</p>
+
+<p>
+Estas práticas, e o estabelecimento de espaços para desenvolvê-las e ampliá-las, são parte do processo de mudança na forma como nos relacionamos uns com os outros (em escalas menores e maiores). Esses esforços concretos funcionam em contraste com as relações capitalistas oficiais e são o que Hakim Bey chamou de Zonas Autônomas Permanentes ou o que os socialistas da Europa nos anos 1920 e 30 chamavam de duplo poder. Para sobreviverem e serem eficazes, eles devem se expandir a partir de terrenos marginais ou subculturas, alcançando uma base mais ampla e oferecendo alternativas reais, em vez de servirem como fugas ou escapes individuais.
+</p>
+
+<p>
+Pequenos grupos não podem, apesar dos melhores desejos dos insurrecionalistas, provocar revoltas em massa ou realizar a revolução, ou construir as condições que levarão à rebelião em massa. A insurreição implica em luta armada e isso, na realidade, seria fatal para nossos movimentos neste momento. Há uma necessidade urgente de desenvolver e organizar bases de apoio logístico que possam mobilizar, apoiar e sustentar o que pode se tornar uma luta revolucionária em vez de ver o descontentamento se dissipar em insurreições ou tumultos ineficazes, mas catárticos. Os levantes e rebeliões poderiam então ser prolongados e gerar impactos mais positivos para além da transformação pessoal.
+</p>
+
+<p>
+ <strong>ANARQUIA LOGÍSTICA</strong>
+</p>
+
+<p>
+Tem sido dito que a logística determina a estratégia. Precisamos dos recursos necessários para que as estratégias tenham consistência. Para movimentos radicais, há muito trabalho logístico a ser feito. Construir infraestruturas de resistência é preparar uma capacidade logística para expandir as lutas contra o Estado e o capital que possam sustentar os efeitos de atos de dissidência ou protesto.
+</p>
+
+<p>
+Exemplos significativos vêm das retomadas e bloqueios em terras indígenas, tais como os realizados pelo povo das Seis Nações na Caledônia e os Mohawks em Tyendinaga, Ontário, Canadá, que observei enquanto prestava solidariedade. Diante de ataques armados da polícia, as pessoas das Seis Nações mobilizaram muitos membros da comunidade para retomar suas terras, casas e alimentar uma retomada contínua ao longo de vários anos, construindo infraestruturas no local para manter um espaço comunitário.
+</p>
+
+<p>
+Eles contaram com as habilidades e recursos das pessoas enraizadas na comunidade que os compartilharam como parte da luta. Em Tyendinaga, as hortas comunitárias e a prática no fornecimento de alimentos ajudaram a sustentar os esforços para bloquear os projetos de extração de recursos naturais.
+</p>
+
+<p>
+A necessidade de preparação e infraestruturas confiáveis é urgente. Portanto, também são os trabalhos para reunir militantes muitas vezes isolados. Como argumentou Paul Goodman, são necessários programas – econômicos, políticos, culturais, logísticos, que possam substituir o Estado e o capital em vez de simplesmente se opor. Em sua opinião, a mudança do programa para o protesto no “ativismo” está condenada a perder. São necessárias muitas infraestruturas amplas, principalmente nas frações oprimidas da classe trabalhadora. Não basta se engajar em trabalhos de agitação, como parece razoável em períodos de desmobilização.
+</p>
+
+<p>
+A insurreição sem preparação, sem uma base sólida, é mera fantasia.
+</p>
+
+ </div>
+  <hr />
+  
+  <div id="impressum">
+
+    
+
+    
+    <div class="amw-impressum amw-text-source" id="source">
+    https://terrasemamos.wordpress.com/2021/01/27/jeff-shantz-anarquismo-logistico-e-infraestruturas-de-resistencia/
+    </div>
+    
+    
+
+    
+
+    
+
+    
+
+    
+
+
+  </div>
+  
+</div>
+</body>
+</html>
+
+

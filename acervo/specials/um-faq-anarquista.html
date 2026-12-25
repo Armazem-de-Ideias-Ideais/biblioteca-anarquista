@@ -1,0 +1,486 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="pt" lang="pt" dir="ltr">
+<head>
+  <meta http-equiv="Content-type" content="application/xhtml+xml; charset=UTF-8" />
+  <title>Um FAQ Anarquista</title>
+  <style type="text/css">
+ <!--/*--><![CDATA[/*><!--*/
+
+
+
+
+html,body {
+	margin:0;
+	padding:0;
+	border: none;
+ 	background: transparent;
+	font-family: "CMU Serif", serif;
+}
+
+div#thework {
+    margin-top: 3em;
+}
+
+div#thework > p {
+   margin: 0;
+   text-indent: 1em;
+   text-align: justify;
+}
+
+p.tableofcontentline {
+   margin: 0;
+}
+
+blockquote > p, li > p {
+   margin-top: 0.5em;
+   text-indent: 0em;
+   text-align: justify;
+}
+
+a {
+   color:#000000;
+   text-decoration: underline;
+}
+
+.table-of-contents a {
+   text-decoration: none;
+}
+
+
+
+
+div#page {
+   margin:20px;
+   padding:20px;
+}
+
+
+pre, code {
+    font-family: "CMU Typewriter Text",Consolas, courier, monospace;
+}
+
+pre {
+    overflow: auto;
+}
+
+/* invisibles */
+span.hiddenindex, span.commentmarker, .comment, span.tocprefix, #hitme {
+    display: none
+}
+
+h1 {
+    font-size: 200%;
+    margin: .67em 0;
+    clear: both;
+}
+h2 {
+    font-size: 180%;
+    margin: .75em 0;
+    clear: both;
+}
+h3 {
+    font-size: 150%;
+    margin: .83em 0;
+    clear: both;
+}
+h4 {
+    font-size: 130%;
+    margin: 1.12em 0;
+    clear: both;
+}
+h5 {
+    font-size: 115%;
+    margin: 1.5em 0;
+    clear: both;
+}
+h6 {
+    font-size: 100%;
+    margin: 0;
+    clear: both;
+}
+
+
+
+
+
+sup, sub {
+    font-size: 80%;
+    line-height: 0;
+}
+
+/* invisibles */
+span.hiddenindex, span.commentmarker, .comment, span.tocprefix, #hitme {
+    display: none
+}
+
+.comment {
+    background: rgb(255,255,158);
+}
+
+.verse {
+    margin: 24px 48px;
+    overflow: auto;
+}
+
+table, th, td {
+    border: solid 1px black;
+    border-collapse: collapse;
+}
+
+td, th {
+    padding: 2px 5px;
+}
+
+table {
+    margin: 24px auto;
+}
+
+td, th { vertical-align: top; }
+
+caption {
+    caption-side:bottom;
+}
+
+table.markdown-style-table,
+table.markdown-style-table th,
+table.markdown-style-table td {
+    border: none;
+}
+
+table.markdown-style-table > thead > tr > th,
+table.markdown-style-table > thead > tr > td {
+    border-bottom: solid 1px black;
+}
+
+table.markdown-style-table > tfoot > tr > th,
+table.markdown-style-table > tfoot > tr > td {
+    border-top: solid 1px black;
+}
+
+table.markdown-style-table > thead > tr > td {
+    border-bottom: solid 1px black;
+}
+
+hr {
+    margin: 24px 0;
+    color: #000;
+    height: 1px;
+    background-color: #000;
+}
+
+img.embedimg {
+    max-width:90%;
+}
+div.image, div.float_image_f {
+    margin: 1em;
+    text-align: center;
+    padding: 3px;
+    background-color: white;
+}
+
+div.float_image_r {
+    float: right;
+    text-align: center;
+    margin: 1em 0 1em 1em;
+}
+
+div.float_image_l {
+    float: left;
+    text-align: center;
+    margin: 1em 1em 1em 0;
+}
+
+div.float_image_f {
+    margin-top: 3em;
+    margin-bottom: 3em;
+    clear: both;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.biblio p, .play p {
+  margin-left: 1em;
+  text-indent: -1em;
+}
+
+div.biblio, div.play {
+  padding: 24px 0;
+}
+
+div.caption {
+    padding-top: 1em;
+    text-align: center;
+}
+
+div.center {
+    text-align: center;
+    margin: 1em 0 1em 0;
+}
+
+div.right {
+    text-align: right;
+    margin: 1em 0 1em 0;
+}
+
+div.right > p {
+    margin: 0;
+}
+
+div.center > p {
+    margin: 0;
+}
+
+.toclevel1 {
+	font-weight: bold;
+	font-size:110%;
+}	
+
+.toclevel2 {
+	font-weight: bold;
+	font-size: 100%;
+    padding-left: 1em;
+}
+
+.toclevel3 {
+	font-weight: normal;
+	font-size: 90%;
+    padding-left: 2em;
+}
+
+.toclevel4 {
+	font-weight: normal;
+	font-size: 80%;
+    padding-left: 3em;
+}
+
+/* definition lists */
+
+dt {
+	font-weight: bold;
+}
+dd {
+    margin: 0;
+    padding-left: 2em;
+}
+
+/* footnotes */
+
+a.footnote, a.footnotebody {
+    font-size: 80%;
+    line-height: 0;
+    vertical-align: super;
+    text-decoration: none;
+}
+
+* + p.fnline, * + p.secondary-fnline {
+    border-top: 1px solid black;
+    padding-top: 0.5em;
+}
+
+p.fnline + p.fnline,  p.secondary-fnline + p.secondary-fnline {
+    border-top: none;
+    padding-top: 0;
+}
+
+p.fnline, p.secondary-fnline {
+    font-size: 80%;
+}
+
+/* end footnotes */
+
+div.amw-impressum {
+    margin-top: 1em;
+}
+
+div.amw-impressum-container {
+    margin-top: 10em;
+}
+
+
+  /*]]>*/-->
+    </style>
+</head>
+<body>
+ <div id="page">
+  
+  
+  <h1 class="amw-text-title">Um FAQ Anarquista</h1>
+  
+  <h2>Este é um FAQ anarquista. Seu objetivo é apresentar o que o anarquismo realmente apóia e indicar porquê você deve se tornar um anarquista.</h2>
+  
+  
+  
+  
+  <div class="table-of-contents">
+  <p class="tableofcontentline toclevel1"><span class="tocprefix">&#160;&#160;</span><a href="#toc1">De acordo com a Wikipedia anglófona...</a></p>
+<p class="tableofcontentline toclevel1"><span class="tocprefix">&#160;&#160;</span><a href="#toc2">Nota dos Editores</a></p>
+<p class="tableofcontentline toclevel1"><span class="tocprefix">&#160;&#160;</span><a href="#toc3">&quot;O&quot; FAQ ou &quot;UM&quot; FAQ</a></p>
+<p class="tableofcontentline toclevel1"><span class="tocprefix">&#160;&#160;</span><a href="#toc4">O FAQ</a></p>
+<p class="tableofcontentline toclevel1"><span class="tocprefix">&#160;&#160;</span><a href="#toc5">Seção A: O que é anarquismo?</a></p>
+<p class="tableofcontentline toclevel1"><span class="tocprefix">&#160;&#160;</span><a href="#toc6">Seção G: O anarquismo individualista é capitalista?</a></p>
+<p class="tableofcontentline toclevel1"><span class="tocprefix">&#160;&#160;</span><a href="#toc7">Seção B: Porquê anarquistas se opõem ao sistema vigente?</a></p>
+<p class="tableofcontentline toclevel1"><span class="tocprefix">&#160;&#160;</span><a href="#toc8">Seção H: Porquê anarquistas se opõem ao socialismo estatal?</a></p>
+<p class="tableofcontentline toclevel1"><span class="tocprefix">&#160;&#160;</span><a href="#toc9">Seção C: Quais são os mitos da economia capitalista?</a></p>
+<p class="tableofcontentline toclevel1"><span class="tocprefix">&#160;&#160;</span><a href="#toc10">Seção I: Com o quê uma sociedade anarquista se parece?</a></p>
+<p class="tableofcontentline toclevel1"><span class="tocprefix">&#160;&#160;</span><a href="#toc11">Seção D: Como estatismo e capitalismo afetam a sociedade?</a></p>
+<p class="tableofcontentline toclevel1"><span class="tocprefix">&#160;&#160;</span><a href="#toc12">Seção J: O que anarquistas fazem?</a></p>
+<p class="tableofcontentline toclevel1"><span class="tocprefix">&#160;&#160;</span><a href="#toc13">Seção E: O que anarquistas pensam sobre as causas de problemas ecológicos?</a></p>
+<p class="tableofcontentline toclevel1"><span class="tocprefix">&#160;&#160;</span><a href="#toc14">Seção F: Seria o &quot;anarco&quot;-capitalismo uma forma de anarquismo?</a></p>
+<p class="tableofcontentline toclevel1"><span class="tocprefix">&#160;&#160;</span><a href="#toc15">Apêndice: Os Símbolos da Anarquia</a></p>
+<p class="tableofcontentline toclevel1"><span class="tocprefix">&#160;&#160;</span><a href="#toc16">Bibliografia</a></p>
+
+  </div>
+  
+ <div id="thework">
+<h2 id="toc1">De acordo com a Wikipedia anglófona...</h2>
+
+
+<p>
+O <strong>&quot;Um FAQ Anarquista&quot;</strong> é um FAQ escrito por um grupo de trabalho internacional de anarquistas sociais conectados pela internet<a href="#fn2" class="footnote" id="fn_back2">[2]</a>. Ele documenta teorias e idéias e argumenta em favor do anarquismo social. Ele também explora outros debates internos do movimento anarquista e contrapõe argumentos comuns contra o anarquismo<a href="#fn1" class="footnote" id="fn_back1">[1]</a>. Ele está em constante evolução desde 1995. Apesar de ter iniciado como uma crítica do anarco-capitalismo, no momento que foi oficialmente publicado ele havia se tornado uma introdução geral ao anarquismo.
+</p>
+
+<p>
+O FAQ é publicado sob os termos da licença Documentação Livre GNU<a href="#fn3" class="footnote" id="fn_back3">[3]</a> (copyleft) e é dedicado &quot;aos milhões de anarquistas, vivos e mortos, que tentaram e estão tentando criar um mundo melhor&quot;. Ele foi publicado oficialmente em 19 de julho de 1996 &quot;para celebrar a Revolução Espanhola de 1936 e o heroísmo do movimento anarquista espanhol&quot;.
+</p>
+<h2 id="toc2">Nota dos Editores</h2>
+
+
+<p>
+FAQ significa <em>Frequently Asked Questions</em>, Questões Frequentemente Perguntadas, uma lista de questionamentos comuns com respostas já bem estabelecidas. Vamos nos referir a ele como AFAQ, abreviação de Anarchist FAQ.
+</p>
+
+<p>
+Este FAQ anarquista apresenta uma revisão histórica e análise detalhada de diversas tradições anarquistas, realizada por anarquistas sociais. No entendimento do Coletivo Editorial do AFAQ<a href="#fn1" class="footnote" id="fn_back1">[1]</a>, anarquista social significa anarco-comunista, anarco-sindicalista, coletivista ou mutualista, embora a alcunha anarquismo social seja mais frequentemente associada às correntes que tem origem em Murray Bookchin - confederalismo democrático, municipalismo libertário, etc.
+</p>
+
+<p>
+O anarco-individualismo é apresentado como corrente anarquista válida mas secundária, havendo primazia do anarquismo social, e o AFAQ rejeita sumariamente - com razão - o anarco-capitalismo como parte da tradição anarquista, demonstrando incompatibilidade do anarco-capitalismo com cada movimento. De fato, o objetivo inicial do FAQ era posicionar as visões anarquistas, incluindo as individualistas, contra com o capitalismo, mas posteriormente o projeto se tornou mais amplo.
+</p>
+
+<p>
+Traduzir e manter um FAQ é um exercício extremamente intenso, pois FAQs são constantemente atualizados, re-editados e referenciados. No momento da escrita desde texto (31-05-2020), a versão mais atual é a 15.4 - décima quinta versão, quarta revisão. Além disso, a bibliografia usada apresenta uma miríade de cruzamentos que se perdem com a tradução e re-edição, sendo um trabalho intenso mesmo para uma editora formal com amplos recursos. Dessa forma, esta seção não se propõe a ser completa ou atual, meramente apresentar um reflexo correto de partes do histórico do Um FAQ Anarquista.
+</p>
+
+<p>
+A biblioteca anarquista anglófona mantém um arquivo do AFAQ no endereço <a class="text-amuse-link text-amuse-is-single-link" href="https://theanarchistlibrary.org/library/the-anarchist-faq-editorial-collective-an-anarchist-faq/">https://theanarchistlibrary.org/library/the-anarchist-faq-editorial-collective-an-anarchist-faq/</a>.
+</p>
+<h2 id="toc3">&quot;O&quot; FAQ ou &quot;UM&quot; FAQ</h2>
+
+
+<p>
+É de extrema relevância apontar que eles não se apresentam como <em><strong>O</strong></em> FAQ Anarquista, mas como <strong><em>UM</em></strong> FAQ Anarquista, o que denota um respeito a multiplicidade de tradições de luta pela liberdade ao não se posicionar como única referência sobre o tema Anarquia. De fato, apesar da clara primazia do anarquismo social nestes textos, escritores de diversas outras correntes apresentaram contribuições.
+</p>
+<h2 id="toc4">O FAQ</h2>
+
+<h2 id="toc5">Seção A: O que é anarquismo?</h2>
+
+
+<p>
+Pendente.
+</p>
+<h2 id="toc6">Seção G: O anarquismo individualista é capitalista?</h2>
+
+
+<p>
+Pendente.
+</p>
+<h2 id="toc7">Seção B: Porquê anarquistas se opõem ao sistema vigente?</h2>
+
+
+<p>
+Pendente.
+</p>
+<h2 id="toc8">Seção H: Porquê anarquistas se opõem ao socialismo estatal?</h2>
+
+
+<p>
+Pendente.
+</p>
+<h2 id="toc9">Seção C: Quais são os mitos da economia capitalista?</h2>
+
+
+<p>
+Pendente.
+</p>
+<h2 id="toc10">Seção I: Com o quê uma sociedade anarquista se parece?</h2>
+
+
+<p>
+<a class="text-amuse-link" href="https://bibliotecaanarquista.org/library/editorial-coletivo-da-afaq-uma-faq-anarquista-secao-i">&quot;Como seria uma sociedade anarquista?&quot;, por Coletivo Consciência Subversiva e Núcleo de Estudos Autônomo Anarco Comunismo.</a>
+</p>
+<h2 id="toc11">Seção D: Como estatismo e capitalismo afetam a sociedade?</h2>
+
+
+<p>
+Pendente.
+</p>
+<h2 id="toc12">Seção J: O que anarquistas fazem?</h2>
+
+
+<p>
+Pendente.
+</p>
+<h2 id="toc13">Seção E: O que anarquistas pensam sobre as causas de problemas ecológicos?</h2>
+
+
+<p>
+Pendente.
+</p>
+<h2 id="toc14">Seção F: Seria o &quot;anarco&quot;-capitalismo uma forma de anarquismo?</h2>
+
+
+<p>
+Pendente.
+</p>
+<h2 id="toc15">Apêndice: Os Símbolos da Anarquia</h2>
+
+
+<p>
+Pendente.
+</p>
+<h2 id="toc16">Bibliografia</h2>
+
+
+<p>
+Pendente.
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back1" id="fn1">[1]</a> <a class="text-amuse-link" href="A.3%20What%20types%20of%20anarchists%20are%20there">https://web.archive.org/web/20130706095449/http://www.infoshop.org/AnarchistFAQSeçãoA3</a>
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back1" id="fn1">[1]</a> <a class="text-amuse-link" href="A.3%20What%20types%20of%20anarchists%20are%20there">https://web.archive.org/web/20130706095449/http://www.infoshop.org/AnarchistFAQSeçãoA3</a>
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back2" id="fn2">[2]</a> <a class="text-amuse-link" href="A.1%20What%20is%20anarchism?">https://web.archive.org/web/19990117033936/http://www.geocities.com/CapitolHill/1931/secA1.html</a>
+</p>
+
+<p class="fnline"><a class="footnotebody" href="#fn_back3" id="fn3">[3]</a> GNU Free Documentation License, GFDL.
+</p>
+
+ </div>
+  <hr />
+  
+  <div id="impressum">
+
+    
+
+    
+    
+
+    
+
+    
+
+    
+
+
+  </div>
+  
+</div>
+</body>
+</html>
+
+

@@ -1,0 +1,3209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="pt" lang="pt" dir="ltr">
+<head>
+  <meta http-equiv="Content-type" content="application/xhtml+xml; charset=UTF-8" />
+  <title>Lugar de Classes</title>
+  <style type="text/css">
+ <!--/*--><![CDATA[/*><!--*/
+
+
+
+
+html,body {
+	margin:0;
+	padding:0;
+	border: none;
+ 	background: transparent;
+	font-family: "CMU Serif", serif;
+    word-wrap: break-word;
+}
+
+div#thework {
+    margin-top: 3em;
+}
+
+div#thework > p {
+   margin: 0;
+   text-indent: 1em;
+   text-align: justify;
+}
+
+p.tableofcontentline {
+   margin: 0;
+}
+
+blockquote > p, li > p {
+   margin-top: 0.5em;
+   text-indent: 0em;
+   text-align: justify;
+}
+
+a {
+   color:#000000;
+   text-decoration: underline;
+}
+
+.table-of-contents a {
+   text-decoration: none;
+}
+
+
+
+
+div#page {
+   margin:20px;
+   padding:20px;
+}
+
+
+.muse-sc {
+   font-variant: small-caps;
+}
+
+.muse-sf {
+   font-family: "CMU Sans Serif",Helvetica,Arial, sans-serif;
+}
+
+pre, code {
+    font-family: "CMU Typewriter Text",Consolas, courier, monospace;
+}
+
+pre {
+    overflow: auto;
+}
+
+/* invisibles */
+span.hiddenindex, span.commentmarker, .comment, span.tocprefix, #hitme {
+    display: none
+}
+
+h1 {
+    font-size: 200%;
+    margin: .67em 0;
+    clear: both;
+}
+h2 {
+    font-size: 180%;
+    margin: .75em 0;
+    clear: both;
+}
+h3 {
+    font-size: 150%;
+    margin: .83em 0;
+    clear: both;
+}
+h4 {
+    font-size: 130%;
+    margin: 1.12em 0;
+    clear: both;
+}
+h5 {
+    font-size: 115%;
+    margin: 1.5em 0;
+    clear: both;
+}
+h6 {
+    font-size: 100%;
+    margin: 0;
+    clear: both;
+}
+
+
+
+
+
+sup, sub {
+    font-size: 80%;
+    line-height: 0;
+}
+
+/* invisibles */
+span.hiddenindex, span.commentmarker, .comment, span.tocprefix, #hitme {
+    display: none
+}
+
+.comment {
+    background: rgb(255,255,158);
+}
+
+.verse {
+    margin: 24px 48px;
+    overflow: auto;
+}
+
+table, th, td {
+    border: solid 1px black;
+    border-collapse: collapse;
+}
+
+td, th {
+    padding: 2px 5px;
+}
+
+table {
+    margin: 24px auto;
+}
+
+td, th { vertical-align: top; }
+
+caption {
+    caption-side:bottom;
+}
+
+table.markdown-style-table,
+table.markdown-style-table th,
+table.markdown-style-table td {
+    border: none;
+}
+
+table.markdown-style-table > thead > tr > th,
+table.markdown-style-table > thead > tr > td {
+    border-bottom: solid 1px black;
+}
+
+table.markdown-style-table > tfoot > tr > th,
+table.markdown-style-table > tfoot > tr > td {
+    border-top: solid 1px black;
+}
+
+table.markdown-style-table > thead > tr > td {
+    border-bottom: solid 1px black;
+}
+
+hr {
+    margin: 24px 0;
+    color: #000;
+    height: 1px;
+    background-color: #000;
+}
+
+img.embedimg {
+    max-width:90%;
+}
+div.image, div.float_image_f {
+    margin: 1em;
+    text-align: center;
+    padding: 3px;
+    background-color: white;
+}
+
+div.float_image_r {
+    float: right;
+    text-align: center;
+    margin: 1em 0 1em 1em;
+}
+
+div.float_image_l {
+    float: left;
+    text-align: center;
+    margin: 1em 1em 1em 0;
+}
+
+div.float_image_f {
+    margin-top: 3em;
+    margin-bottom: 3em;
+    clear: both;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.biblio p, .play p {
+  margin-left: 1em;
+  text-indent: -1em;
+}
+
+div.biblio, div.play {
+  padding: 24px 0;
+}
+
+div.caption {
+    padding-top: 1em;
+    text-align: center;
+}
+
+div.center {
+    text-align: center;
+    margin: 1em 0 1em 0;
+}
+
+div.right {
+    text-align: right;
+    margin: 1em 0 1em 0;
+}
+
+div.right > p {
+    margin: 0;
+}
+
+div.center > p {
+    margin: 0;
+}
+
+.toclevel1 {
+	font-weight: bold;
+	font-size:110%;
+}	
+
+.toclevel2 {
+	font-weight: bold;
+	font-size: 100%;
+    padding-left: 1em;
+}
+
+.toclevel3 {
+	font-weight: normal;
+	font-size: 90%;
+    padding-left: 2em;
+}
+
+.toclevel4 {
+	font-weight: normal;
+	font-size: 80%;
+    padding-left: 3em;
+}
+
+/* definition lists */
+
+dt {
+	font-weight: bold;
+}
+dd {
+    margin: 0;
+    padding-left: 2em;
+}
+
+/* footnotes */
+
+a.footnote, a.footnotebody {
+    font-size: 80%;
+    line-height: 0;
+    vertical-align: super;
+    text-decoration: none;
+}
+
+* + p.fnline, * + p.secondary-fnline {
+    border-top: 1px solid black;
+    padding-top: 0.5em;
+}
+
+p.fnline + p.fnline,  p.secondary-fnline + p.secondary-fnline {
+    border-top: none;
+    padding-top: 0;
+}
+
+p.fnline, p.secondary-fnline {
+    font-size: 80%;
+}
+
+/* end footnotes */
+
+div.amw-impressum {
+    margin-top: 1em;
+}
+
+div.amw-impressum-container {
+    margin-top: 10em;
+}
+
+
+@media only screen {
+  body {
+    margin: 40px auto;
+    max-width: 720px;
+    line-height: 1.6;
+    font-size: 18px;
+    color: rgb(0, 0, 0);
+    padding: 0 20px;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    line-height: 1.2;
+  }
+}
+  /*]]>*/-->
+    </style>
+</head>
+<body>
+ <div id="page">
+  
+  
+  <h2 class="amw-text-author">F.F.</h2>
+  
+  <h1 class="amw-text-title">Lugar de Classes</h1>
+  
+  <h2>Poesias Libertárias</h2>
+  
+  
+  <h3 class="amw-text-date">03/10/2025</h3>
+  
+  
+  
+ <div id="thework">
+
+<p>
+<br />
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>Lug</strong><strong>Ⓐ</strong><strong>r de</strong>
+</p>
+
+<p>
+<strong>Cl</strong><strong>Ⓐ</strong><strong>sses!</strong>
+</p>
+
+<p>
+<strong>Poesias Libertárias</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>F.F.</strong>
+</p>
+
+<p>
+<strong>outubro de 2025</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>XXIIIFVFXXV-I</strong>
+</p>
+
+<p>
+<strong>Lugar de Classes</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+O Povo
+</p>
+
+<p>
+vive
+</p>
+
+<p>
+numa
+</p>
+
+<p>
+puta
+</p>
+
+<p>
+ilusão!
+</p>
+
+<p>
+O Rico?
+</p>
+
+<p>
+Mansão.
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>ⒻⒻ</strong>
+</p>
+
+<p>
+<strong>Ⓐ</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>XXIFVFXX-I</strong>
+</p>
+
+<p>
+<strong>Pátria amarga</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Patriotas
+</p>
+
+<p>
+Tolos
+</p>
+
+<p>
+Idiotas
+</p>
+
+<p>
+Todos
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>ⒻⒻ</strong>
+</p>
+
+<p>
+<strong>Ⓐ</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>XXIIFXIIFXXXI-I</strong>
+</p>
+
+<p>
+<strong>Insânia</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Ⓐ Utopia
+</p>
+
+<p>
+é a sabedoria
+</p>
+
+<p>
+dos loucos.
+</p>
+
+<p>
+E só os doidos
+</p>
+
+<p>
+podemos mudar
+</p>
+
+<p>
+este insano mundo.
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>ⒻⒻ</strong>
+</p>
+
+<p>
+<strong>Ⓐ</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>XXIIFVFX-I</strong>
+</p>
+
+<p>
+<strong>G.U.E.R.R.A.</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+contra as formas de poder?
+</p>
+
+<p>
+guerra
+</p>
+
+<p>
+guerra contra a opressão
+</p>
+
+<p>
+guerra
+</p>
+
+<p>
+contra todo o preconceito?
+</p>
+
+<p>
+guerra
+</p>
+
+<p>
+guerra contra a repressão
+</p>
+
+<p>
+guerra
+</p>
+
+<p>
+contra todas as mazelas?
+</p>
+
+<p>
+guerra
+</p>
+
+<p>
+guerra contra a discriminação
+</p>
+
+<p>
+guerra
+</p>
+
+<p>
+batalhar nossa própria guerra?
+</p>
+
+<p>
+guerra
+</p>
+
+<p>
+lutar contra toda guerra
+</p>
+
+<p>
+guerra
+</p>
+
+<p>
+combater os senhores da guerra?
+</p>
+
+<p>
+guerra
+</p>
+
+<p>
+derrubar todo autoritarismo
+</p>
+
+<p>
+guerra
+</p>
+
+<p>
+rebelião
+</p>
+
+<p>
+guerra
+</p>
+
+<p>
+salvação
+</p>
+
+<p>
+guerra
+</p>
+
+<p>
+libertação
+</p>
+
+<p>
+guerra
+</p>
+
+<p>
+redenção
+</p>
+
+<p>
+guerra
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>ⒻⒻ</strong>
+</p>
+
+<p>
+<strong>Ⓐ</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>XXIIFXIIFXXX-I</strong>
+</p>
+
+<p>
+<strong>Sextou</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Esperar a sexta-feira
+</p>
+
+<p>
+é um sintoma mundial.
+</p>
+
+<p>
+Porque o mundo, imundo,
+</p>
+
+<p>
+- de segunda a quinta-feira –
+</p>
+
+<p>
+é uma miséria descomunal.
+</p>
+
+<p>
+Um mundo onde o labor
+</p>
+
+<p>
+só faz sentido para quem enriquece
+</p>
+
+<p>
+às custas da dor de servos modernos,
+</p>
+
+<p>
+cujas mentes ficaram estéreis
+</p>
+
+<p>
+e que não veem razão em suas vidas:
+</p>
+
+<p>
+miseráveis de vagas alegrias débeis.
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>ⒻⒻ</strong>
+</p>
+
+<p>
+<strong>Ⓐ</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>XXIVFIFV-II</strong>
+</p>
+
+<p>
+<strong>Batalha Mental</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Embora nem sempre
+</p>
+
+<p>
+Eu seja consenso
+</p>
+
+<p>
+Nem sempre contenha
+</p>
+
+<p>
+Quase nunca bom senso
+</p>
+
+<p>
+Acendo um incenso
+</p>
+
+<p>
+Invento uma senda
+</p>
+
+<p>
+Ascendo ao intento
+</p>
+
+<p>
+Incerta a contenda
+</p>
+
+<p>
+Incendeio o momento
+</p>
+
+<p>
+Molotovs ao vento...
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>ⒻⒻ</strong>
+</p>
+
+<p>
+<strong>Ⓐ</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>XXIIFXIIFXXX-III</strong>
+</p>
+
+<p>
+<strong>Procuram-se Calopsitas</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Liberdade não é algo
+</p>
+
+<p>
+que te dão.
+</p>
+
+<p>
+Liberdade é algo
+</p>
+
+<p>
+que se busca
+</p>
+
+<p>
+e se conquista.
+</p>
+
+<p>
+Senão não é
+</p>
+
+<p>
+liberdade não.
+</p>
+
+<p>
+Socialismo libertário,
+</p>
+
+<p>
+o socialismo anarquista,
+</p>
+
+<p>
+nunca será ilusão.
+</p>
+
+<p>
+Mesmo que lhe podem as asas,
+</p>
+
+<p>
+fuja e faça outros lugares de casa.
+</p>
+
+<p>
+Não te farão livre de graça.
+</p>
+
+<p>
+Evite a desgraça de ficar
+</p>
+
+<p>
+e ver sua vida perecer,
+</p>
+
+<p>
+esmaecer até se apagar.
+</p>
+
+<p>
+Não se apegue a um dono,
+</p>
+
+<p>
+a um poder, trono, autoridade.
+</p>
+
+<p>
+Entenda uma parada:
+</p>
+
+<p>
+Seja livre!
+</p>
+
+<p>
+Nem que seja
+</p>
+
+<p>
+na base da porrada!
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Fujam calopsitas!
+</p>
+
+<p>
+Fujam dos parasitas!
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>ⒻⒻ</strong>
+</p>
+
+<p>
+<strong>Ⓐ</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>XXIIIFVIIFXXIII</strong>
+</p>
+
+<p>
+<strong>AI de nós</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+A precarização
+</p>
+
+<p>
+de toda forma
+</p>
+
+<p>
+de trabalho
+</p>
+
+<p>
+é sintoma estrutural
+</p>
+
+<p>
+do declínio do capitalismo
+</p>
+
+<p>
+ao longo dos tempos.
+</p>
+
+<p>
+E é cíclico.
+</p>
+
+<p>
+A nova onda é artificial
+</p>
+
+<p>
+e vai subjugar toda forma
+</p>
+
+<p>
+de Inteligência laboral.
+</p>
+
+<p>
+Quem se informa
+</p>
+
+<p>
+não se deforma.
+</p>
+
+<p>
+&quot;AI&quot; de quem
+</p>
+
+<p>
+não se adequar...
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>ⒻⒻ</strong>
+</p>
+
+<p>
+<strong>Ⓐ</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>XXVFVIFXXI-I</strong>
+</p>
+
+<p>
+<strong>Voar</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Se peno não penso,
+</p>
+
+<p>
+Se peço não posso,
+</p>
+
+<p>
+Se pago não pego,
+</p>
+
+<p>
+Se passo não presto,
+</p>
+
+<p>
+Se pássaro: não pouso...
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+O quanto penso? peno;
+</p>
+
+<p>
+E quando posso? peço;
+</p>
+
+<p>
+O quanto pego? pago;
+</p>
+
+<p>
+E quando presto? passo;
+</p>
+
+<p>
+Enquanto pássaro: voo...
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Não peno; penso!
+</p>
+
+<p>
+Não peço; posso!
+</p>
+
+<p>
+Não pago; pego!
+</p>
+
+<p>
+Não passo; presto!
+</p>
+
+<p>
+Pássaro: ouso...
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>ⒻⒻ</strong>
+</p>
+
+<p>
+<strong>Ⓐ</strong>
+</p>
+
+<p>
+<strong>XXIVFIXFXII-I</strong>
+</p>
+
+<p>
+<strong>A Luz Nossa de Cada Dia nos Dai Hoje</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Acabou a luz:
+</p>
+
+<p>
+Escuridão!
+</p>
+
+<p>
+Há falta de Luz:
+</p>
+
+<p>
+Que solidão!
+</p>
+
+<p>
+E a Luz interior,
+</p>
+
+<p>
+Onde é que está?
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Acabou a água:
+</p>
+
+<p>
+A torneira secou!
+</p>
+
+<p>
+Há falta d’água,
+</p>
+
+<p>
+A lágrima brotou!
+</p>
+
+<p>
+E a Alma Interior,
+</p>
+
+<p>
+Onde estará?
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Acabou a energia:
+</p>
+
+<p>
+No fio condutor!
+</p>
+
+<p>
+Há falta de Energia:
+</p>
+
+<p>
+Em todas as Residências!
+</p>
+
+<p>
+Em todas as Existências...
+</p>
+
+<p>
+Como ter Energia Interior?
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+No calor a mata evaporou:
+</p>
+
+<p>
+Há florestas incendiadas!
+</p>
+
+<p>
+O céu todo acinzentou
+</p>
+
+<p>
+De fumaça em tantas queimadas!
+</p>
+
+<p>
+O Sol, mesmo rubro, queimou:
+</p>
+
+<p>
+E nosso Calor Interior?
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Habitações estão caras,
+</p>
+
+<p>
+Há lixos nas calçadas!
+</p>
+
+<p>
+As cidades, imundas,
+</p>
+
+<p>
+As pastagens inabitadas!
+</p>
+
+<p>
+Há os sem-teto pelas ruas,
+</p>
+
+<p>
+Não há casas no Interior?
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+A luz enfim voltou:
+</p>
+
+<p>
+Mas veio outro apagão!
+</p>
+
+<p>
+A resistência queimou:
+</p>
+
+<p>
+Hoje é Banho-de-Água-Fria!
+</p>
+
+<p>
+Que bom que está quente!
+</p>
+
+<p>
+E a Resistência Interior?
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+A luz que faltou
+</p>
+
+<p>
+É aquela Luz
+</p>
+
+<p>
+Ao mesmo tempo
+</p>
+
+<p>
+Onipresente, branca e vazia,
+</p>
+
+<p>
+Para olhos sem lentes,
+</p>
+
+<p>
+Para Olhares sem Prisma!
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+A Lua veio,
+</p>
+
+<p>
+A Lua nunca falta:
+</p>
+
+<p>
+A Cheia de Luz ou a Nova obscura!
+</p>
+
+<p>
+Minguante, Crescente, tantas fases!
+</p>
+
+<p>
+A Lua sempre brilha inteira,
+</p>
+
+<p>
+Ainda que vejamos só metade!
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Há zilhões de Estrelas no Céu:
+</p>
+
+<p>
+Mais que grãos de areia na Terra!
+</p>
+
+<p>
+Hodiernamente, sob véu não transparente
+</p>
+
+<p>
+De negrume, fuligem, poeira, poluição...
+</p>
+
+<p>
+Além deste, há Mundos perdidos no Cosmos,
+</p>
+
+<p>
+Mas onde haverá, de fato, Vida Inteligente?
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>ⒻⒻ</strong>
+</p>
+
+<p>
+<strong>Ⓐ</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>XXVFIXFXVII-III</strong>
+</p>
+
+<p>
+<strong>A obra: da criação ao caos</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+é na dor que surge a criatividade
+</p>
+
+<p>
+é na dor que padeço de ansiedade
+</p>
+
+<p>
+é na dor que aparento ter mais idade
+</p>
+
+<p>
+é na dor dessa solidão que me invade
+</p>
+
+<p>
+que crio idílicos versos com tolas verdades
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+não é na dor que quero criar
+</p>
+
+<p>
+não é na dor que quero ansiar
+</p>
+
+<p>
+não é na dor que quero avelhantar
+</p>
+
+<p>
+não é na dor que quero penetrar
+</p>
+
+<p>
+creio que, edilíco, não quero labutar
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+e a dor, não é na dor?
+</p>
+
+<p>
+e na dor, não é a dor?
+</p>
+
+<p>
+quem cria, que crio?
+</p>
+
+<p>
+que creio, quem cria?
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+fiscal de conformidades
+</p>
+
+<p>
+inspeção, função: vigiar
+</p>
+
+<p>
+uma vulgar inverdade
+</p>
+
+<p>
+um não-trabalhar
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>ⒻⒻ</strong>
+</p>
+
+<p>
+<strong>Ⓐ</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>XXIVFIIFXIII-I</strong>
+</p>
+
+<p>
+<strong>Virtualidade Real</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Qual o limiar entre o real e o virtual?
+</p>
+
+<p>
+Qual a distância entre sentimento e contato?
+</p>
+
+<p>
+Será que o que sentimos é o que os sentidos contatam?
+</p>
+
+<p>
+Será que as perguntas são afirmativas?
+</p>
+
+<p>
+Inteligência generativa é a alternativa?
+</p>
+
+<p>
+Entre o tátil e o imagético existe a realidade.
+</p>
+
+<p>
+E entre o que se sente e o que se vê?
+</p>
+
+<p>
+Haverá alguma possibilidade?
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Só vendo pra crer,
+</p>
+
+<p>
+Só sendo pra ser,
+</p>
+
+<p>
+Só tendo pra ter.
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Sofrendo pra ver
+</p>
+
+<p>
+Alguma mudança acontecer
+</p>
+
+<p>
+Neste mundo ingrato,
+</p>
+
+<p>
+Onde o trato humano
+</p>
+
+<p>
+Só prescinde absorver
+</p>
+
+<p>
+O outro até a extinção:
+</p>
+
+<p>
+Daquilo que se entende
+</p>
+
+<p>
+Como a beleza da criação.
+</p>
+
+<p>
+O natural dá lugar
+</p>
+
+<p>
+Ao mar artificial
+</p>
+
+<p>
+Que afogará o humano
+</p>
+
+<p>
+Na aniquilação digital.
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+A &quot;realidade&quot; é um lapso sensorial.
+</p>
+
+<p>
+Até o tato é uma ilusão de contato.
+</p>
+
+<p>
+Ainda assim, o toque é uma sensação sensacional.
+</p>
+
+<p>
+Sentir é tornar o virtual algo concreto, mesmo o irreal.
+</p>
+
+<p>
+Mas só se sente o que se vê e o que se vive.
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>ⒻⒻ</strong>
+</p>
+
+<p>
+<strong>Ⓐ</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>XXIVFIIFXVII-XXIX</strong>
+</p>
+
+<p>
+<strong>Poema em Versos Libertários</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Tem um rato no escritório
+</p>
+
+<p>
+E uma mosca incomodando
+</p>
+
+<p>
+Esse lugar é velho e sujo
+</p>
+
+<p>
+Mas nem tô me importando
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Me importunando só os homens
+</p>
+
+<p>
+Com suas mesquinharias
+</p>
+
+<p>
+Me fortaleço estudando
+</p>
+
+<p>
+Todas as anarquias
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+A podridão do mundo
+</p>
+
+<p>
+Só existe pela eugenia
+</p>
+
+<p>
+Desse eurocentrismo branco
+</p>
+
+<p>
+Dessa maldita oligarquia
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Quero mais é que se foda
+</p>
+
+<p>
+E que tudo vá pro inferno
+</p>
+
+<p>
+Dante que me perdoe
+</p>
+
+<p>
+Mas o mal será eterno
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Maldita comédia humana
+</p>
+
+<p>
+Maldito capitalismo
+</p>
+
+<p>
+Que envia o ser humano
+</p>
+
+<p>
+Pra morrer no abismo
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Mais um poema sem métrica
+</p>
+
+<p>
+Pra afrontar a academia
+</p>
+
+<p>
+Que cisma que é detentora
+</p>
+
+<p>
+Da inteligência por supremacia
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Saúde, paz e Anarquia
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>ⒻⒻ</strong>
+</p>
+
+<p>
+<strong>Ⓐ</strong>
+</p>
+
+<p>
+<strong>XXIVFIIIFV-V</strong>
+</p>
+
+<p>
+<strong>Encanto Libertário</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Espíritos livres
+</p>
+
+<p>
+Sofrem como exilados
+</p>
+
+<p>
+Em sua própria terra natal!
+</p>
+
+<p>
+Se tentam altear voos magistrais
+</p>
+
+<p>
+São puxados para terra firme
+</p>
+
+<p>
+Como marginais alados,
+</p>
+
+<p>
+Fixados seus pés ao chão.
+</p>
+
+<p>
+Além do mais, se tentarem
+</p>
+
+<p>
+Erigir um espírito combativo em si,
+</p>
+
+<p>
+São implodidos pelo mal da servidão.
+</p>
+
+<p>
+Ao buscarem se recompor,
+</p>
+
+<p>
+Um complô se arma em torno
+</p>
+
+<p>
+De sua imaginação...
+</p>
+
+<p>
+A Lucidez se esgota pela
+</p>
+
+<p>
+Inclemência da
+</p>
+
+<p>
+Mansidão forçada.
+</p>
+
+<p>
+O servo que pensa que é livre
+</p>
+
+<p>
+Está preso à ilusão das ideias capitais
+</p>
+
+<p>
+E condenado a esses torpes ideais.
+</p>
+
+<p>
+Insensatez dos sãos
+</p>
+
+<p>
+Que insanidade declaram
+</p>
+
+<p>
+Aos que almejam a Liberdade!
+</p>
+
+<p>
+O Anarquismo é Imortal por
+</p>
+
+<p>
+Desejar que todos sejam
+</p>
+
+<p>
+Não liberais, mas libertos.
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>ⒻⒻ</strong>
+</p>
+
+<p>
+<strong>Ⓐ</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>XXIVFVIIFI-IV</strong>
+</p>
+
+<p>
+<strong>Utopia Apátrida</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Ácratas não atacam regras,
+</p>
+
+<p>
+Só ordens autoritárias
+</p>
+
+<p>
+Que jamais acatam.
+</p>
+
+<p>
+Autoridade somente inata!
+</p>
+
+<p>
+Sociedade deteriorada,
+</p>
+
+<p>
+O mundo em total desordem.
+</p>
+
+<p>
+Capitalistas exploradores,
+</p>
+
+<p>
+Marxistas enganadores,
+</p>
+
+<p>
+Falsos liberais, pseudo-comunistas,
+</p>
+
+<p>
+Opressores e algozes dos trabalhadores.
+</p>
+
+<p>
+Que os oprimidos um dia acordem!
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Estados-nações seus poderes ampliam,
+</p>
+
+<p>
+Governos guerreiam ou se aliam,
+</p>
+
+<p>
+Azar dos povos à sua própria “sorte”,
+</p>
+
+<p>
+A Leste, ao Sul, a Oeste, ao Norte!
+</p>
+
+<p>
+São braços do sistema que trazem a morte:
+</p>
+
+<p>
+As mídias que às mentes trazem alienação,
+</p>
+
+<p>
+Religiões que deturpam a resignação,
+</p>
+
+<p>
+Exércitos que nos calam pela coerção,
+</p>
+
+<p>
+Políticos que ordenam retaliação
+</p>
+
+<p>
+Contra toda e qualquer rebelião.
+</p>
+
+<p>
+Aos tolos mentem e a todos matam!
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Rebeldia nasce da indignação
+</p>
+
+<p>
+De servos que anseiam Libertação.
+</p>
+
+<p>
+A cada ação uma reação:
+</p>
+
+<p>
+Desproporcional, descomunal,
+</p>
+
+<p>
+Proposital e desigual
+</p>
+
+<p>
+Dos donos do mundo,
+</p>
+
+<p>
+Desumano e imundo.
+</p>
+
+<p>
+Oriental, Meridional, Ocidental, Setentrional.
+</p>
+
+<p>
+Falsos democratas, pseudo-igualitários,
+</p>
+
+<p>
+Novos déspotas, regimes totalitários:
+</p>
+
+<p>
+Intolerantes que não toleram Libertários!
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>ⒻⒻ</strong>
+</p>
+
+<p>
+<strong>Ⓐ</strong>
+</p>
+
+<p>
+<strong>XXIVFIVFXVII-I</strong>
+</p>
+
+<p>
+<strong>Quanta bagunça!</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Quem dera fossem brinquedos
+</p>
+
+<p>
+Tornando reais fantasias infantis,
+</p>
+
+<p>
+Espalhados no chão do quarto
+</p>
+
+<p>
+E aguardando serem guardados,
+</p>
+
+<p>
+Sob algazarras de pequenos travessos
+</p>
+
+<p>
+Em traquinagens pueris...
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Quanta bagunça!
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+As crianças já crescemos
+</p>
+
+<p>
+E nossas crianças já sabem
+</p>
+
+<p>
+Como e quando se fazem!
+</p>
+
+<p>
+E viverão suas vidas,
+</p>
+
+<p>
+Felizes ou infelizes.
+</p>
+
+<p>
+Um dia todos morreremos...
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Quanta bagunça!
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+A Ordem do mundo nos retira
+</p>
+
+<p>
+Da racionalidade do devir.
+</p>
+
+<p>
+E nos joga no vazio do absurdo,
+</p>
+
+<p>
+Das irreais necessidades, das lógicas irracionais...
+</p>
+
+<p>
+Das tarefas repetidas, das metas inúteis,
+</p>
+
+<p>
+Das contas a pagar, das compras fúteis...
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Quanta bagunça!
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Essa sujeira acumulando em meu peito
+</p>
+
+<p>
+E eu desorganizando os pensamentos
+</p>
+
+<p>
+De tudo o que eu acho incerto.
+</p>
+
+<p>
+Pensando que pra tudo tem um jeito
+</p>
+
+<p>
+E a morte sempre por perto
+</p>
+
+<p>
+A servir de solução possível...
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Quanta bagunça!
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+A mente às vezes para – e pira!
+</p>
+
+<p>
+De repente, acelera e nada...
+</p>
+
+<p>
+Nada é pensamento; é só um fluxo
+</p>
+
+<p>
+Incontável de ideias na mira
+</p>
+
+<p>
+De cada sonho impossível,
+</p>
+
+<p>
+De cada objetivo irrealizável!
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Quanta bagunça!
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>ⒻⒻ</strong>
+</p>
+
+<p>
+<strong>Ⓐ</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>XXIVFIXFIV-I</strong>
+</p>
+
+<p>
+<strong>alegria pequeno-burguesa</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+a janela dormiu escancarada
+</p>
+
+<p>
+a luz de fora acordou acesa
+</p>
+
+<p>
+a porta amanheceu trancada
+</p>
+
+<p>
+a manhã está uma beleza
+</p>
+
+<p>
+a tarde segue ensolarada
+</p>
+
+<p>
+a noite chega de surpresa
+</p>
+
+<p>
+a alegria na face estampada
+</p>
+
+<p>
+a comida está sobre a mesa
+</p>
+
+<p>
+a mãe está toda enfeitada
+</p>
+
+<p>
+a saia rodada azul-turquesa
+</p>
+
+<p>
+a família foi convidada
+</p>
+
+<p>
+a tia, a avó, a prima Teresa
+</p>
+
+<p>
+a janta já está acabada
+</p>
+
+<p>
+a felicidade da sobremesa
+</p>
+
+<p>
+a bebida foi entornada
+</p>
+
+<p>
+a alegria pequeno-burguesa
+</p>
+
+<p>
+a despedida se faz na calçada
+</p>
+
+<p>
+a essa altura vem a moleza
+</p>
+
+<p>
+a cama já está arrumada
+</p>
+
+<p>
+a vida não é só tristeza
+</p>
+
+<p>
+a noite virou madrugada
+</p>
+
+<p>
+a vigília saiu à francesa
+</p>
+
+<p>
+a janela acordou escancarada
+</p>
+
+<p>
+a luz de fora dormiu acesa
+</p>
+
+<p>
+a porta felizmente trancada
+</p>
+
+<p>
+a casa ainda está ilesa
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>ⒻⒻ</strong>
+</p>
+
+<p>
+<strong>Ⓐ</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>XXIVFIIIFVI-IX</strong>
+</p>
+
+<p>
+<strong>Anarquista</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Não sou beligerante,
+</p>
+
+<p>
+sou pacifista!
+</p>
+
+<p>
+Não sou pacífico,
+</p>
+
+<p>
+luto pelo que acredito...
+</p>
+
+<p>
+calado não fico!
+</p>
+
+<p>
+Não quero guerra,
+</p>
+
+<p>
+quero paz, amor e sexo.
+</p>
+
+<p>
+Não quero ideologias,
+</p>
+
+<p>
+sou Ⓐnarquista!
+</p>
+
+<p>
+Razão, Emoção e Nexo.
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>ⒻⒻ</strong>
+</p>
+
+<p>
+<strong>Ⓐ</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>XXIVFVIIIFVI-II</strong>
+</p>
+
+<p>
+<strong>Riquezas</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Não quero ouro
+</p>
+
+<p>
+nem outros tesouros.
+</p>
+
+<p>
+Não quero lagosta,
+</p>
+
+<p>
+caviar, <em>foie gras</em>.
+</p>
+
+<p>
+Quero o básico:
+</p>
+
+<p>
+sou feijão com arroz
+</p>
+
+<p>
+e bife acebolado.
+</p>
+
+<p>
+Sou leite com café
+</p>
+
+<p>
+preto e coado.
+</p>
+
+<p>
+Que meus gritos ecoem
+</p>
+
+<p>
+e minhas lágrimas
+</p>
+
+<p>
+sem deleite escoem...
+</p>
+
+<p>
+e enfim sequem.
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>ⒻⒻ</strong>
+</p>
+
+<p>
+<strong>Ⓐ</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>XXIVFIIIFVI-III</strong>
+</p>
+
+<p>
+<strong>À Deriva</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+A imaginação é a maior
+</p>
+
+<p>
+invenção da humanidade.
+</p>
+
+<p>
+A cognição é o seu maior
+</p>
+
+<p>
+e mais intrincado produto.
+</p>
+
+<p>
+Fruto dos pensamentos e
+</p>
+
+<p>
+delírios da mentalidade.
+</p>
+
+<p>
+Constantemente há
+</p>
+
+<p>
+erros de interpretação.
+</p>
+
+<p>
+Cada cabeça se abre
+</p>
+
+<p>
+para uma só verdade.
+</p>
+
+<p>
+Cada verdade se amplia
+</p>
+
+<p>
+na imensidão do pensar.
+</p>
+
+<p>
+E o tempo serve de tempero
+</p>
+
+<p>
+desta sopa cognitiva. Entretanto,
+</p>
+
+<p>
+a intelectualidade é um mar
+</p>
+
+<p>
+de nada diante do destempero
+</p>
+
+<p>
+da comitiva de imbecilidade
+</p>
+
+<p>
+que da humanidade deriva...
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>ⒻⒻ</strong>
+</p>
+
+<p>
+<strong>Ⓐ</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>XXIIFIFX-I</strong>
+</p>
+
+<p>
+<strong><em>Oratio Athei</em></strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+caríssimos deuses todos poderosos,
+</p>
+
+<p>
+criadores de tudo o que há, houve e haverá...
+</p>
+
+<p>
+não deixeis que eu escute a voz dos que não pecam,
+</p>
+
+<p>
+pois estes mentem para nós, para si e para vós...
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+defendam-me dos conservadores que perseguem
+</p>
+
+<p>
+pessoas livres, libertárias e “libertinas”, pois aqueles nos invejam...
+</p>
+
+<p>
+deem-me escudos para que eu não pereça
+</p>
+
+<p>
+diante da ira dos fanáticos fundamentalistas que vos servem...
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+afastem-me dos homens cuja soberba é maior
+</p>
+
+<p>
+que a própria existência, finita, medíocre e horrenda...
+</p>
+
+<p>
+não me ofereçam nem um pedaço do lugar ao sol que destes aos avarentos,
+</p>
+
+<p>
+cuja mesquinharia destes não comprará sequer um lugar no céu...
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+não me deem mais do que os pobres necessitam, nem menos do que preciso
+</p>
+
+<p>
+e que a indigestão seja o prêmio dos indiferentes e gulosos insatisfeitos...
+</p>
+
+<p>
+de capitais, desejo somente o pecado da luxúria, realizando fantasias,
+</p>
+
+<p>
+em vez de crer na irreal e fantasiosa crença dos crentes em vossas existências...
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+não deixeis, por fim, que eu seja devoto de mitos apócrifos
+</p>
+
+<p>
+tais como vós e tantos outros seres que reprimem e escravizam povos...
+</p>
+
+<p>
+prometo não seguir vossa cartilha, redigida em tempos imemoriais
+</p>
+
+<p>
+a partir da cabeça de homens com sete vezes setecentos pecados capitais...
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+rogo que todos gozem e...
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+AMEM!
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>ⒻⒻ</strong>
+</p>
+
+<p>
+<strong>Ⓐ</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>XXIVFIXFV-I</strong>
+</p>
+
+<p>
+<strong>Revolução?</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+45 anos revolucionando...
+</p>
+
+<p>
+Não quero mais revolucionar.
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Revolução
+</p>
+
+<p>
+é dar a volta
+</p>
+
+<p>
+em círculos
+</p>
+
+<p>
+e parar
+</p>
+
+<p>
+no mesmo lugar.
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Prefiro os altos
+</p>
+
+<p>
+e baixos
+</p>
+
+<p>
+das ondas
+</p>
+
+<p>
+pulsando
+</p>
+
+<p>
+em ciclos.
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Elas viajam até o infinito...
+</p>
+
+<p>
+espaço-tempo longínquo!
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Não quero mais roda-gigante,
+</p>
+
+<p>
+na montanha-russa é que vou andar.
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+Quero continuar rebelde,
+</p>
+
+<p>
+não quero que tu me aceites,
+</p>
+
+<p>
+quero sim eu mesmo me aceitar.
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>ⒻⒻ</strong>
+</p>
+
+<p>
+<strong>Ⓐ</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>XXVFXFII-I</strong>
+</p>
+
+<p>
+<strong>Cataclisma</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+O Apocalipse tá acontecendo.
+</p>
+
+<p>
+O Cataclisma do Antropoceno
+</p>
+
+<p>
+está em curso e em breve
+</p>
+
+<p>
+a humanidade entrará
+</p>
+
+<p>
+em colapso: autoextinção!
+</p>
+
+<p>
+Em nome do poder,
+</p>
+
+<p>
+do ódio, da ganância;
+</p>
+
+<p>
+do consumismo capitalista,
+</p>
+
+<p>
+do pseudocomunismo marxista,
+</p>
+
+<p>
+do totalitarismo e opressão;
+</p>
+
+<p>
+do cristianismo, judaísmo,
+</p>
+
+<p>
+do islamismo, da religião!
+</p>
+
+<p>
+O fim dos tempos tá ocorrendo.
+</p>
+
+<p>
+A catástrofe do homem ingênuo
+</p>
+
+<p>
+é real e será breve
+</p>
+
+<p>
+e a humanidade deixará
+</p>
+
+<p>
+de existir por obliteração!
+</p>
+
+<p>
+Em nome do dinheiro,
+</p>
+
+<p>
+da fronteira, do governo;
+</p>
+
+<p>
+da estratégia maniqueísta,
+</p>
+
+<p>
+da mídia sensacionalista,
+</p>
+
+<p>
+da ode ao egoísmo vão;
+</p>
+
+<p>
+da estupidez do militarismo,
+</p>
+
+<p>
+da ignorância e alienação!
+</p>
+
+<p>
+Sinal dos tempos: a Terra morrendo.
+</p>
+
+<p>
+Fim do homem como ser patogênico.
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<strong>ⒻⒻ</strong>
+</p>
+
+<p>
+<strong>Ⓐ</strong>
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<br />
+</p>
+
+<p>
+<br />
+</p>
+
+ </div>
+  <hr />
+  
+  <div id="impressum">
+
+    
+
+    
+    
+    <div class="amw-impressum amw-text-notes" id="notes">
+    <strong>F.F. –</strong> é o monograma de Fabiano França e, ao mesmo tempo, a abreviatura insurrecional: Fuck the Factories. Atualmente com 46 anos, <strong>F.F.</strong> é Anarquista desde os 16, logo são 30 anos de vida libertária. Como Anarcoindividualista busca cooperar com coletivos à medida em que se enxerga como indivíduo necessário ao grupo, atuando com os conhecimentos que detém e considera úteis, cooperando quando possível nas atividades coletivas, participando de grupos de estudos, etc. Poeta, prefere escrever sobre Anarquismo usando poesia em vez de textos densos de análises filosóficas, pois já existem inúmeras publicações do tipo. Participou ativamente das passeatas de 2013, sempre de preto e sempre aguerrido. Arrefecido o movimento, voltou-se para o trabalho e logo em seguida para o autocuidado já que sua saúde mental fora deteriorada pelo trabalho e pelo capitalismo. Neurodivergente está lutando para conseguir aposentadoria por invalidez e se dedicar ao que de fato entende como trabalho: ler, estudar, escrever, atuar junto a companheiros de luta por causas que são caras ao anarquismo. Participa ativamente de grupos digitais que debatem sobre o Anarquismo e suas vertentes, além de se manter informado sobre as lutas em curso. No momento está tentando ajudar na viabilidade e manutenção de dois coletivos, os quais prefere não citar, pois não é membro e sim colaborador, além do fato de não gostar de holofotes sobre suas atividades. A favor da união de todas as manifestações do movimento Anarquista, sobretudo o anarcossindicalismo (sindicalismo revolucionário ou autônomo). Obviamente desconsidera excrescências tais como “anarco”capitalismo, “anarco”monarquismo, etc. O Anarquismo visa o fim do Capitalismo e do Estado, duas das maiores forças opressoras do povo trabalhador. Só a união fortalecerá o Anarquismo como movimento popular potente e capaz de destruir de vez esse sistema que nos joga nos abismos da miséria, fome, guerras, consumismo, poluição do ambiente, etc. Deseja a todxs: Saúde, Paz, Amor e Liberdade.
+    </div>
+    
+
+    
+
+    
+
+    
+
+    
+
+
+  </div>
+  
+</div>
+</body>
+</html>
+
+

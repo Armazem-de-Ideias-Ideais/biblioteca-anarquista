@@ -1,0 +1,429 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="pt" lang="pt" dir="ltr">
+<head>
+  <meta http-equiv="Content-type" content="application/xhtml+xml; charset=UTF-8" />
+  <title>problema da cidade</title>
+  <style type="text/css">
+ <!--/*--><![CDATA[/*><!--*/
+
+
+
+
+html,body {
+	margin:0;
+	padding:0;
+	border: none;
+ 	background: transparent;
+	font-family: "CMU Serif", serif;
+    word-wrap: break-word;
+}
+
+div#thework {
+    margin-top: 3em;
+}
+
+div#thework > p {
+   margin: 0;
+   text-indent: 1em;
+   text-align: justify;
+}
+
+p.tableofcontentline {
+   margin: 0;
+}
+
+blockquote > p, li > p {
+   margin-top: 0.5em;
+   text-indent: 0em;
+   text-align: justify;
+}
+
+a {
+   color:#000000;
+   text-decoration: underline;
+}
+
+.table-of-contents a {
+   text-decoration: none;
+}
+
+
+
+
+div#page {
+   margin:20px;
+   padding:20px;
+}
+
+
+.muse-sc {
+   font-variant: small-caps;
+}
+
+.muse-sf {
+   font-family: "CMU Sans Serif",Helvetica,Arial, sans-serif;
+}
+
+pre, code {
+    font-family: "CMU Typewriter Text",Consolas, courier, monospace;
+}
+
+pre {
+    overflow: auto;
+}
+
+/* invisibles */
+span.hiddenindex, span.commentmarker, .comment, span.tocprefix, #hitme {
+    display: none
+}
+
+h1 {
+    font-size: 200%;
+    margin: .67em 0;
+    clear: both;
+}
+h2 {
+    font-size: 180%;
+    margin: .75em 0;
+    clear: both;
+}
+h3 {
+    font-size: 150%;
+    margin: .83em 0;
+    clear: both;
+}
+h4 {
+    font-size: 130%;
+    margin: 1.12em 0;
+    clear: both;
+}
+h5 {
+    font-size: 115%;
+    margin: 1.5em 0;
+    clear: both;
+}
+h6 {
+    font-size: 100%;
+    margin: 0;
+    clear: both;
+}
+
+
+
+
+
+sup, sub {
+    font-size: 80%;
+    line-height: 0;
+}
+
+/* invisibles */
+span.hiddenindex, span.commentmarker, .comment, span.tocprefix, #hitme {
+    display: none
+}
+
+.comment {
+    background: rgb(255,255,158);
+}
+
+.verse {
+    margin: 24px 48px;
+    overflow: auto;
+}
+
+table, th, td {
+    border: solid 1px black;
+    border-collapse: collapse;
+}
+
+td, th {
+    padding: 2px 5px;
+}
+
+table {
+    margin: 24px auto;
+}
+
+td, th { vertical-align: top; }
+
+caption {
+    caption-side:bottom;
+}
+
+table.markdown-style-table,
+table.markdown-style-table th,
+table.markdown-style-table td {
+    border: none;
+}
+
+table.markdown-style-table > thead > tr > th,
+table.markdown-style-table > thead > tr > td {
+    border-bottom: solid 1px black;
+}
+
+table.markdown-style-table > tfoot > tr > th,
+table.markdown-style-table > tfoot > tr > td {
+    border-top: solid 1px black;
+}
+
+table.markdown-style-table > thead > tr > td {
+    border-bottom: solid 1px black;
+}
+
+hr {
+    margin: 24px 0;
+    color: #000;
+    height: 1px;
+    background-color: #000;
+}
+
+img.embedimg {
+    max-width:90%;
+}
+div.image, div.float_image_f {
+    margin: 1em;
+    text-align: center;
+    padding: 3px;
+    background-color: white;
+}
+
+div.float_image_r {
+    float: right;
+    text-align: center;
+    margin: 1em 0 1em 1em;
+}
+
+div.float_image_l {
+    float: left;
+    text-align: center;
+    margin: 1em 1em 1em 0;
+}
+
+div.float_image_f {
+    margin-top: 3em;
+    margin-bottom: 3em;
+    clear: both;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.biblio p, .play p {
+  margin-left: 1em;
+  text-indent: -1em;
+}
+
+div.biblio, div.play {
+  padding: 24px 0;
+}
+
+div.caption {
+    padding-top: 1em;
+    text-align: center;
+}
+
+div.center {
+    text-align: center;
+    margin: 1em 0 1em 0;
+}
+
+div.right {
+    text-align: right;
+    margin: 1em 0 1em 0;
+}
+
+div.right > p {
+    margin: 0;
+}
+
+div.center > p {
+    margin: 0;
+}
+
+.toclevel1 {
+	font-weight: bold;
+	font-size:110%;
+}	
+
+.toclevel2 {
+	font-weight: bold;
+	font-size: 100%;
+    padding-left: 1em;
+}
+
+.toclevel3 {
+	font-weight: normal;
+	font-size: 90%;
+    padding-left: 2em;
+}
+
+.toclevel4 {
+	font-weight: normal;
+	font-size: 80%;
+    padding-left: 3em;
+}
+
+/* definition lists */
+
+dt {
+	font-weight: bold;
+}
+dd {
+    margin: 0;
+    padding-left: 2em;
+}
+
+/* footnotes */
+
+a.footnote, a.footnotebody {
+    font-size: 80%;
+    line-height: 0;
+    vertical-align: super;
+    text-decoration: none;
+}
+
+* + p.fnline, * + p.secondary-fnline {
+    border-top: 1px solid black;
+    padding-top: 0.5em;
+}
+
+p.fnline + p.fnline,  p.secondary-fnline + p.secondary-fnline {
+    border-top: none;
+    padding-top: 0;
+}
+
+p.fnline, p.secondary-fnline {
+    font-size: 80%;
+}
+
+/* end footnotes */
+
+div.amw-impressum {
+    margin-top: 1em;
+}
+
+div.amw-impressum-container {
+    margin-top: 10em;
+}
+
+
+@media only screen {
+  body {
+    margin: 40px auto;
+    max-width: 720px;
+    line-height: 1.6;
+    font-size: 18px;
+    color: rgb(0, 0, 0);
+    padding: 0 20px;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    line-height: 1.2;
+  }
+}
+  /*]]>*/-->
+    </style>
+</head>
+<body>
+ <div id="page">
+  
+  
+  <h2 class="amw-text-author">Mikhail Okhitovich</h2>
+  
+  <h1 class="amw-text-title">problema da cidade</h1>
+  
+  <h2>desurbanização</h2>
+  
+  
+  <h3 class="amw-text-date">1929</h3>
+  
+  
+  
+ <div id="thework">
+
+<p>
+De <strong>Sovremennaia arkhitektura</strong>, 1929 (nº 4, pgs. 130–134)
+</p>
+
+<p>
+É necessário reavaliar a natureza do possível de acordo com as exigências da época.
+</p>
+
+<p>
+Nas condições atuais, com serviços públicos e utilidades cujo custo é proporcional à largura do lote, a habitação teve de ser construída para cima e para trás, e precisa ser feita com materiais fortes e duráveis sobre fundações sólidas.
+</p>
+
+<p>
+Resulta disso que a cidade superlotada é o resultado inevitável das possibilidades técnicas e econômicas? Resulta que todas as outras soluções para o problema são técnica ou economicamente impossíveis?
+</p>
+
+<p>
+A cidade é uma realidade humana determinada socialmente, não territorialmente… É um complexo econômico e cultural.
+</p>
+
+<p>
+A questão que agora deve ser esclarecida é a seguinte: as diferentes funções da “cidade” devem existir em um único corpo? Elas se tornariam fatalmente estranhas entre si se fossem separadas, como as partes de um organismo vivo se tornariam? Em outras palavras, o crescimento de enormes aglomerações — incluindo a aglomeração “socialista” — de pessoas, edifícios e assim por diante em um único ponto é inevitável ou não?
+</p>
+
+<p>
+O planejamento de um empreendimento industrial pode agora refletir as possibilidades da produção em linha de montagem na escala de toda a economia nacional e, eventualmente, de toda a economia mundial.
+</p>
+
+<p>
+O crescimento excepcional da força, qualidade, quantidade e velocidade dos meios de transporte mecânico agora permite a separação em relação aos centros: o espaço aqui é medido pelo tempo. E esse tempo, por sua vez, está começando a ser reduzido.
+</p>
+
+<p>
+A revolução no transporte, a automobilização do território, inverte todos os argumentos habituais sobre a inevitabilidade da congestão e da aglomeração de edifícios e apartamentos.
+</p>
+
+<p>
+Perguntamos a nós mesmos: onde reassentaremos toda a população urbana e as empresas? Resposta: não segundo o princípio da aglomeração, mas segundo o princípio da máxima liberdade, facilidade e rapidez das possibilidades de comunicação.
+</p>
+
+<p>
+Todas essas funções interligadas formam um único complexo organizacional. Mas a cidade também era um complexo. Ao destruir uma forma da cidade, não estaremos criando uma nova cidade? Se alguém quiser discutir sobre terminologia, que esse complexo seja chamado de cidade.
+</p>
+
+<p>
+Chamemo-la, digamos, de <strong>Cidade Vermelha do planeta do comunismo</strong>.
+</p>
+
+<p>
+Se falarmos da essência, então esse novo complexo não será chamado de ponto, lugar ou cidade, mas de processo, e esse processo será chamado de <strong>desurbanização</strong>.
+</p>
+
+<p>
+A desurbanização é o processo de força centrífuga e repulsão. Ela se baseia precisamente nessa tendência centrífuga da tecnologia… que inverte todas as suposições anteriores. A proximidade torna-se aqui uma função da distância; a comunidade passa a ser uma função da separação.
+</p>
+
+ </div>
+  <hr />
+  
+  <div id="impressum">
+
+    
+
+    
+    <div class="amw-impressum amw-text-source" id="source">
+    <a class="text-amuse-link" href="https://modernistarchitecture.wordpress.com/2011/06/23/mikhail-okhitovich-%E2%80%9Con-the-problem-of-the-city%E2%80%9D-1929/">modernistarchitecture.wordpress.com</a>
+    </div>
+    
+    
+
+    
+
+    
+
+    
+
+    
+
+
+  </div>
+  
+</div>
+</body>
+</html>
+
+
