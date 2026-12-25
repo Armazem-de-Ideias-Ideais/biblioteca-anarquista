@@ -1,0 +1,28 @@
+name: Espelho
+on:
+  schedule:
+    - cron: "17 6 * * 1" # toda segunda, 3h17 em Brasília
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["espelho/espelhar.py", ".github/workflows/espelho.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: espelho
+  cancel-in-progress: false
+jobs:
+  espelhar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 espelho/espelhar.py
+      - name: Guardar o que mudou
+        run: |
+          git config user.name "espelho"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add acervo espelho/estado.json espelho/relatorio.json
+          git diff --cached --quiet || git commit -q -m "espelho: conferência de $(date -u +%d/%m/%Y)"
+          git pull -q --rebase
+          git push -q
