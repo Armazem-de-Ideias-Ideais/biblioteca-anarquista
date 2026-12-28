@@ -1,20 +1,19 @@
 {
- "conferido_em": "2026-12-25T21:29:33Z",
+ "conferido_em": "2026-12-28T16:41:31Z",
  "origem": "https://pt.anarchistlibraries.net",
  "textos": 719,
  "arquivos_na_lista_oficial": 8763,
  "arquivos_guardados": 5192,
  "rodada": {
-  "igual": 3068,
-  "baixado": 2124
+  "igual": 5192
  },
  "erros": [],
  "bytes_por_tipo": {
   "html": 68704386,
-  "pdf": 269927390,
   "png": 22457179,
   "css": 203630,
   "epub": 49086422,
+  "pdf": 269927390,
   "muse": 26762831,
   "jpg": 14547077,
   "svg": 919060
